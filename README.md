@@ -12,7 +12,7 @@ This archive documents decision-support methods developed throughout my career i
 
 SMART/SIGEnergy illustrates the transition from mathematical models initially developed in spreadsheets to an integrated corporate solution. Energy management, forecasting and commercial intelligence experience also supported operations, portfolio analysis, product development and proposals for electricity consumers.
 
-At AXIONN, data infrastructure and methodological development expanded the scope of the work. A concrete delivery was the [contracted BESS market-entry study](./cases/techno-economic-models.md), delivered to a consultancy advising an international supplier in Brazil. It connected regulation, applications, market conditions and feasibility scenarios; no client investment outcome is attributed to the study.
+At AXIONN, data infrastructure and methodological development expanded the scope of the work. A concrete delivery was the [contracted battery energy storage systems (BESS) market-entry study](./cases/techno-economic-models.md), delivered to a consultancy advising an international supplier in Brazil. It connected regulation, applications, market conditions and feasibility scenarios; no client investment outcome is attributed to the study.
 
 ## Selected cases
 
@@ -41,7 +41,7 @@ Since 2020, closer engagement with academia, methodological collaboration and un
 ## Public evidence of development and application
 
 - **Tariffs and networks:** [PUCRS engineering thesis](https://hdl.handle.net/10923/27902), [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) and [research findings](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md#independent-research-findings). The studies document the progression from load-profile analysis to joint assessment of tariff suitability and load-restoration effects on networks.
-- **Regulatory participation:** [documentary record of CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md), including Joint Technical Note 14/2026. The tariff research area documents the individual contribution and ANEEL's consideration of it.
+- **Regulatory participation:** [documentary record of CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md), including Joint Technical Note 14/2026 and the contribution assessment report (RAC, IDs 546–555). The tariff research area documents the individual contribution and ANEEL's consideration of it.
 - **System operation and flexibility:** [curtailment, Type III plants and network findings](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md#curtailment-type-iii-plants-and-distribution-coordination), including references to analyses reported in the press.
 - **Electricity markets:** [market evidence and IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md#ipc-varejista), contextualizing the competitive-intelligence indicators.
 
