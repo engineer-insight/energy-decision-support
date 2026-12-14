@@ -22,6 +22,16 @@ Fontes institucionais para os estudos: [ONS](https://dados.ons.org.br/), [CCEE](
 
 Institutional data sources for the studies are listed above. Extraction dates and assumptions are documented in the respective publications and differ from this portfolio's documentary organization date.
 
+## Preços e bandeiras / Price and tariff-flag research
+
+Referências verificadas em 14/12/2026 / References checked on 14 December 2026:
+
+- [CCEE — PLD histórico](https://dadosabertos.ccee.org.br/dataset/pld_horario), [médias mensais](https://dadosabertos.ccee.org.br/dataset/pld_media_mensal) e [boletins de preços](https://www.ccee.org.br/pt/dados-e-analises/dados-pld): fontes para preços por submercado e período, com distinção entre granularidades históricas. / Historical prices by submarket and period, distinguishing time resolutions.
+- [ANEEL — Bandeiras Tarifárias](https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias): adicionais e acionamentos oficiais. / Official tariff-flag charges and decisions.
+- [Jornal Pequeno, 22/09/2025](https://jornalpequeno.com.br/2025/09/22/ons-garante-energia-ate-2026/) e [TAGD, 2026](https://tagdlaw.com.br/preco-da-energia-sobe-e-desafia-operacao-do-sistema-eletrico/): referências públicas de análises atribuídas ao autor; não são testes de acurácia de previsão. / Public references to analysis attributed to the author; not forecast-accuracy tests.
+
+O início aproximado em 2018 é relato profissional do autor, ainda sem comprovação documental datada recuperada. / The approximate 2018 start is the author's professional recollection, not yet supported by a recovered dated record.
+
 ## Critérios / Criteria
 
 - **Implantação corporativa / Corporate implementation:** solução ou processo incorporado às atividades empresariais, com participação profissional do autor. Não implica autoria exclusiva, titularidade ou resultados individuais quantificados. / A solution or process incorporated into business activities with the author's professional participation. It does not imply exclusive authorship, ownership or quantified individual outcomes.

@@ -17,6 +17,8 @@ Early experience in operations research and time series included classical stati
 
 Forecasting and portfolio analysis formed part of energy management and commercial intelligence work at ENGIE, supporting planning and contractual and commercial decisions. At AXIONN, forecasting supports the development of consumption, market and flexibility studies. Applied work is distinguished from research still being validated.
 
+Demand forecasting also relates to the [electricity price intelligence, PLD and tariff-flag forecasting](./pld-and-tariff-flags.md) research area, documented separately because its targets and regulatory decisions differ.
+
 ## Evidence and limitations
 
 Forecasting and portfolio-analysis experience documented in professional and Lattes CVs; methodological account provided by the author. Historical error metrics, accuracy gains and algorithm-by-algorithm comparisons are not disclosed; no claim of statistical superiority is made without documented validation.
