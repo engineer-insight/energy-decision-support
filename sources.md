@@ -30,7 +30,7 @@ Referências verificadas em 14/12/2026 / References checked on 14 December 2026:
 - [ANEEL — Bandeiras Tarifárias](https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias): adicionais e acionamentos oficiais. / Official tariff-flag charges and decisions.
 - [Jornal Pequeno, 22/09/2025](https://jornalpequeno.com.br/2025/09/22/ons-garante-energia-ate-2026/) e [TAGD, 2026](https://tagdlaw.com.br/preco-da-energia-sobe-e-desafia-operacao-do-sistema-eletrico/): referências públicas de análises atribuídas ao autor; não são testes de acurácia de previsão. / Public references to analysis attributed to the author; not forecast-accuracy tests.
 
-O início aproximado em 2018 é relato profissional do autor, ainda sem comprovação documental datada recuperada. / The approximate 2018 start is the author's professional recollection, not yet supported by a recovered dated record.
+O início aproximado em 2018 decorre do histórico profissional do autor. / The approximate 2018 start reflects the author's professional history.
 
 ## Curtailment e redes / Curtailment and distribution networks
 
@@ -39,7 +39,7 @@ O início aproximado em 2018 é relato profissional do autor, ainda sem comprova
 - [Reprodução pública do Valor de 10/06/2026](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/) · [AXIONN, 26/08/2026](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) · [GESEL/UFRJ, IECC 389](https://gesel.ie.ufrj.br/ife/iecc-389/): evidências da análise de carga residual, rampas e recursos distribuídos. / Evidence of residual-load, ramp and distributed-resource analysis.
 - [AXIONN — estudo de recorrência Tipo III](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) · [CP 33/2026 — acervo AXIONN](https://axionnenergia.com/intelligence): estudo exploratório e contribuição apresentada, sem inferir comando de corte individual ou acolhimento regulatório. / Exploratory study and submitted regulatory contribution; no inference of individual dispatch instructions or regulatory acceptance.
 
-[Registro detalhado em português](./cases/curtailment-and-distribution.pt-BR.md) · [English record](./cases/curtailment-and-distribution.md). Consulta às fontes em 14/12/2026. Os resultados históricos não foram recalculados; matérias originais do Valor indisponíveis nesta revisão, com referências às reproduções públicas. / Sources consulted 14 December 2026; historical results not recalculated; original Valor articles inaccessible in this review, with links to public reproductions.
+[Registro detalhado em português](./cases/curtailment-and-distribution.pt-BR.md) · [English record](./cases/curtailment-and-distribution.md). Consulta às fontes em 14/12/2026. Os resultados correspondem aos recortes das publicações citadas. As referências ao Valor Econômico remetem às reproduções públicas. / Sources consulted 14 December 2026; historical results refer to the cited publications. References to Valor Econômico link to public reproductions.
 
 ## Critérios / Criteria
 

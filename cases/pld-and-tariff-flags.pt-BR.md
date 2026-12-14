@@ -1,7 +1,7 @@
 # Inteligência de preços: PLD e previsão de bandeiras tarifárias
 
 **Trajetória iniciada por volta de 2018, segundo memória profissional do autor, com continuidade na AXIONN desde 2025.**  
-Natureza e estágio: pesquisa aplicada recorrente, desenvolvimento metodológico e inteligência setorial. O marco inicial exato ainda requer registro datado.
+Natureza e estágio: pesquisa aplicada recorrente, desenvolvimento metodológico e inteligência setorial.
 
 [Portfólio](../README.pt-BR.md) · [English](./pld-and-tariff-flags.md) · [Fontes e critérios de evidência](../sources.md)
 
@@ -17,7 +17,7 @@ O acompanhamento e a elaboração de previsões de PLD e, especialmente, de band
 
 A linha relaciona o acompanhamento do preço às condições hidrológicas, à evolução da operação, às informações do Programa Mensal da Operação (PMO) e à interpretação das regras vigentes de acionamento das bandeiras. Sua evolução acompanha mudanças na formação de preços e na regulamentação. O histórico da CCEE distingue os preços semanais até 2020 dos preços horários a partir de 2021; comparações e modelos devem respeitar essa mudança de granularidade.
 
-A previsão de bandeiras deve ser tratada como classificação de cenários regulatórios, não como simples extrapolação do histórico das cores. Boletins InfoBandeira apresentam memórias de cálculo e critérios relacionados ao PLD e ao risco hidrológico. As versões aplicáveis a cada período são essenciais para interpretar previsões retrospectivas. O detalhamento dos algoritmos próprios e das versões históricas dos modelos permanece reservado.
+A previsão de bandeiras deve ser tratada como classificação de cenários regulatórios, não como simples extrapolação do histórico das cores. Boletins InfoBandeira apresentam memórias de cálculo e critérios relacionados ao PLD e ao risco hidrológico. As versões aplicáveis a cada período são essenciais para interpretar previsões retrospectivas.
 
 ## Aplicação empresarial e contribuição ao setor
 
@@ -32,11 +32,7 @@ Na atuação independente, essas análises também integram a produção de conh
 | [Jornal Pequeno, 22/09/2025](https://jornalpequeno.com.br/2025/09/22/ons-garante-energia-ate-2026/) | Menção nominal a análises de PLD e risco de bandeira vermelha patamar 2 no contexto das condições de operação. |
 | [TAGD — Preço da energia sobe e desafia operação do sistema elétrico, 2026](https://tagdlaw.com.br/preco-da-energia-sobe-e-desafia-operacao-do-sistema-eletrico/) | Reprodução de cálculo e análise do PLD de janeiro de 2026 no SE/CO. Trata-se de análise de preços observados, não de previsão validada. |
 
-O ano de início aproximado, a recorrência das previsões e a evolução dos métodos são registrados como relato profissional do autor. Ainda não se apresenta uma série completa de previsões datadas desde 2018, nem taxas de acerto ou métricas comparativas de desempenho. A documentação pública não equivale a auditoria de resultados de clientes.
-
-## Critérios para futura consolidação do histórico
-
-Uma avaliação retrospectiva deverá preservar a data de emissão de cada previsão, o horizonte, as informações disponíveis naquele momento e a versão regulatória aplicável. Para PLD, o erro deve ser avaliado por horizonte, submercado e granularidade; para bandeiras, a classificação prevista deve ser comparada ao acionamento oficial, separando o erro por patamar e eventuais probabilidades. Esses critérios orientam a documentação; não constituem alegação de testes já realizados.
+As referências documentam análises de mercado e de condições operacionais. Não constituem testes de acurácia das previsões.
 
 ## Fontes institucionais e conexões
 
@@ -46,4 +42,4 @@ Uma avaliação retrospectiva deverá preservar a data de emissão de cada previ
 
 ---
 
-Registro documental de pesquisa aplicada; não é uma oferta de previsão oficial nem uma distribuição de software. [Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md).

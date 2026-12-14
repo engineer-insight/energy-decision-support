@@ -17,7 +17,7 @@ The central theme is the transfer of knowledge into practice: how energy-sector 
 | **[Energy engineering and optimization](./cases/energy-optimization.md)** | Multi-contract balances, seasonalization, hourly profiling, demand and tariffs; free-market consumer management. | Professional application |
 | **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | Translation of consulting models into corporate energy-management functionality and services. | Corporate implementation |
 | **[Energy demand forecasting](./cases/forecasting.md)** | Evolution of forecasting methods for planning and portfolio decisions. | Application and development |
-| **[PLD and tariff-flag forecasting](./cases/pld-and-tariff-flags.md)** | Recurring research on electricity prices, flag decisions and cost risks in free and regulated markets, dating to around 2018 according to the author's professional account. | Applied research and sector intelligence |
+| **[PLD and tariff-flag forecasting](./cases/pld-and-tariff-flags.md)** | Recurring research on electricity prices, flag decisions and cost risks in free and regulated markets, dating to around 2018. | Applied research and sector intelligence |
 | **[Commercial intelligence and strategy](./cases/commercial-intelligence.md)** | Market intelligence for proposals and business decisions; research on genetic algorithms and AI. | Application and academic research |
 | **[IPC-Varejista](./cases/retail-intelligence.md)** | Independent indicators for assessing competition and retail-market positioning. | Independent development |
 | **[Techno-economic modeling](./cases/techno-economic-models.md)** | Contracted Brazilian BESS market-entry study and independent feasibility studies. | Contracted consulting and research |
@@ -28,7 +28,7 @@ The central theme is the transfer of knowledge into practice: how energy-sector 
 
 SMART/SIGEnergy illustrates the transition from mathematical models initially developed in spreadsheets to an integrated corporate solution. Energy management, forecasting and commercial intelligence experience also supported operations, portfolio analysis, product development and proposals for electricity consumers.
 
-At AXIONN, data infrastructure and methodological development expanded the scope of the work. A concrete independent consulting example is the contracted study of entry opportunities in Brazil's battery energy storage market, delivered to a consultancy advising an international supplier. Independent indicators and studies have different stages of development and application; their inclusion does not imply commercialization.
+At AXIONN, data infrastructure and methodological development expanded the scope of the work. A concrete independent consulting example is the contracted study of entry opportunities in Brazil's battery energy storage market, delivered to a consultancy advising an international supplier.
 
 ## Scientific foundations
 
@@ -56,7 +56,7 @@ The three research areas contain publications, findings and regulatory records. 
 
 ## Evidence and disclosure
 
-The cases distinguish corporate implementation, contracted consulting, independent development and academic investigation. Client outcomes, financial gains, productivity and scale should only be attributed when documented and authorized for disclosure. Professional contributions to corporate projects do not imply individual ownership of the corresponding assets.
+The cases distinguish corporate implementation, contracted consulting, independent development and academic investigation. The portfolio identifies the nature of each activity and respects the rights of the respective owners and co-authors.
 
 [Sources and evidence criteria](./sources.md) · [Citation guide](./CITATION.md) · [Copyright and permitted use](./COPYRIGHT.md)
 

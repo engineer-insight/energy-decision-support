@@ -17,7 +17,7 @@ O eixo central é a transferência de conhecimento para a prática: como a compr
 | **[Engenharia e otimização energética](./cases/energy-optimization.pt-BR.md)** | Balanços multicontratos, sazonalização, modulação, demanda e tarifas; gestão de consumidores livres. | Aplicação profissional |
 | **[SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md)** | Transformação dos modelos de consultoria em funcionalidades de gestão de energia e serviços corporativos. | Implantação corporativa |
 | **[Previsão de consumo](./cases/forecasting.pt-BR.md)** | Evolução de métodos preditivos para planejamento energético e decisões de carteira. | Aplicação e desenvolvimento |
-| **[PLD e previsão de bandeiras tarifárias](./cases/pld-and-tariff-flags.pt-BR.md)** | Pesquisa recorrente sobre preços, acionamento de bandeiras e riscos de custos no ACL e no ACR, com início aproximado em 2018 segundo relato profissional. | Pesquisa aplicada e inteligência setorial |
+| **[PLD e previsão de bandeiras tarifárias](./cases/pld-and-tariff-flags.pt-BR.md)** | Pesquisa recorrente sobre preços, acionamento de bandeiras e riscos de custos no ACL e no ACR, com início aproximado em 2018. | Pesquisa aplicada e inteligência setorial |
 | **[Inteligência comercial e estratégia](./cases/commercial-intelligence.pt-BR.md)** | Inteligência de mercado aplicada a propostas e negócios; investigação de algoritmos genéticos e IA. | Aplicação e investigação acadêmica |
 | **[IPC-Varejista](./cases/retail-intelligence.pt-BR.md)** | Indicadores próprios para analisar competição e posicionamento no mercado varejista. | Desenvolvimento autoral |
 | **[Modelagem técnico-econômica](./cases/techno-economic-models.pt-BR.md)** | Estudo contratado de entrada no mercado brasileiro de BESS e estudos independentes de viabilidade. | Consultoria contratada e pesquisa |
@@ -28,7 +28,7 @@ O eixo central é a transferência de conhecimento para a prática: como a compr
 
 O SMART/SIGEnergy exemplifica a transformação de modelos matemáticos originalmente desenvolvidos em planilhas em uma solução corporativa integrada. A experiência em gestão de energia, previsão e inteligência comercial também passou a subsidiar a operação, a análise de carteiras, o desenvolvimento de produtos e propostas para consumidores.
 
-Na AXIONN, a infraestrutura de dados e a evolução metodológica ampliaram o escopo dos estudos. Uma aplicação concreta em consultoria independente foi o estudo contratado de entrada no mercado brasileiro de BESS, desenvolvido para uma consultoria que assessorava um fornecedor internacional. Os indicadores e os estudos independentes têm diferentes estágios de desenvolvimento e aplicação; sua inclusão não pressupõe comercialização.
+Na AXIONN, a infraestrutura de dados e a evolução metodológica ampliaram o escopo dos estudos. Uma aplicação concreta em consultoria independente foi o estudo contratado de entrada no mercado brasileiro de BESS, desenvolvido para uma consultoria que assessorava um fornecedor internacional.
 
 ## Fundamentos científicos
 
@@ -56,7 +56,7 @@ As linhas de pesquisa acima concentram publicações, resultados e documentaçã
 
 ## Evidências e divulgação
 
-Os casos distinguem experiência em implantação corporativa, entrega de consultoria, desenvolvimento independente e investigação acadêmica. Resultados de clientes, ganhos financeiros, produtividade e escala só devem ser atribuídos quando documentados e autorizados para divulgação. A contribuição profissional em projetos corporativos não implica titularidade individual sobre os respectivos ativos.
+Os casos distinguem experiência em implantação corporativa, entrega de consultoria, desenvolvimento independente e investigação acadêmica. O portfólio identifica a natureza de cada atividade e preserva os direitos dos respectivos titulares e coautores.
 
 [Fontes e critérios de evidência](./sources.md) · [Como citar](./CITATION.md) · [Direitos autorais e condições de uso](./COPYRIGHT.md)
 
