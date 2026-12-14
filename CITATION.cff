@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this documentary portfolio with attribution; for individual studies, cite their original publications."
+title: "Applied research and innovation in energy"
+authors:
+  - family-names: "Figueiró"
+    given-names: "Felipe Alves"
+    orcid: "https://orcid.org/0009-0004-5838-2555"
+date-released: 2026-12-14
+url: "https://github.com/engineer-insight/energy-decision-support"
+abstract: "Documentary portfolio of applied energy research, professional consulting, methodological development and business applications since 2014; no proprietary software or datasets are distributed."
+keywords:
+  - energy consulting
+  - applied research
+  - energy management
+  - electricity markets
+  - decision support
+preferred-citation:
+  type: report
+  title: "Applied research and innovation in energy"
+  authors:
+    - family-names: "Figueiró"
+      given-names: "Felipe Alves"
+      orcid: "https://orcid.org/0009-0004-5838-2555"
+  year: 2026
+  url: "https://github.com/engineer-insight/energy-decision-support"
