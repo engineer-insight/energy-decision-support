@@ -8,6 +8,12 @@
 
 This archive documents decision-support methods developed throughout my career in the electricity sector, from consulting and corporate applications at GV Energy / ENGIE Soluções to independent practice through AXIONN. The cases present foundations, methodological development and applications in research and business.
 
+## From investigation to business application
+
+SMART/SIGEnergy illustrates the transition from mathematical models initially developed in spreadsheets to an integrated corporate solution. Energy management, forecasting and commercial intelligence experience also supported operations, portfolio analysis, product development and proposals for electricity consumers.
+
+At AXIONN, data infrastructure and methodological development expanded the scope of the work. A concrete delivery was the [contracted BESS market-entry study](./cases/techno-economic-models.md), delivered to a consultancy advising an international supplier in Brazil. It connected regulation, applications, market conditions and feasibility scenarios; no client investment outcome is attributed to the study.
+
 ## Selected cases
 
 | Research and development | Application and contribution | Nature |
@@ -21,12 +27,6 @@ This archive documents decision-support methods developed throughout my career i
 | **[Techno-economic modeling](./cases/techno-economic-models.md)** | Contracted Brazilian BESS market-entry study and independent feasibility studies. | Contracted consulting and research |
 | **[Vetor and sector intelligence](./cases/sector-intelligence.md)** | Integrated datasets and expanded electricity-sector research and analysis capabilities. | Infrastructure and research |
 | **[Curtailment, Type III plants and networks](./cases/curtailment-and-distribution.md)** | Physical and economic assessment of restrictions, event and recurrence analysis, distribution coordination and contribution to industry debate. | Applied research and documented public coverage |
-
-## From investigation to business application
-
-SMART/SIGEnergy illustrates the transition from mathematical models initially developed in spreadsheets to an integrated corporate solution. Energy management, forecasting and commercial intelligence experience also supported operations, portfolio analysis, product development and proposals for electricity consumers.
-
-At AXIONN, data infrastructure and methodological development expanded the scope of the work. A concrete independent consulting example is the contracted study of entry opportunities in Brazil's battery energy storage market, delivered to a consultancy advising an international supplier.
 
 ## Scientific foundations
 
