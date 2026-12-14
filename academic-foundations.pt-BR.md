@@ -7,7 +7,7 @@
 | Período | Evolução e aplicação |
 | :--- | :--- |
 | Desde 2014 | Desenvolvimento de modelos matemáticos em Excel, balanços de energia, sazonalização, modulação, demanda e tarifas no contexto de atendimento a consumidores. |
-| 2010s–2025 | Aperfeiçoamento e digitalização de processos na GV Energy / ENGIE Soluções; gestão de dados, SMART/SIGEnergy, previsão de consumo, inteligência comercial e estratégia. |
+| Década de 2010 até 2025 | Aperfeiçoamento e digitalização de processos na GV Energy / ENGIE Soluções; gestão de dados, SMART/SIGEnergy, previsão de consumo, inteligência comercial e estratégia. |
 | Desde 2018 | Pesquisa sobre curvas de carga e aderência tarifária, com aprofundamento científico em paralelo à atuação profissional. |
 | Desde 2020 | Interação com docentes e pesquisadores, colaboração técnica e metodológica em trabalhos acadêmicos e formação complementar. |
 | Desde 2025 | AXIONN: consultoria independente, organização de bases com o Vetor, ampliação de métodos estatísticos, preditivos e de otimização, indicadores próprios e inteligência de mercado. |

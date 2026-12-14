@@ -14,3 +14,12 @@ keywords:
   - energy management
   - electricity markets
   - decision support
+preferred-citation:
+  type: report
+  title: "Applied research and innovation in energy"
+  authors:
+    - family-names: "Figueiró"
+      given-names: "Felipe Alves"
+      orcid: "https://orcid.org/0009-0004-5838-2555"
+  year: 2026
+  url: "https://github.com/engineer-insight/energy-decision-support"

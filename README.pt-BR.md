@@ -38,6 +38,12 @@ Na AXIONN, a infraestrutura de dados e a evolução metodológica ampliaram o es
 
 Desde 2020, a aproximação com a academia, a colaboração metodológica e a coorientação de trabalhos também contribuíram para amadurecer a prática profissional. [Fundamentos acadêmicos e cronologia](./academic-foundations.pt-BR.md).
 
+## Evidências públicas de evolução e aplicação
+
+- **2020 — Pesquisa tarifária:** o [TCC da PUCRS](https://hdl.handle.net/10923/27902) examinou 12 unidades comerciais multiunidades e identificou quatro com aderência econômica à Tarifa Branca no estudo.
+- **2026 — Ampliação da capacidade de análise:** a [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examinou 499 perfis de consumidores em 12 concessões e 99 redes-tipo, permitindo estudar conjuntamente efeitos econômicos e efeitos da reposição de carga. Trata-se de simulação, não de resultados medidos em clientes.
+- **2026 — Participação regulatória:** a [NT Conjunta nº 14/2026 da ANEEL](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md) registra nominalmente a contribuição à CP 46/2025; o § 203 destaca a proposta de informação individualizada. O Anexo IV, §§ IV.299 e IV.311, trata da incorporação da análise do sandbox ao RAIR e da fundamentação dos três ciclos informativos. São evidências de interlocução e consideração regulatória, sem atribuir exclusivamente ao autor a decisão da Agência.
+
 ## Relação com a agenda de pesquisa
 
 [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Operação e flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)

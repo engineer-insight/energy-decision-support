@@ -38,6 +38,12 @@ At AXIONN, data infrastructure and methodological development expanded the scope
 
 Since 2020, closer engagement with academia, methodological collaboration and undergraduate project co-supervision have also contributed to the development of professional practice. [Academic foundations and chronology](./academic-foundations.md).
 
+## Public evidence of development and application
+
+- **2020 — Tariff research:** the [PUCRS engineering thesis](https://hdl.handle.net/10923/27902) examined 12 commercial consumer units and identified four economically suitable for the White Tariff in the study.
+- **2026 — Expanded analytical scope:** [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examined 499 consumer profiles across 12 distribution concessions and 99 representative network curves, allowing economic effects and the consequences of load restoration to be studied together. These are simulations, not measured client outcomes.
+- **2026 — Regulatory participation:** [ANEEL Joint Technical Note 14/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md) names the submission to CP 46/2025; paragraph 203 highlights the proposed individualized information. Annex IV, paragraphs IV.299 and IV.311, addresses incorporating the sandbox analysis into the impact analysis report and the reasoning for three information-only cycles. These are records of regulatory engagement and consideration, not exclusive attribution of the Agency's decision.
+
 ## Connection to the research agenda
 
 [Tariffs and low voltage](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Electricity and retail markets](https://github.com/engineer-insight/brazil-electricity-market)
