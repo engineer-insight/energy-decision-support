@@ -22,6 +22,7 @@ O eixo central é a transferência de conhecimento para a prática: como a compr
 | **[IPC-Varejista](./cases/retail-intelligence.pt-BR.md)** | Indicadores próprios para analisar competição e posicionamento no mercado varejista. | Desenvolvimento autoral |
 | **[Modelagem técnico-econômica](./cases/techno-economic-models.pt-BR.md)** | Estudo contratado de entrada no mercado brasileiro de BESS e estudos independentes de viabilidade. | Consultoria contratada e pesquisa |
 | **[Vetor e inteligência setorial](./cases/sector-intelligence.pt-BR.md)** | Integração de bases e ampliação das capacidades de pesquisa e análise do setor elétrico. | Infraestrutura e pesquisa |
+| **[Curtailment, usinas Tipo III e redes](./cases/curtailment-and-distribution.pt-BR.md)** | Quantificação física e econômica dos cortes, análise de eventos e recorrência, coordenação da distribuição e contribuição ao debate setorial. | Pesquisa aplicada e repercussão documentada |
 
 ## Da investigação ao negócio
 
@@ -44,6 +45,8 @@ Desde 2020, a aproximação com a academia, a colaboração metodológica e a co
 - **2020 — Pesquisa tarifária:** o [TCC da PUCRS](https://hdl.handle.net/10923/27902) examinou 12 unidades comerciais multiunidades e identificou quatro com aderência econômica à Tarifa Branca no estudo.
 - **2026 — Ampliação da capacidade de análise:** a [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examinou 499 perfis de consumidores em 12 concessões e 99 redes-tipo, permitindo estudar conjuntamente efeitos econômicos e efeitos da reposição de carga. Trata-se de simulação, não de resultados medidos em clientes.
 - **2026 — Participação regulatória:** a [NT Conjunta nº 14/2026 da ANEEL](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md) registra nominalmente a contribuição à CP 46/2025; o § 203 destaca a proposta de informação individualizada. O Anexo IV, §§ IV.299 e IV.311, trata da incorporação da análise do sandbox ao RAIR e da fundamentação dos três ciclos informativos. São evidências de interlocução e consideração regulatória, sem atribuir exclusivamente ao autor a decisão da Agência.
+
+- **2026 — Aplicação no debate setorial:** os cálculos de curtailment publicados pelo Valor Econômico em 06/05/2026 repercutiram na XP, ABDIB e GESEL/UFRJ; a participação de 10/06 abordou carga residual e rampas no primeiro evento de cortes na distribuição. [Registro, fontes e limites](./cases/curtailment-and-distribution.pt-BR.md).
 
 ## Relação com a agenda de pesquisa
 

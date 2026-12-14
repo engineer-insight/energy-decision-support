@@ -32,6 +32,15 @@ Referências verificadas em 14/12/2026 / References checked on 14 December 2026:
 
 O início aproximado em 2018 é relato profissional do autor, ainda sem comprovação documental datada recuperada. / The approximate 2018 start is the author's professional recollection, not yet supported by a recovered dated record.
 
+## Curtailment e redes / Curtailment and distribution networks
+
+- [ONS — restrições eólicas](https://dados.ons.org.br/dataset/restricao_coff_eolica_usi) · [ONS — restrições fotovoltaicas](https://dados.ons.org.br/dataset/restricao_coff_fotovoltaica): abrangem Tipo I, II-B e II-C; não constituem inventário de cortes Tipo III. / Cover Type I, II-B and II-C, not a Type III curtailment inventory.
+- [GESEL/UFRJ, IFE 6406](https://gesel.ie.ufrj.br/ife/ife-diario-6406/) · [XP, Radar Energia](https://conteudos.xpi.com.br/acoes/relatorios/congresso-pode-acelerar-tramitacao-de-pdl-que-invalida-lrcap-veja-o-radar-energia-xp-maio/) · [ABDIB, 07/05/2026](https://www.abdib.org.br/noticias-do-dia-07-05-2026/): repercussões da mesma matéria do Valor Econômico de 06/05/2026, com cálculos atribuídos ao autor. / Coverage of the same 6 May Valor report, attributing calculations to the author.
+- [Reprodução pública do Valor de 10/06/2026](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/) · [AXIONN, 26/08/2026](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) · [GESEL/UFRJ, IECC 389](https://gesel.ie.ufrj.br/ife/iecc-389/): evidências da análise de carga residual, rampas e recursos distribuídos. / Evidence of residual-load, ramp and distributed-resource analysis.
+- [AXIONN — estudo de recorrência Tipo III](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) · [CP 33/2026 — acervo AXIONN](https://axionnenergia.com/intelligence): estudo exploratório e contribuição apresentada, sem inferir comando de corte individual ou acolhimento regulatório. / Exploratory study and submitted regulatory contribution; no inference of individual dispatch instructions or regulatory acceptance.
+
+[Registro detalhado em português](./cases/curtailment-and-distribution.pt-BR.md) · [English record](./cases/curtailment-and-distribution.md). Consulta às fontes em 14/12/2026. Os resultados históricos não foram recalculados; matérias originais do Valor indisponíveis nesta revisão, com referências às reproduções públicas. / Sources consulted 14 December 2026; historical results not recalculated; original Valor articles inaccessible in this review, with links to public reproductions.
+
 ## Critérios / Criteria
 
 - **Implantação corporativa / Corporate implementation:** solução ou processo incorporado às atividades empresariais, com participação profissional do autor. Não implica autoria exclusiva, titularidade ou resultados individuais quantificados. / A solution or process incorporated into business activities with the author's professional participation. It does not imply exclusive authorship, ownership or quantified individual outcomes.
