@@ -17,6 +17,8 @@ A experiência inicial em pesquisa operacional e séries temporais incluiu méto
 
 As previsões e análises de portfólio integraram o trabalho de gestão de energia e inteligência comercial na ENGIE, com suporte ao planejamento e às decisões contratuais e comerciais. Na Axionn, a frente de previsão dá suporte ao desenvolvimento de estudos de consumo, mercado e flexibilidade. As aplicações são distinguidas de pesquisas ainda em validação.
 
+A previsão de consumo também se relaciona à frente de [inteligência de preços, PLD e bandeiras tarifárias](./pld-and-tariff-flags.pt-BR.md), documentada separadamente por tratar de variáveis e decisões regulatórias distintas.
+
 ## Evidências e limites
 
 Experiência em previsão e análise de portfólio registrada no currículo e no Lattes; descrição metodológica do autor. Métricas históricas de erro, ganhos de acurácia e resultados comparativos por algoritmo não são divulgados; não se afirma superioridade estatística sem validação documentada.
