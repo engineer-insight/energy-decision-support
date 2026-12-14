@@ -19,10 +19,10 @@ The indicators and associated analysis are part of AXIONN's market-intelligence 
 
 ## Evidence and limitations
 
-IPC-Varejista documented in the Lattes CV and professional records, with public references through AXIONN and the market research repository. Calculation engines, processed datasets, proprietary weights and client counts are not disclosed.
+IPC-Varejista documented in the Lattes CV and professional records, with public references through AXIONN and the market research repository.
 
 [AXIONN intelligence](https://axionnenergia.com/intelligence) · [Retail electricity-market research](https://github.com/engineer-insight/brazil-electricity-market) · [CCEE](https://www.ccee.org.br/)
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).

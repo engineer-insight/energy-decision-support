@@ -15,16 +15,16 @@ Early experience in operations research and time series included classical stati
 
 ## Business application and industry contribution
 
-Forecasting and portfolio analysis formed part of energy management and commercial intelligence work at ENGIE, supporting planning and contractual and commercial decisions. At AXIONN, forecasting supports the development of consumption, market and flexibility studies. Applied work is distinguished from research still being validated.
+Forecasting and portfolio analysis formed part of energy management and commercial intelligence work at ENGIE, supporting planning and contractual and commercial decisions. At AXIONN, forecasting supports the development of consumption, market and flexibility studies.
 
 Demand forecasting also relates to the [electricity price intelligence, PLD and tariff-flag forecasting](./pld-and-tariff-flags.md) research area, documented separately because its targets and regulatory decisions differ.
 
 ## Evidence and limitations
 
-Forecasting and portfolio-analysis experience documented in professional and Lattes CVs; methodological account provided by the author. Historical error metrics, accuracy gains and algorithm-by-algorithm comparisons are not disclosed; no claim of statistical superiority is made without documented validation.
+Forecasting and portfolio-analysis experience is recorded in the professional and Lattes CVs. The research scope encompasses the evolution of forecasting methods and their applications.
 
 [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [Vetor and analytical infrastructure](./sector-intelligence.md) · [Power-system research](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).

@@ -17,14 +17,14 @@ A specific application of the infrastructure is [curtailment, Type III plants an
 
 ## Business application and industry contribution
 
-Organized information and resulting studies support independent analysis, technical publications and investigation of consulting opportunities. Public tariff and flexibility research illustrates how an integrated approach can connect consumers' circumstances with system conditions. Not every initiative is assumed to be a mature or commercialized product.
+Organized information and resulting studies support independent analysis, technical publications and investigation of consulting opportunities. Public tariff and flexibility research illustrates how an integrated approach can connect consumers' circumstances with system conditions.
 
 ## Evidence and limitations
 
-Author's account of development and documentation of published studies. Institutional sources include ONS, CCEE, ANEEL and EPE. Study-specific data, periods and assumptions are documented in the respective publications; implementations, algorithms, internal architecture and proprietary datasets are not disclosed.
+The development history and published studies draw on institutional sources including ONS, CCEE, ANEEL and EPE. Data, reference periods and assumptions are identified in the respective publications.
 
 [AXIONN intelligence](https://axionnenergia.com/intelligence) · [Power-system and flexibility research](https://github.com/engineer-insight/brazil-power-system-flexibility) · [ONS open data](https://dados.ons.org.br/) · [ANEEL open data](https://dadosabertos.aneel.gov.br/)
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).

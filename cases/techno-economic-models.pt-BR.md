@@ -19,10 +19,10 @@ O estudo de mercado de BESS corresponde a uma oportunidade de consultoria conver
 
 ## Evidências e limites
 
-Entrega de consultoria descrita nos currículos profissionais de 2026; identificação do cliente e entregáveis confidenciais preservados. As Notas Técnicas I e II são evidências públicas de pesquisa independente sobre consumo, tarifas e rede, distintas do estudo contratado. Não são atribuídos resultados comerciais ou investimentos ao cliente.
+A entrega de consultoria consta dos registros profissionais de 2026. As Notas Técnicas I e II documentam estudos independentes sobre consumo, tarifas e rede, distintos da consultoria contratada.
 
 [Nota Técnica I, 22/11/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) · [Nota Técnica II, 09/12/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) · [AXIONN](https://axionnenergia.com/intelligence)
 
 ---
 
-Documento descritivo de experiência profissional e pesquisa aplicada. Não é uma distribuição de software. [Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md).

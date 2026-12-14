@@ -17,14 +17,14 @@ Uma aplicação específica da infraestrutura é a investigação de [curtailmen
 
 ## Aplicação empresarial e contribuição ao setor
 
-A organização de informações e os estudos decorrentes apoiam análises independentes, produção técnica e investigação de oportunidades de consultoria. Os trabalhos públicos em tarifas e flexibilidade demonstram como essa abordagem integrada pode conectar a perspectiva do consumidor às condições do sistema. Não se presume que toda iniciativa seja produto consolidado ou comercializado.
+A organização de informações e os estudos decorrentes apoiam análises independentes, produção técnica e investigação de oportunidades de consultoria. Os trabalhos públicos em tarifas e flexibilidade demonstram como essa abordagem integrada pode conectar a perspectiva do consumidor às condições do sistema.
 
 ## Evidências e limites
 
-Descrição do desenvolvimento pelo autor e documentação dos estudos publicados. Fontes institucionais incluem ONS, CCEE, ANEEL e EPE. O vínculo de cada estudo com suas bases, períodos e premissas consta das respectivas publicações; implementações, algoritmos, arquitetura interna e bases proprietárias não são divulgados.
+A trajetória de desenvolvimento e os estudos publicados utilizam fontes institucionais do ONS, da CCEE, da ANEEL e da EPE. As bases, os períodos de referência e as premissas constam das respectivas publicações.
 
 [AXIONN — inteligência](https://axionnenergia.com/intelligence) · [Pesquisa em sistemas e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Dados abertos do ONS](https://dados.ons.org.br/) · [ANEEL](https://dadosabertos.aneel.gov.br/)
 
 ---
 
-Documento descritivo de experiência profissional e pesquisa aplicada. Não é uma distribuição de software. [Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md).

@@ -25,4 +25,4 @@ Consulting delivery described in 2026 professional résumés; client identificat
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).
