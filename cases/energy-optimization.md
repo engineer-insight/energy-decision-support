@@ -19,10 +19,10 @@ These models were used in corporate-client energy management and consulting to a
 
 ## Evidence and limitations
 
-Professional history recorded in the Lattes CV and November 2026 sector résumé, together with the author's account of the Excel-to-platform progression. The 2020 engineering thesis is a public example of tariff analysis for multisite commercial consumers. No individual financial results, client contracts, spreadsheets, algorithms or unsupported scale metrics are disclosed.
+Professional history recorded in the Lattes CV and November 2026 sector résumé, together with the author's account of the Excel-to-platform progression. The 2020 engineering thesis is a public example of tariff analysis for multisite commercial consumers.
 
 [PUCRS engineering thesis, 2020](https://hdl.handle.net/10923/27902) · [Tariff research](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [SMART/SIGEnergy](./corporate-energy-management.md)
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).

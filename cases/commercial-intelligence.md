@@ -15,14 +15,14 @@ At ENGIE, the work included market intelligence, portfolio analysis, segmentatio
 
 ## Business application and industry contribution
 
-Commercial intelligence formed part of business planning, business development and proposals for large consumers. The 2025 academic work investigates a problem derived from that professional practice; it is not described as a deployed commercial solution. Independent applications support energy consulting studies and services.
+Commercial intelligence formed part of business planning, business development and proposals for large consumers. The 2025 academic work investigates a problem derived from that professional practice. Independent applications support energy consulting studies and services.
 
 ## Evidence and limitations
 
-Lattes CV updated on 12 December 2026 and author's description of the capstone's methods. The registered title is “Análise de ferramenta de inteligência com IA para prospecção no mercado de energia”. Sales funnels, conversion rates, revenue and undocumented method-performance metrics are not presented.
+The Lattes CV (12 December 2026) records the academic work under the title “Análise de ferramenta de inteligência com IA para prospecção no mercado de energia”.
 
 [Academic foundations](../academic-foundations.md) · [Electricity and retail markets](https://github.com/engineer-insight/brazil-electricity-market) · [IPC-Varejista](./retail-intelligence.md)
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).

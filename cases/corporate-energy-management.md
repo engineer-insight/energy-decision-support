@@ -25,4 +25,4 @@ Computer-program registration SIG ENERGY/SMART DATA, INPI No. BR 51 2017 000285-
 
 ---
 
-Documentary record of professional experience and applied research. Not a software distribution. [Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md).

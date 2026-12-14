@@ -22,11 +22,11 @@ The development of AXIONN's analytical infrastructure, including Vetor Radar SIN
 | Type III plants | Exploratory reconstruction of observed generation patterns in selected events, comparison with generation references, and recurrence analysis by asset, source and geographic area, using available CCEE data and operating context. |
 | System and networks | Integrated assessment of residual load, ramps, flexibility, observability and TSO–DSO coordination; connection to representative distribution-network and demand-shifting research. |
 
-Methodological progress involves moving beyond aggregate volumes to investigate heterogeneous patterns and their potential relationships with system conditions. Observed generation drops alone do not establish a curtailment instruction, electrical cause or feeder restriction. Events, classifications, counterfactuals, coverage and data revisions must be distinguished. Implementations and processed datasets remain private.
+Methodological progress involves moving beyond aggregate volumes to investigate heterogeneous patterns and their potential relationships with system conditions. Observed generation drops alone do not establish a curtailment instruction, electrical cause or feeder restriction. Events, classifications, counterfactuals, coverage and data revisions must be distinguished.
 
 ## Business application and industry contribution
 
-The analyses help frame asset and portfolio exposure, generation and revenue assumptions, flexibility and storage questions, and the prioritization of network investigations. Applications include sector intelligence and providing calculations and interpretations to public industry debate. Deployment by distribution companies, attributable reductions in curtailment and specific commercialization of indicators are not claimed without corresponding evidence.
+The analyses help frame asset and portfolio exposure, generation and revenue assumptions, flexibility and storage questions, and the prioritization of network investigations. Applications include sector intelligence and providing calculations and interpretations to public industry debate.
 
 ## Public evidence and industry coverage
 
@@ -38,9 +38,9 @@ The analyses help frame asset and portfolio exposure, generation and revenue ass
 | Sep 2026 | [MegaWhat — A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/); [GESEL/UFRJ coverage](https://gesel.ie.ufrj.br/ife/iecc-389/) | Authored article on residual load, ramps, location, constraints and flexibility value. |
 | Oct 2026 | AXIONN — [Usinas Tipo III: o que muda quando acompanhamos os mesmos ativos](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) | Public summary of exploratory analysis of 1,092 plants in the 7 June and 23 August events; 99 showed recurring drop patterns in both. Recurrence does not establish the cause or a curtailment instruction. |
 | 8 Nov 2026 | [Canal Solar — Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Authored article distinguishing individual savings from additional network and system benefits. |
-| 30 Nov 2026 | ANEEL Public Consultation 33/2026, case 48500.002211/2026-10 — [regulatory participation record](https://axionnenergia.com/intelligence) | Submission on distributed-resource observability and coordination, including physical and temporal reference, verifiable response, net effects and assessment criteria. Acceptance is not claimed. |
+| 30 Nov 2026 | ANEEL Public Consultation 33/2026, case 48500.002211/2026-10 — [regulatory participation record](https://axionnenergia.com/intelligence) | Submission on distributed-resource observability and coordination, including physical and temporal reference, verifiable response, net effects and assessment criteria. |
 
-XP, ABDIB and GESEL coverage of the May report refers to the same investigation, not independent validation. The original Valor articles were inaccessible in this review; attribution was checked in the identified public reproductions. The Type III analysis is independent and exploratory, not an official ONS or CCEE result.
+XP, ABDIB and GESEL coverage of the May report refers to the same investigation, not independent validation. References to Valor Econômico link to publicly accessible reproductions. The Type III analysis is independent and exploratory, not an official ONS or CCEE result.
 
 ## Connection to distribution-network research
 

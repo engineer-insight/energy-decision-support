@@ -19,10 +19,10 @@ A solução foi incorporada à gestão de energia da GV Energy/ENGIE Soluções 
 
 ## Evidências e limites
 
-Registro do programa de computador SIG ENERGY/SMART DATA, INPI nº BR 51 2017 000285-1, e registro curricular do projeto SMART (2016–2023). A coautoria e a participação profissional não significam titularidade exclusiva. Não se publicam código, arquitetura interna, telas privadas, documentos comerciais ou resultados de clientes.
+Registro do programa de computador SIG ENERGY/SMART DATA, INPI nº BR 51 2017 000285-1, e registro curricular do projeto SMART (2016–2023). A coautoria e a participação profissional não significam titularidade exclusiva.
 
 [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Modelagem que precedeu a digitalização](./energy-optimization.pt-BR.md)
 
 ---
 
-Documento descritivo de experiência profissional e pesquisa aplicada. Não é uma distribuição de software. [Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md).

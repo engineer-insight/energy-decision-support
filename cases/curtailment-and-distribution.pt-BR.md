@@ -22,11 +22,11 @@ A evolução da infraestrutura analítica da AXIONN, por meio do Vetor Radar SIN
 | Usinas Tipo III | Reconstrução exploratória de padrões de geração observada em eventos selecionados, comparação com referências de geração e análise de recorrência por ativo, fonte e território, utilizando dados disponíveis da CCEE e contexto operacional. |
 | Operação e redes | Análise integrada de carga residual, rampas, flexibilidade, observabilidade e coordenação TSO–DSO; conexão com estudos de redes-tipo e deslocamento de consumo na distribuição. |
 
-A melhoria metodológica consiste em passar da leitura agregada dos cortes à investigação de padrões diferenciados e suas possíveis relações com as condições do sistema. A identificação de um padrão de queda de geração não comprova, isoladamente, ordem de corte, causa elétrica ou restrição em um alimentador. Eventos, classificações, contrafactuais, cobertura e revisões das bases precisam ser distinguidos. Implementações e bases tratadas permanecem reservadas.
+A melhoria metodológica consiste em passar da leitura agregada dos cortes à investigação de padrões diferenciados e suas possíveis relações com as condições do sistema. A identificação de um padrão de queda de geração não comprova, isoladamente, ordem de corte, causa elétrica ou restrição em um alimentador. Eventos, classificações, contrafactuais, cobertura e revisões das bases precisam ser distinguidos.
 
 ## Aplicação empresarial e contribuição ao setor
 
-As análises ajudam a formular questões de exposição de ativos e carteiras, avaliar premissas de geração e receita, discutir flexibilidade e armazenamento e priorizar a investigação de condições de rede. A aplicação inclui produção de inteligência setorial e fornecimento de cálculos e interpretações para o debate público. Não se afirma implantação em distribuidoras, redução de cortes atribuível às ferramentas ou comercialização específica dos indicadores sem evidência correspondente.
+As análises ajudam a formular questões de exposição de ativos e carteiras, avaliar premissas de geração e receita, discutir flexibilidade e armazenamento e priorizar a investigação de condições de rede. A aplicação inclui produção de inteligência setorial e fornecimento de cálculos e interpretações para o debate público.
 
 ## Evidências públicas e repercussão
 
@@ -38,9 +38,9 @@ As análises ajudam a formular questões de exposição de ativos e carteiras, a
 | Setembro de 2026 | [MegaWhat — A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/); [divulgação GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/iecc-389/) | Artigo autoral sobre carga líquida, rampas, localização, restrições e valor da flexibilidade. |
 | Outubro de 2026 | AXIONN — [Usinas Tipo III: o que muda quando acompanhamos os mesmos ativos](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) | Divulgação de estudo exploratório de 1.092 usinas acompanhadas nos episódios de 07/06 e 23/08; 99 apresentaram padrão de queda recorrente nos dois episódios. Recorrência não comprova causa ou comando de corte. |
 | 08/11/2026 | [Canal Solar — Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Artigo autoral que distingue economia individual e contribuição adicional à rede e ao sistema. |
-| 30/11/2026 | CP ANEEL nº 33/2026, processo 48500.002211/2026-10 — [acervo de participação regulatória](https://axionnenergia.com/intelligence) | Contribuição apresentada sobre observabilidade e coordenação dos REDs, incluindo referência física e temporal, resposta verificável, efeito líquido e critérios de avaliação. Não se afirma acolhimento. |
+| 30/11/2026 | CP ANEEL nº 33/2026, processo 48500.002211/2026-10 — [acervo de participação regulatória](https://axionnenergia.com/intelligence) | Contribuição apresentada sobre observabilidade e coordenação dos REDs, incluindo referência física e temporal, resposta verificável, efeito líquido e critérios de avaliação. |
 
-As referências da XP, ABDIB e GESEL à matéria de maio são repercussões da mesma investigação, não validações independentes. As matérias originais do Valor não puderam ser abertas nesta revisão; a atribuição foi conferida nas reproduções públicas identificadas. O estudo das usinas Tipo III é autoral e exploratório, não um resultado oficial do ONS ou da CCEE.
+As referências da XP, ABDIB e GESEL à matéria de maio são repercussões da mesma investigação, não validações independentes. As referências ao Valor Econômico remetem às reproduções públicas. O estudo das usinas Tipo III é autoral e exploratório, não um resultado oficial do ONS ou da CCEE.
 
 ## Relação com a pesquisa de redes
 

@@ -15,14 +15,14 @@ Na ENGIE, a atuação envolveu inteligência de mercado, análise de carteiras, 
 
 ## Aplicação empresarial e contribuição ao setor
 
-A inteligência comercial esteve integrada a atividades empresariais de planejamento, desenvolvimento de negócios e propostas para grandes consumidores. O trabalho acadêmico de 2025 aprofunda uma questão oriunda dessa prática; não é apresentado como solução comercial implantada. As aplicações independentes apoiam estudos e serviços de consultoria em energia.
+A inteligência comercial esteve integrada a atividades empresariais de planejamento, desenvolvimento de negócios e propostas para grandes consumidores. O trabalho acadêmico de 2025 aprofunda uma questão oriunda dessa prática. As aplicações independentes apoiam estudos e serviços de consultoria em energia.
 
 ## Evidências e limites
 
-Currículo Lattes atualizado em 12/12/2026 e relato do autor sobre os métodos do TCC. O título registrado é “Análise de ferramenta de inteligência com IA para prospecção no mercado de energia”. Não são apresentados funis comerciais, taxas de conversão, faturamento ou desempenho de métodos sem documentação pública.
+O Currículo Lattes, atualizado em 12/12/2026, registra o trabalho acadêmico sob o título “Análise de ferramenta de inteligência com IA para prospecção no mercado de energia”.
 
 [Fundamentos acadêmicos](../academic-foundations.pt-BR.md) · [Mercado livre e varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) · [IPC-Varejista](./retail-intelligence.pt-BR.md)
 
 ---
 
-Documento descritivo de experiência profissional e pesquisa aplicada. Não é uma distribuição de software. [Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md).

@@ -19,10 +19,10 @@ Os modelos integraram a prática de consultoria e gestão de energia de carteira
 
 ## Evidências e limites
 
-Trajetória profissional registrada no Lattes e no currículo setorial de novembro de 2026; relato do autor sobre a sequência de desenvolvimento em Excel e digitalização. O TCC de 2020 é uma evidência pública de aplicação da análise tarifária a consumidores comerciais multiunidades. Não são publicados resultados econômicos individualizados, contratos, planilhas, algoritmos ou métricas de escala não verificáveis publicamente.
+Trajetória profissional registrada no Lattes e no currículo setorial de novembro de 2026; relato do autor sobre a sequência de desenvolvimento em Excel e digitalização. O TCC de 2020 é uma evidência pública de aplicação da análise tarifária a consumidores comerciais multiunidades.
 
 [TCC PUCRS, 2020](https://hdl.handle.net/10923/27902) · [Pesquisa em tarifas](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [SMART/SIGEnergy](./corporate-energy-management.pt-BR.md)
 
 ---
 
-Documento descritivo de experiência profissional e pesquisa aplicada. Não é uma distribuição de software. [Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md).
