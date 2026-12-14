@@ -30,27 +30,17 @@ The analyses help frame asset and portfolio exposure, generation and revenue ass
 
 ## Public evidence and industry coverage
 
-| Date | Record | Evidence and scope |
-| :--- | :--- | :--- |
-| 6 May 2026 | Valor Econômico — April curtailment coverage; [GESEL/UFRJ record](https://gesel.ie.ufrj.br/ife/ife-diario-6406/), [XP Energy Radar](https://conteudos.xpi.com.br/acoes/relatorios/congresso-pode-acelerar-tramitacao-de-pdl-que-invalida-lrcap-veja-o-radar-energia-xp-maio/) and [ABDIB](https://www.abdib.org.br/noticias-do-dia-07-05-2026/) | ONS-based calculations attributed to Felipe Figueiró: approximately 2.4 TWh restricted in April and 8.17 TWh in January–April; estimated economic value of BRL 1.34 billion using PLD as a reference. Reported rates depend on the denominator; these are not audited financial losses. |
-| 10 Jun 2026 | Valor Econômico — [ONS deve acionar plano de cortes de energia por mais vezes (public reproduction)](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/) | Technical contribution on the 7 June event, residual load, the duck curve and late-afternoon supply recovery requirements. |
-| 26 Aug 2026 | AXIONN — [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) | Author's analysis of events involving Type III plants and implications for distribution-network observability and coordination. |
-| Sep 2026 | [MegaWhat — A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/); [GESEL/UFRJ coverage](https://gesel.ie.ufrj.br/ife/iecc-389/) | Authored article on residual load, ramps, location, constraints and flexibility value. |
-| Oct 2026 | AXIONN — [Usinas Tipo III: o que muda quando acompanhamos os mesmos ativos](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) | Public summary of exploratory analysis of 1,092 plants in the 7 June and 23 August events; 99 showed recurring drop patterns in both. Recurrence does not establish the cause or a curtailment instruction. |
-| 8 Nov 2026 | [Canal Solar — Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Authored article distinguishing individual savings from additional network and system benefits. |
-| 30 Nov 2026 | ANEEL Public Consultation 33/2026, case 48500.002211/2026-10 — [regulatory participation record](https://axionnenergia.com/intelligence) | Submission on distributed-resource observability and coordination, including physical and temporal reference, verifiable response, net effects and assessment criteria. |
-
-XP, ABDIB and GESEL coverage of the May report refers to the same investigation, not independent validation. References to Valor Econômico link to publicly accessible reproductions. The Type III analysis is independent and exploratory, not an official ONS or CCEE result.
+Applications of these methods to generation restrictions, observed generation patterns in Type III plants and distribution coordination are documented in the [power-system operation and flexibility repository](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md#curtailment-type-iii-plants-and-distribution-coordination), which brings together findings, study periods, limitations and publication references.
 
 ## Connection to distribution-network research
 
-[Technical Note II, 9 December 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examines 99 representative network curves and sensitivity of maxima to the timing and duration of load restoration. This complements system-level analysis without constituting measured feeder overload. Public Consultation 33/2026 connects these questions to the regulatory design of distributed-resource observability and coordination.
+[Technical Note II, 9 December 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examines representative network curves and sensitivity of maxima to the timing and duration of load restoration. This complements system-level analysis without constituting measured feeder overload. Public Consultation 33/2026 connects these questions to the regulatory design of distributed-resource observability and coordination.
 
 ## Sources and related research
 
-[ONS — wind restrictions](https://dados.ons.org.br/dataset/restricao_coff_eolica_usi) · [ONS — photovoltaic restrictions](https://dados.ons.org.br/dataset/restricao_coff_fotovoltaica) · [CCEE](https://www.ccee.org.br/) · [Power-system and flexibility research](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Vetor](./sector-intelligence.md) · [PLD and tariff flags](./pld-and-tariff-flags.md).
+[ONS, wind restrictions](https://dados.ons.org.br/dataset/restricao_coff_eolica_usi) · [ONS, photovoltaic restrictions](https://dados.ons.org.br/dataset/restricao_coff_fotovoltaica) · [CCEE](https://www.ccee.org.br/) · [Power-system and flexibility research](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Vetor](./sector-intelligence.md) · [PLD and tariff flags](./pld-and-tariff-flags.md).
 
-Public references consulted on 14 December 2026; historical findings are attributed to the original reporting periods, not recalculated for this page.
+Study periods and findings are documented in the thematic repository.
 
 ---
 

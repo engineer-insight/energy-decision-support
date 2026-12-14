@@ -11,7 +11,7 @@ Electricity-market liberalization and retail competition require measures that e
 
 ## Research, development and improvements
 
-IPC-Varejista was developed as an independent competitive-intelligence initiative using CCEE information to analyze the performance and positioning of retail electricity suppliers. The work connects indicator construction, comparison criteria, temporal development and market interpretation. The proprietary methodology remains private.
+I developed IPC-Varejista as an independent competitive-intelligence initiative using CCEE information to analyze the performance and positioning of retail electricity suppliers. The work connects indicator construction, comparison criteria, temporal development and market interpretation. The proprietary methodology remains private.
 
 ## Business application and industry contribution
 
@@ -19,9 +19,9 @@ The indicators and associated analysis are part of AXIONN's market-intelligence 
 
 ## Evidence and limitations
 
-IPC-Varejista documented in the Lattes CV and professional records, with public references through AXIONN and the market research repository.
+IPC-Varejista is documented in the Lattes CV and professional records. Published market evidence and the indicator's context are presented in the [retail electricity-market research area](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md#ipc-varejista).
 
-[AXIONN intelligence](https://axionnenergia.com/intelligence) · [Retail electricity-market research](https://github.com/engineer-insight/brazil-electricity-market) · [CCEE](https://www.ccee.org.br/)
+[AXIONN market intelligence](https://axionnenergia.com/intelligence) · [CCEE](https://www.ccee.org.br/)
 
 ---
 

@@ -8,8 +8,8 @@
 
 | Fonte / Source | Escopo / Scope |
 | :--- | :--- |
-| [Currículo Lattes — Felipe Alves Figueiró](https://lattes.cnpq.br/5377588541788563) | Versão consultada atualizada em 12/12/2026: formação, trajetória, projeto SMART, registro de programa de computador, IPC-Varejista e coorientação. / Version updated on 12 Dec 2026: education, career, SMART project, software registration, IPC-Varejista and co-supervision. |
-| Registro INPI BR 51 2017 000285-1 — SIG ENERGY/SMART DATA | Identificador do registro informado no currículo; coautoria, não titularidade exclusiva. / Registration identifier recorded in the CV; co-authorship, not exclusive ownership. |
+| [Currículo Lattes, Felipe Alves Figueiró](https://lattes.cnpq.br/5377588541788563) | Versão consultada atualizada em 12/12/2026: formação, trajetória, projeto SMART, registro de programa de computador, IPC-Varejista e coorientação. / Version updated on 12 Dec 2026: education, career, SMART project, software registration, IPC-Varejista and co-supervision. |
+| Registro INPI BR 51 2017 000285-1, SIG ENERGY/SMART DATA | Identificador do registro informado no currículo; coautoria, não titularidade exclusiva. / Registration identifier recorded in the CV; co-authorship, not exclusive ownership. |
 | [TCC PUCRS, 2020](https://hdl.handle.net/10923/27902) | Publicação institucional sobre curvas de carga e otimização tarifária. / Institutional publication on load profiles and tariff optimization. |
 | [AXIONN](https://axionnenergia.com/intelligence) | Contexto público da consultoria e dos estudos independentes. / Public context of consulting and independent studies. |
 | [Pesquisa tarifária e participação regulatória](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md) | Contribuição à CP 46/2025 e documentação de sua análise pela ANEEL. / Submission to CP 46/2025 and its assessment by ANEEL. |
@@ -26,20 +26,22 @@ Institutional data sources for the studies are listed above. Extraction dates an
 
 Referências verificadas em 14/12/2026 / References checked on 14 December 2026:
 
-- [CCEE — PLD histórico](https://dadosabertos.ccee.org.br/dataset/pld_horario), [médias mensais](https://dadosabertos.ccee.org.br/dataset/pld_media_mensal) e [boletins de preços](https://www.ccee.org.br/pt/dados-e-analises/dados-pld): fontes para preços por submercado e período, com distinção entre granularidades históricas. / Historical prices by submarket and period, distinguishing time resolutions.
-- [ANEEL — Bandeiras Tarifárias](https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias): adicionais e acionamentos oficiais. / Official tariff-flag charges and decisions.
+- [CCEE, PLD histórico](https://dadosabertos.ccee.org.br/dataset/pld_horario), [médias mensais](https://dadosabertos.ccee.org.br/dataset/pld_media_mensal) e [boletins de preços](https://www.ccee.org.br/pt/dados-e-analises/dados-pld): fontes para preços por submercado e período, com distinção entre granularidades históricas. / Historical prices by submarket and period, distinguishing time resolutions.
+- [ANEEL, Bandeiras Tarifárias](https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias): adicionais e acionamentos oficiais. / Official tariff-flag charges and decisions.
 - [Jornal Pequeno, 22/09/2025](https://jornalpequeno.com.br/2025/09/22/ons-garante-energia-ate-2026/) e [TAGD, 2026](https://tagdlaw.com.br/preco-da-energia-sobe-e-desafia-operacao-do-sistema-eletrico/): referências públicas de análises atribuídas ao autor; não são testes de acurácia de previsão. / Public references to analysis attributed to the author; not forecast-accuracy tests.
 
 O início aproximado em 2018 decorre do histórico profissional do autor. / The approximate 2018 start reflects the author's professional history.
 
 ## Curtailment e redes / Curtailment and distribution networks
 
-- [ONS — restrições eólicas](https://dados.ons.org.br/dataset/restricao_coff_eolica_usi) · [ONS — restrições fotovoltaicas](https://dados.ons.org.br/dataset/restricao_coff_fotovoltaica): abrangem Tipo I, II-B e II-C; não constituem inventário de cortes Tipo III. / Cover Type I, II-B and II-C, not a Type III curtailment inventory.
-- [GESEL/UFRJ, IFE 6406](https://gesel.ie.ufrj.br/ife/ife-diario-6406/) · [XP, Radar Energia](https://conteudos.xpi.com.br/acoes/relatorios/congresso-pode-acelerar-tramitacao-de-pdl-que-invalida-lrcap-veja-o-radar-energia-xp-maio/) · [ABDIB, 07/05/2026](https://www.abdib.org.br/noticias-do-dia-07-05-2026/): repercussões da mesma matéria do Valor Econômico de 06/05/2026, com cálculos atribuídos ao autor. / Coverage of the same 6 May Valor report, attributing calculations to the author.
-- [Reprodução pública do Valor de 10/06/2026](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/) · [AXIONN, 26/08/2026](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) · [GESEL/UFRJ, IECC 389](https://gesel.ie.ufrj.br/ife/iecc-389/): evidências da análise de carga residual, rampas e recursos distribuídos. / Evidence of residual-load, ramp and distributed-resource analysis.
-- [AXIONN — estudo de recorrência Tipo III](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) · [CP 33/2026 — acervo AXIONN](https://axionnenergia.com/intelligence): estudo exploratório e contribuição apresentada, sem inferir comando de corte individual ou acolhimento regulatório. / Exploratory study and submitted regulatory contribution; no inference of individual dispatch instructions or regulatory acceptance.
+- [ONS, restrições eólicas](https://dados.ons.org.br/dataset/restricao_coff_eolica_usi) · [ONS, restrições fotovoltaicas](https://dados.ons.org.br/dataset/restricao_coff_fotovoltaica): registros de usinas Tipo I, II-B e II-C. / Records for Type I, II-B and II-C plants.
+- [Resultados e referências públicas (PT)](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md#curtailment-usinas-tipo-iii-e-coordenação-da-distribuição) · [Findings and public references (EN)](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md#curtailment-type-iii-plants-and-distribution-coordination).
+- [Abordagem e aplicações](./cases/curtailment-and-distribution.pt-BR.md) · [Approach and applications](./cases/curtailment-and-distribution.md).
 
-[Registro detalhado em português](./cases/curtailment-and-distribution.pt-BR.md) · [English record](./cases/curtailment-and-distribution.md). Consulta às fontes em 14/12/2026. Os resultados correspondem aos recortes das publicações citadas. As referências ao Valor Econômico remetem às reproduções públicas. / Sources consulted 14 December 2026; historical results refer to the cited publications. References to Valor Econômico link to public reproductions.
+## Mercado e inteligência competitiva / Electricity markets and competitive intelligence
+
+- [Evidências de mercado e IPC-Varejista (PT)](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md#ipc-varejista) · [Market evidence and IPC-Varejista (EN)](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md#ipc-varejista).
+- [Métodos e aplicações](./cases/retail-intelligence.pt-BR.md) · [Methods and applications](./cases/retail-intelligence.md).
 
 ## Critérios / Criteria
 

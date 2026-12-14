@@ -6,9 +6,7 @@
 
 ![Applied research journey: mathematical engineering and energy management, corporate digitization, scientific development and independent intelligence.](./figures/evolution-en.svg)
 
-This record brings together selected cases of research, development and application of decision-support methods in the electricity sector. The experience began with consumer energy consulting in 2014, matured over more than a decade at GV Energy / ENGIE Soluções, and gained new scientific, commercial and analytical dimensions through independent consulting at AXIONN since 2025.
-
-The central theme is the transfer of knowledge into practice: how energy-sector problems motivated the development and improvement of models, how those methods became part of client-facing processes and corporate services, and how further investigation expanded their applications.
+This archive documents decision-support methods developed throughout my career in the electricity sector, from consulting and corporate applications at GV Energy / ENGIE Soluções to independent practice through AXIONN. The cases present foundations, methodological development and applications in research and business.
 
 ## Selected cases
 
@@ -34,19 +32,18 @@ At AXIONN, data infrastructure and methodological development expanded the scope
 
 | Year | Academic work | Connection to practice |
 | :--- | :--- | :--- |
-| 2020 | [Electrical Engineering — PUCRS](https://hdl.handle.net/10923/27902) | Load profiles and tariff optimization for multisite commercial consumers. |
-| 2022 | MBA in Leadership, Innovation and Management 4.0 — PUCRS | Gamification, energy management and demand response. |
-| 2025 | MBA in Competitive Intelligence and Marketing Innovation — Uniamérica/Descomplica | Genetic algorithms and generative AI in research on commercial prospecting in electricity markets. |
+| 2020 | [Electrical Engineering, PUCRS](https://hdl.handle.net/10923/27902) | Load profiles and tariff optimization for multisite commercial consumers. |
+| 2022 | MBA in Leadership, Innovation and Management 4.0, PUCRS | Gamification, energy management and demand response. |
+| 2025 | MBA in Competitive Intelligence and Marketing Innovation, Uniamérica/Descomplica | Genetic algorithms and generative AI in research on commercial prospecting in electricity markets. |
 
 Since 2020, closer engagement with academia, methodological collaboration and undergraduate project co-supervision have also contributed to the development of professional practice. [Academic foundations and chronology](./academic-foundations.md).
 
 ## Public evidence of development and application
 
-- **2020 — Tariff research:** the [PUCRS engineering thesis](https://hdl.handle.net/10923/27902) examined 12 commercial consumer units and identified four economically suitable for the White Tariff in the study.
-- **2026 — Expanded analytical scope:** [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examined 499 consumer profiles across 12 distribution concessions and 99 representative network curves, allowing economic effects and the consequences of load restoration to be studied together. These are simulations, not measured client outcomes.
-- **2026 — Regulatory participation:** [ANEEL Joint Technical Note 14/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md) names the submission to CP 46/2025; paragraph 203 highlights the proposed individualized information. Annex IV, paragraphs IV.299 and IV.311, addresses incorporating the sandbox analysis into the impact analysis report and the reasoning for three information-only cycles. These are records of regulatory engagement and consideration, not exclusive attribution of the Agency's decision.
-
-- **2026 — Contribution to industry debate:** curtailment calculations reported by Valor Econômico on 6 May were covered by XP, ABDIB and GESEL/UFRJ; the 10 June coverage addressed residual load and ramps in the first distribution curtailment event. [Record, sources and limitations](./cases/curtailment-and-distribution.md).
+- **Tariffs and networks:** [PUCRS engineering thesis](https://hdl.handle.net/10923/27902), [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) and [research findings](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md#independent-research-findings). The studies document the progression from load-profile analysis to joint assessment of tariff suitability and load-restoration effects on networks.
+- **Regulatory participation:** [documentary record of CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md), including Joint Technical Note 14/2026. The tariff research area documents the individual contribution and ANEEL's consideration of it.
+- **System operation and flexibility:** [curtailment, Type III plants and network findings](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md#curtailment-type-iii-plants-and-distribution-coordination), including references to analyses reported in the press.
+- **Electricity markets:** [market evidence and IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md#ipc-varejista), contextualizing the competitive-intelligence indicators.
 
 ## Connection to the research agenda
 
@@ -60,4 +57,5 @@ The cases distinguish corporate implementation, contracted consulting, independe
 
 [Sources and evidence criteria](./sources.md) · [Citation guide](./CITATION.md) · [Copyright and permitted use](./COPYRIGHT.md)
 
-**Copyright © 2026 Felipe Figueiró. All rights reserved.** Code, proprietary algorithms, client data and internal documents are outside this documentary record.
+**Copyright © 2026 Felipe Figueiró. All rights reserved.** Academic citation with attribution is welcome.
+[Copyright and permitted use](./COPYRIGHT.md).

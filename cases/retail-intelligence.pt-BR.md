@@ -11,7 +11,7 @@ A abertura do mercado livre e a expansão da comercialização varejista exigem 
 
 ## Pesquisa, desenvolvimento e melhorias
 
-O IPC-Varejista foi desenvolvido como iniciativa autoral de inteligência competitiva, utilizando informações da CCEE para analisar desempenho e posicionamento de comercializadoras varejistas. O trabalho relaciona construção de indicadores, critérios de comparação, evolução temporal e interpretação do mercado.
+Desenvolvi o IPC-Varejista como iniciativa autoral de inteligência competitiva, utilizando informações da CCEE para analisar desempenho e posicionamento de comercializadoras varejistas. O trabalho relaciona construção de indicadores, critérios de comparação, evolução temporal e interpretação do mercado.
 
 ## Aplicação empresarial e contribuição ao setor
 
@@ -19,9 +19,9 @@ Os indicadores e análises integram o repertório de inteligência de mercado da
 
 ## Evidências e limites
 
-IPC-Varejista registrado no Lattes e na documentação profissional do autor; referências públicas na Axionn e no repositório de mercado.
+O IPC-Varejista consta do Currículo Lattes e dos registros profissionais. As evidências públicas de mercado e a contextualização do indicador estão reunidas na [linha de pesquisa em comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md#ipc-varejista).
 
-[AXIONN — inteligência](https://axionnenergia.com/intelligence) · [Pesquisa em comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) · [CCEE](https://www.ccee.org.br/)
+[AXIONN, inteligência de mercado](https://axionnenergia.com/intelligence) · [CCEE](https://www.ccee.org.br/)
 
 ---
 

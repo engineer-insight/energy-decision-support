@@ -6,9 +6,7 @@
 
 ![Trajetória de pesquisa aplicada: engenharia matemática e gestão de energia, digitalização corporativa, aprofundamento científico e inteligência independente.](./figures/evolution-pt.svg)
 
-Este registro reúne casos de pesquisa, desenvolvimento e aplicação de métodos de apoio à decisão no setor elétrico. A experiência teve início na consultoria a consumidores em 2014, amadureceu durante mais de uma década na GV Energy / ENGIE Soluções e ganhou novas dimensões científicas, comerciais e analíticas com a atuação independente pela AXIONN desde 2025.
-
-O eixo central é a transferência de conhecimento para a prática: como a compreensão de problemas energéticos levou à criação e ao aperfeiçoamento de modelos, como esses métodos passaram a integrar processos de atendimento a clientes e serviços corporativos e como novas investigações ampliaram sua aplicação.
+Este acervo documenta métodos de apoio à decisão que desenvolvi ao longo da atuação no setor elétrico, desde a consultoria e as aplicações corporativas na GV Energy / ENGIE Soluções até a prática independente pela AXIONN. Os casos apresentam fundamentos, desenvolvimento metodológico e aplicações em pesquisa e negócios.
 
 ## Casos selecionados
 
@@ -34,19 +32,18 @@ Na AXIONN, a infraestrutura de dados e a evolução metodológica ampliaram o es
 
 | Ano | Trabalho acadêmico | Relação com a prática |
 | :--- | :--- | :--- |
-| 2020 | [Engenharia Elétrica — PUCRS](https://hdl.handle.net/10923/27902) | Curvas de carga e otimização tarifária em consumidores comerciais multiunidades. |
-| 2022 | MBA em Liderança, Inovação e Gestão 4.0 — PUCRS | Gamificação, gestão do consumo e resposta da demanda. |
-| 2025 | MBA em Inteligência Competitiva e Inovação em Marketing — Uniamérica/Descomplica | Algoritmos genéticos e IA generativa na investigação de prospecção comercial no setor elétrico. |
+| 2020 | [Engenharia Elétrica, PUCRS](https://hdl.handle.net/10923/27902) | Curvas de carga e otimização tarifária em consumidores comerciais multiunidades. |
+| 2022 | MBA em Liderança, Inovação e Gestão 4.0, PUCRS | Gamificação, gestão do consumo e resposta da demanda. |
+| 2025 | MBA em Inteligência Competitiva e Inovação em Marketing, Uniamérica/Descomplica | Algoritmos genéticos e IA generativa na investigação de prospecção comercial no setor elétrico. |
 
 Desde 2020, a aproximação com a academia, a colaboração metodológica e a coorientação de trabalhos também contribuíram para amadurecer a prática profissional. [Fundamentos acadêmicos e cronologia](./academic-foundations.pt-BR.md).
 
 ## Evidências públicas de evolução e aplicação
 
-- **2020 — Pesquisa tarifária:** o [TCC da PUCRS](https://hdl.handle.net/10923/27902) examinou 12 unidades comerciais multiunidades e identificou quatro com aderência econômica à Tarifa Branca no estudo.
-- **2026 — Ampliação da capacidade de análise:** a [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examinou 499 perfis de consumidores em 12 concessões e 99 redes-tipo, permitindo estudar conjuntamente efeitos econômicos e efeitos da reposição de carga. Trata-se de simulação, não de resultados medidos em clientes.
-- **2026 — Participação regulatória:** a [NT Conjunta nº 14/2026 da ANEEL](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md) registra nominalmente a contribuição à CP 46/2025; o § 203 destaca a proposta de informação individualizada. O Anexo IV, §§ IV.299 e IV.311, trata da incorporação da análise do sandbox ao RAIR e da fundamentação dos três ciclos informativos. São evidências de interlocução e consideração regulatória, sem atribuir exclusivamente ao autor a decisão da Agência.
-
-- **2026 — Aplicação no debate setorial:** os cálculos de curtailment publicados pelo Valor Econômico em 06/05/2026 repercutiram na XP, ABDIB e GESEL/UFRJ; a participação de 10/06 abordou carga residual e rampas no primeiro evento de cortes na distribuição. [Registro, fontes e limites](./cases/curtailment-and-distribution.pt-BR.md).
+- **Tarifas e redes:** [TCC da PUCRS](https://hdl.handle.net/10923/27902), [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) e [resultados da pesquisa](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md#resultados-da-pesquisa-independente). Os estudos documentam a evolução da análise de curvas de carga para a avaliação conjunta da aderência tarifária e dos efeitos da reposição sobre a rede.
+- **Participação regulatória:** [registro documental da CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md), incluindo a NT Conjunta nº 14/2026. A contribuição individual e sua consideração pela ANEEL estão documentadas na linha de pesquisa tarifária.
+- **Operação e flexibilidade:** [resultados de curtailment, usinas Tipo III e redes](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md#curtailment-usinas-tipo-iii-e-coordenação-da-distribuição), incluindo as referências às análises divulgadas na imprensa.
+- **Mercado livre:** [evidências de mercado e IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md#ipc-varejista), com a contextualização dos indicadores de inteligência competitiva.
 
 ## Relação com a agenda de pesquisa
 
@@ -60,4 +57,5 @@ Os casos distinguem experiência em implantação corporativa, entrega de consul
 
 [Fontes e critérios de evidência](./sources.md) · [Como citar](./CITATION.md) · [Direitos autorais e condições de uso](./COPYRIGHT.md)
 
-**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** Código, algoritmos proprietários, dados de clientes e documentos internos não integram este registro documental.
+**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** Citações acadêmicas com atribuição são bem-vindas.
+[Direitos autorais e condições de uso](./COPYRIGHT.md).
