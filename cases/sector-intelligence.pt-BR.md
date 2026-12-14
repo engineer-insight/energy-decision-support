@@ -13,6 +13,8 @@ A análise integrada do setor elétrico exige trabalhar com informações de dif
 
 O Vetor integra a evolução da capacidade analítica da Axionn, com organização, tratamento e integração de bases setoriais para subsidiar pesquisas e desenvolvimento de ferramentas de apoio à decisão. Essa infraestrutura sustenta a ampliação do repertório de métodos estatísticos, preditivos e de otimização. Entre as iniciativas relacionadas estão o Vetor Radar SIN e análises de carga residual, rampas, curtailment, preços e flexibilidade.
 
+Uma aplicação específica da infraestrutura é a investigação de [curtailment, usinas Tipo III e coordenação da distribuição](./curtailment-and-distribution.pt-BR.md), com cálculos e análises que também subsidiaram participações técnicas na imprensa.
+
 ## Aplicação empresarial e contribuição ao setor
 
 A organização de informações e os estudos decorrentes apoiam análises independentes, produção técnica e investigação de oportunidades de consultoria. Os trabalhos públicos em tarifas e flexibilidade demonstram como essa abordagem integrada pode conectar a perspectiva do consumidor às condições do sistema. Não se presume que toda iniciativa seja produto consolidado ou comercializado.

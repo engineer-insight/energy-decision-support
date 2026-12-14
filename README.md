@@ -22,6 +22,7 @@ The central theme is the transfer of knowledge into practice: how energy-sector 
 | **[IPC-Varejista](./cases/retail-intelligence.md)** | Independent indicators for assessing competition and retail-market positioning. | Independent development |
 | **[Techno-economic modeling](./cases/techno-economic-models.md)** | Contracted Brazilian BESS market-entry study and independent feasibility studies. | Contracted consulting and research |
 | **[Vetor and sector intelligence](./cases/sector-intelligence.md)** | Integrated datasets and expanded electricity-sector research and analysis capabilities. | Infrastructure and research |
+| **[Curtailment, Type III plants and networks](./cases/curtailment-and-distribution.md)** | Physical and economic assessment of restrictions, event and recurrence analysis, distribution coordination and contribution to industry debate. | Applied research and documented public coverage |
 
 ## From investigation to business application
 
@@ -44,6 +45,8 @@ Since 2020, closer engagement with academia, methodological collaboration and un
 - **2020 — Tariff research:** the [PUCRS engineering thesis](https://hdl.handle.net/10923/27902) examined 12 commercial consumer units and identified four economically suitable for the White Tariff in the study.
 - **2026 — Expanded analytical scope:** [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) examined 499 consumer profiles across 12 distribution concessions and 99 representative network curves, allowing economic effects and the consequences of load restoration to be studied together. These are simulations, not measured client outcomes.
 - **2026 — Regulatory participation:** [ANEEL Joint Technical Note 14/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md) names the submission to CP 46/2025; paragraph 203 highlights the proposed individualized information. Annex IV, paragraphs IV.299 and IV.311, addresses incorporating the sandbox analysis into the impact analysis report and the reasoning for three information-only cycles. These are records of regulatory engagement and consideration, not exclusive attribution of the Agency's decision.
+
+- **2026 — Contribution to industry debate:** curtailment calculations reported by Valor Econômico on 6 May were covered by XP, ABDIB and GESEL/UFRJ; the 10 June coverage addressed residual load and ramps in the first distribution curtailment event. [Record, sources and limitations](./cases/curtailment-and-distribution.md).
 
 ## Connection to the research agenda
 
