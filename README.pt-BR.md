@@ -8,6 +8,12 @@
 
 Este acervo documenta métodos de apoio à decisão que desenvolvi ao longo da atuação no setor elétrico, desde a consultoria e as aplicações corporativas na GV Energy / ENGIE Soluções até a prática independente pela AXIONN. Os casos apresentam fundamentos, desenvolvimento metodológico e aplicações em pesquisa e negócios.
 
+## Da investigação ao negócio
+
+O SMART/SIGEnergy exemplifica a transformação de modelos matemáticos originalmente desenvolvidos em planilhas em uma solução corporativa integrada. A experiência em gestão de energia, previsão e inteligência comercial também passou a subsidiar a operação, a análise de carteiras, o desenvolvimento de produtos e propostas para consumidores.
+
+Na AXIONN, a infraestrutura de dados e a evolução metodológica ampliaram o escopo dos estudos. Uma entrega concreta foi o [estudo contratado de entrada no mercado brasileiro de BESS](./cases/techno-economic-models.pt-BR.md), entregue a uma consultoria que assessorava um fornecedor internacional. A análise relacionou regulação, aplicações, condições de mercado e cenários de viabilidade; não atribui resultados de investimento ao estudo.
+
 ## Casos selecionados
 
 | Pesquisa e desenvolvimento | Aplicação e contribuição | Natureza |
@@ -21,12 +27,6 @@ Este acervo documenta métodos de apoio à decisão que desenvolvi ao longo da a
 | **[Modelagem técnico-econômica](./cases/techno-economic-models.pt-BR.md)** | Estudo contratado de entrada no mercado brasileiro de BESS e estudos independentes de viabilidade. | Consultoria contratada e pesquisa |
 | **[Vetor e inteligência setorial](./cases/sector-intelligence.pt-BR.md)** | Integração de bases e ampliação das capacidades de pesquisa e análise do setor elétrico. | Infraestrutura e pesquisa |
 | **[Curtailment, usinas Tipo III e redes](./cases/curtailment-and-distribution.pt-BR.md)** | Quantificação física e econômica dos cortes, análise de eventos e recorrência, coordenação da distribuição e contribuição ao debate setorial. | Pesquisa aplicada e repercussão documentada |
-
-## Da investigação ao negócio
-
-O SMART/SIGEnergy exemplifica a transformação de modelos matemáticos originalmente desenvolvidos em planilhas em uma solução corporativa integrada. A experiência em gestão de energia, previsão e inteligência comercial também passou a subsidiar a operação, a análise de carteiras, o desenvolvimento de produtos e propostas para consumidores.
-
-Na AXIONN, a infraestrutura de dados e a evolução metodológica ampliaram o escopo dos estudos. Uma aplicação concreta em consultoria independente foi o estudo contratado de entrada no mercado brasileiro de BESS, desenvolvido para uma consultoria que assessorava um fornecedor internacional.
 
 ## Fundamentos científicos
 
