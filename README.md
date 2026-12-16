@@ -1,6 +1,6 @@
-# Methods and applications in energy
+# ![Methods and applications in energy | Felipe Figueiró](./assets/header-en.svg)
 
-**Felipe Figueiró · Electrical engineer and energy consultant · Electricity sector since 2014**
+Methods and economic feasibility
 
 [Português](./README.pt-BR.md) · **English** · [Professional profile](https://github.com/engineer-insight) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 

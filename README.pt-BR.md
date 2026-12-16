@@ -1,6 +1,6 @@
-# Métodos e aplicações em energia
+# ![Métodos e aplicações em energia | Felipe Figueiró](./assets/header-pt.svg)
 
-**Felipe Figueiró · Engenheiro eletricista e consultor em energia · Atuação setorial desde 2014**
+Métodos de análise e viabilidade econômica
 
 **Português** · [English](./README.md) · [Perfil profissional](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
