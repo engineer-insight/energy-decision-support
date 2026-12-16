@@ -1,72 +1,78 @@
-# IPC-Varejista | Inteligência competitiva para o mercado livre de energia
+# IPC-Varejista
 
-**Felipe Figueiró · Desenvolvimento autoral de indicadores desde 2025 · Painel e análises recorrentes**
+**Inteligência competitiva e pesquisa sobre a abertura do mercado de energia**
 
-[Portfólio](../README.pt-BR.md) · [English](./retail-intelligence.md) · [Fontes e métodos](../sources.md)
+Felipe Figueiró | Indicadores e análises de mercado desde 2025
+
+[Portfólio](../README.pt-BR.md) • [English](./retail-intelligence.md) • [Fontes e métodos](../sources.md)
 
 ## Quem disputa o mercado na área em que o varejista atua?
 
-Desenvolvi o Índice de Performance das Comercializadoras Varejistas de Energia (IPC-Varejista) para acompanhar a evolução das carteiras. O painel de março e o boletim de junho de 2026 apresentam uma seleção dos indicadores.
+Em 2025, comecei a acompanhar quanto cada comercializadora crescia em número de cargas e em volume de energia. Essas métricas deram origem ao **Índice de Performance das Comercializadoras Varejistas de Energia (IPC-Varejista)**.
 
-Comparo a posição nacional de cada varejista com sua presença por estado e submercado. Dentro de uma mesma área de concessão, acompanho se a participação do agente cresce tanto em número de cargas quanto em volume de energia.
+Ao comparar as carteiras por região, ampliei a pesquisa para entender como a abertura do mercado mudava a concorrência. Uma comercializadora com pouca participação nacional pode ser a principal concorrente de quem quer entrar em uma área de concessão.
 
-Os estudos de mercado e os projetos de consultoria incluem indicadores adicionais de concentração, presença regional e consumo por carga.
-
-**Base de dados.** Com dados da CCEE, organizei as cargas e a energia por comercializadora, submercado e estado. Cruzei a pontuação do IPC com o fator de alavancagem e o volume de energia de cada agente. O gráfico de dispersão permite comparar empresas que ocupam posições próximas no ranking, mas atendem carteiras de tamanhos diferentes.
-
-[![Painel do IPC com ranking, dispersão, mapa e evolução das 38.963 cargas em março de 2026](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/ipc-2026-03-p1.png)](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/ipc-2026-03-p1.png)
-
-*Março de 2026, p. 1. A base desta edição ainda excluía as migrações simplificadas via API.* [Painel original em PDF](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) · [Indicadores, cálculos e limites](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.pt-BR.md)
+Varejistas me procuraram para entender essas relações comerciais. As análises ajudaram empresas a avaliar a concorrência e a aprimorar sua inteligência locacional. O IPC também apoiou avaliações preliminares de oportunidades de fusões e aquisições (M&A).
 
 ## Concorrência por área de concessão
 
-Para medir a concentração local, acompanho o índice de Herfindahl-Hirschman (HHI) em cada área de concessão.
+Organizei os dados da Câmara de Comercialização de Energia Elétrica (CCEE) por comercializadora, submercado e estado. Para avaliar onde prospectar, comparo a posição nacional dos agentes com a participação de cada um na mesma área de concessão. A comparação exige períodos e cobertura equivalentes.
 
-**Por que isso importa para um varejista menor?** Uma empresa pode ter pouca expressão nacional e disputar uma parcela relevante dos consumidores de uma região. Se o grupo ligado à distribuidora perde participação, a questão seguinte é saber se várias empresas avançaram ou se a expansão ficou concentrada em outro concorrente.
+Se o grupo ligado à distribuidora local perde participação, verifico quais varejistas cresceram naquele território. Quando um único concorrente absorve a maior parte desse avanço, a disputa pode continuar concentrada. Acompanho essa mudança pelo índice de Herfindahl-Hirschman (HHI) e pela evolução das participações individuais.
 
-Para avaliar onde prospectar, comparo quem já atende a região, como evoluiu a participação de cada agente e quanto cada carga consome em média. Uma área com muitas cargas de baixo consumo pode exigir mais contratos e atendimento para entregar o mesmo volume de energia. Essa diferença entra na avaliação do custo de servir o segmento.
+O mapa do painel público mostra a distribuição da energia por estado. A análise por concessão exige identificar as cargas de cada agente dentro da área atendida pela distribuidora.
 
-## Desenvolvimento e evolução
+## O que o crescimento da carteira revela
 
-O painel de março de 2026 reúne cinco dimensões de análise.
+Em março de 2026, acompanhei **120 varejistas e 38.963 cargas**. Frente a fevereiro, a quantidade de cargas aumentou apenas 0,04% e o volume em MW médios cresceu 12,28%. Antes de atribuir esse movimento à conquista de clientes, é preciso examinar a sazonalidade do consumo e as mudanças na composição da carteira.
 
-| Dimensão | O que acompanho | Aplicação |
+[![Painel do IPC com ranking, dispersão, mapa e evolução das 38.963 cargas em março de 2026](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/ipc-2026-03-p1.png)](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/ipc-2026-03-p1.png)
+
+*Março de 2026, p. 1. O painel ainda excluía as migrações simplificadas via API.* [Painel original em PDF](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) | [Indicadores, cálculos e limites](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.pt-BR.md)
+
+No gráfico de dispersão, cruzei a pontuação do IPC com o fator de alavancagem do indicador e o volume de energia de cada varejista. Esse recorte permite comparar empresas próximas no ranking que atendem carteiras de portes diferentes.
+
+| Dimensão do painel | O que comparo | Aplicação |
 | :--- | :--- | :--- |
-| Escala comercial | Cargas representadas e sua distribuição por comercializadora | Dimensionar a base de atendimento e comparar o alcance dos agentes |
-| Escala energética | Volume de energia em MW médios | Avaliar representatividade energética e exposição da carteira |
-| Crescimento | Variações mensais e anuais das cargas e da energia | Identificar mudanças de posicionamento e levantar hipóteses sobre expansão |
-| Densidade da carteira | Energia média por carga e evolução da relação entre quantidade de cargas e volume | Investigar perfis da carteira e necessidades de atendimento |
-| Eficiência competitiva | Pontuação IPC e indicadores associados, como o fator de alavancagem apresentado no painel | Comparar posicionamentos relativos e identificar agentes para investigação adicional |
-
-O mapa da edição de março mostra a distribuição de energia por estado. A análise de concorrência por concessão exige identificar as cargas por agente na mesma área, no mesmo período e com a mesma cobertura.
+| Escala comercial | Cargas por varejista | Dimensionar a base de atendimento. |
+| Escala energética | Volume em MW médios | Avaliar a participação energética de cada agente. |
+| Crescimento | Variações mensais e anuais de cargas e energia | Identificar mudanças de posição no mercado. |
+| Densidade da carteira | Energia média por carga | Estimar quantas unidades demandariam atendimento para um mesmo volume. |
+| Eficiência competitiva | Pontuação do IPC e fator de alavancagem | Selecionar agentes para uma análise mais detalhada. |
 
 ## O que mudou na edição de junho de 2026
 
-**Cobertura da série.** Reuni os dois procedimentos de registro e mantive a identificação de cada grupo. Isso permitiu separar o saldo mensal de cargas do consumo médio por carga. Com essa distinção, pude estimar quantas cargas seriam necessárias para atender o mesmo volume de energia em cada perfil de carteira.
+No [boletim de junho](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06_Evolucao_Varejo_API_Felipe_Figueiro.pdf), incorporei as migrações pelo procedimento simplificado via API e mantive os dois grupos separados para comparar o consumo por carga. A base consolidada chegou a 47.847 cargas, das quais 9.008 entraram pelo procedimento simplificado. A mudança de cobertura impede usar a diferença entre os totais de março e junho como medida de crescimento do mercado.
 
-| Pág. 1 · Evolução das cargas | Pág. 2 · Consumo por carga |
+| Evolução das cargas (p. 1) | Consumo por carga (p. 2) |
 | :---: | :---: |
 | [![Em junho de 2026, a série consolidada alcançou 47.847 cargas, das quais 9.008 via API](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/varejo-2026-06-p1.png)](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/varejo-2026-06-p1.png) | [![Consumo por carga de 43,07 MWh no procedimento convencional e 29,80 MWh via API](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/varejo-2026-06-p2.png)](https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/varejo-2026-06-p2.png) |
 
-*Junho de 2026, pp. 1 e 2. Dados da CCEE consultados em 09/09/2026.*
+*Junho de 2026. Dados da CCEE consultados em 09/09/2026.*
 
-O [boletim de junho de 2026](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06_Evolucao_Varejo_API_Felipe_Figueiro.pdf) ampliou o acompanhamento do IPC ao incorporar os registros de migração simplificada via API. As 47.847 cargas consolidadas incluem 9.008 registradas via API. O consumo médio por carga foi de 29,80 MWh nesse grupo, frente a 43,07 MWh na base convencional.
+O consumo médio foi de 29,80 MWh por carga no grupo da API e de 43,07 MWh no convencional. **Para comercializar o mesmo volume de energia, uma carteira com o perfil médio observado na API precisaria de cerca de 44,5% mais cargas.**
 
-Como a cobertura mudou, a diferença entre os totais de março e junho não mede o crescimento do mercado. Para o mesmo volume de energia, a diferença de consumo por carga observada em junho corresponde a cerca de 44,5% mais cargas na carteira com o perfil médio da API. Se o custo mensal de atendimento por carga fosse igual, a parcela correspondente do custo por MWh seria proporcionalmente maior. A comparação oferece uma hipótese quantitativa para dimensionar a operação varejista, testar premissas de margem e investigar o retorno da automação.
+Se o custo mensal de atendimento por carga fosse igual nos dois grupos, essa parcela do custo por MWh também seria 44,5% maior. É uma simulação com as médias de junho. O custo efetivo depende das rotinas e do grau de automação de cada empresa.
 
 [Comparação das duas bases e limites econômicos](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.pt-BR.md)
 
-Em 2025, minhas análises sobre a desaceleração do crescimento, a concorrência e potenciais obstáculos à entrada de clientes foram repercutidas pela [MegaWhat em 10/07/2025](https://megawhat.uol.com.br/mercado-livre/varejo-de-energia-no-mercado-livre-desacelera-mas-segue-em-crescimento/), com dados contabilizados da CCEE e ressalva sobre a defasagem dos registros. Esse trabalho antecede a edição consolidada de junho de 2026.
-
 ## Vale entrar nessa região?
 
-Para testar uma oferta, o varejista pode confrontar a margem esperada por MWh com os custos de aquisição e atendimento durante a permanência estimada do consumidor. O IPC ajuda a selecionar as áreas e os perfis a investigar. Margens, preços negociados e retenção dependem de dados comerciais adicionais.
+Para decidir onde prospectar, comparo a presença dos concorrentes e o consumo por carga em cada área. Em uma análise de aquisição, o mesmo recorte ajuda a verificar se a compra levaria a empresa a novas regiões ou ampliaria sua participação onde ela já atua.
 
-## Evidências e limites
+No [SMART](./corporate-energy-management.pt-BR.md), cada nova unidade trazia outra fatura para processar. Com o IPC, consigo estimar quantas unidades o varejista precisaria atender para vender determinado volume de energia.
 
-A comparação entre edições exige a mesma cobertura de dados. Para estimar a margem de uma carteira, é preciso combinar os indicadores de mercado com preços negociados, custos de aquisição e atendimento e tempo de permanência dos consumidores.
+Para avaliar a expansão, o varejista pode aplicar a margem esperada por MWh ao volume que projeta vender durante a permanência dos clientes. Ao comparar esse valor com os custos de aquisição e atendimento no mesmo período, consegue estimar quanto a automação precisaria reduzir o custo por carga para viabilizar a oferta. Esse cálculo exige dados da empresa sobre preços negociados, custos e retenção.
 
-[CCEE · Dados de cargas varejistas](https://dadosabertos.ccee.org.br/dataset/varejista_consumidor) · [Pesquisa em comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
+**Abertura do mercado em baixa tensão (BT).** Passei a usar o varejo como referência para investigar em que condições uma oferta se mantém viável à medida que cai o consumo por unidade. Com os dois perfis de junho, é possível testar o peso dos custos recorrentes de medição, faturamento e atendimento na margem por MWh. Como a base ainda era predominantemente do Grupo A, projetar a adesão ou os custos na baixa tensão exigiria dados específicos desses consumidores.
+
+Na UTFPR, participei da [coorientação de um TCC](../academic-foundations.pt-BR.md) sobre os riscos para comercializadoras varejistas na abertura ao Grupo B. A proposta foi aprovada em novembro de 2025.
+
+## Repercussão e cobertura dos dados
+
+Em 10/07/2025, a [MegaWhat](https://megawhat.uol.com.br/mercado-livre/varejo-de-energia-no-mercado-livre-desacelera-mas-segue-em-crescimento/) repercutiu minhas análises sobre a desaceleração do crescimento, a concorrência e possíveis barreiras à entrada de consumidores. Na época, usei dados contabilizados da CCEE e ressaltei a defasagem dos registros. A cobertura consolidada dos dois procedimentos veio no boletim de junho de 2026.
+
+[CCEE, cargas do procedimento convencional](https://dadosabertos.ccee.org.br/dataset/varejista_consumidor) | [Pesquisa em comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
 
 ---
 

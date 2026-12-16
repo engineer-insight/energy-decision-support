@@ -1,12 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc" xml:lang="pt-BR">
-<title id="title">Da pesquisa aplicada ao negócio</title><desc id="desc">Engenharia, consultoria e evolução metodológica no setor elétrico. Aplicação empresarial · Desenvolvimento de métodos · Transferência de conhecimento.</desc>
-<rect width="900" height="320" rx="9" fill="#FFFFFF"/><rect width="8" height="320" rx="3" fill="#845BA5"/>
-<g font-family="Arial, Helvetica, sans-serif">
-<text x="32" y="39" font-size="28" fill="#17132C" font-weight="700">Da pesquisa aplicada ao negócio</text>
-<text x="32" y="66" font-size="17" fill="#56616E">Engenharia, consultoria e evolução metodológica no setor elétrico</text>
-<path d="M166 91 H734" stroke="#B5ADBF" stroke-width="2" fill="none"/>
-<circle cx="166" cy="91" r="5" fill="#54217E"/><rect x="32" y="104" width="268" height="166" rx="9" fill="#F1EBF6"/><text x="48" y="129" font-size="15" font-weight="700" fill="#54217E">2014–2025</text><text x="48" y="156" font-size="20" fill="#17132C" font-weight="700">GV Energy / ENGIE</text><line x1="48" y1="166" x2="284" y2="166" stroke="#54217E" stroke-opacity=".28"/><text x="48" y="188" font-size="16" fill="#394552">Modelagem e otimização</text><text x="48" y="213" font-size="16" fill="#394552">Excel → SMART / SIGEnergy</text><text x="48" y="238" font-size="16" fill="#394552">Aplicação em clientes</text>
-<circle cx="450" cy="91" r="5" fill="#465263"/><rect x="316" y="104" width="268" height="166" rx="9" fill="#F3F4F6"/><text x="332" y="129" font-size="15" font-weight="700" fill="#465263">Desde 2020</text><text x="332" y="156" font-size="20" fill="#17132C" font-weight="700">Interação acadêmica</text><line x1="332" y1="166" x2="568" y2="166" stroke="#465263" stroke-opacity=".28"/><text x="332" y="188" font-size="16" fill="#394552">Curvas de carga · 2020</text><text x="332" y="213" font-size="16" fill="#394552">Gamificação · 2022</text><text x="332" y="238" font-size="16" fill="#394552">IA e otimização · 2025</text>
-<circle cx="734" cy="91" r="5" fill="#12675F"/><rect x="600" y="104" width="268" height="166" rx="9" fill="#E5F3F1"/><text x="616" y="129" font-size="15" font-weight="700" fill="#12675F">Desde 2025</text><text x="616" y="156" font-size="20" fill="#17132C" font-weight="700">Consultoria própria</text><line x1="616" y1="166" x2="852" y2="166" stroke="#12675F" stroke-opacity=".28"/><text x="616" y="188" font-size="16" fill="#394552">IPC-Varejista e Vetor</text><text x="616" y="213" font-size="16" fill="#394552">Estudos de viabilidade</text><text x="616" y="238" font-size="16" fill="#394552">Pesquisa e regulação</text>
-<text x="450" y="299" text-anchor="middle" font-size="16" fill="#56616E">Aplicação empresarial · Desenvolvimento de métodos · Transferência de conhecimento</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="965" viewBox="0 0 900 965" role="img" aria-labelledby="t d" xml:lang="pt"><title id="t">Evolução dos projetos</title><desc id="d">2014 Gestão de energia Modelos em Excel para conciliar contratos e consumo e comparar alternativas de contratação. 2017 SMART / SIGEnergy Registro em coautoria do programa SIG ENERGY / SMART DATA no INPI. 2018 Pesquisa sobre curvas de carga Estudo da relação entre o horário de consumo e a tarifa mais adequada para cada unidade. 2020 Tarifas e organização dos dados TCC sobre 12 unidades comerciais. As bases para os painéis em Power BI deram origem ao Vetor. 2022 Flexibilidade do consumo Redução simulada de 10% no consumo das três horas consecutivas de maior carga de cada uma das dez unidades industriais. 2025 IPC-Varejista O índice nasceu das métricas de cargas e energia e passou a apoiar análises de concorrência. 2026 Pesquisa aplicada Estudos sobre a abertura da baixa tensão, a flexibilidade da demanda e a operação do sistema elétrico.</desc>
+<rect width="900" height="965" rx="10" fill="white"/><rect width="8" height="965" rx="3" fill="#845BA5"/>
+<g font-family="Arial, Liberation Sans, Helvetica, sans-serif"><path d="M149 109 V854" fill="none" stroke="#C7C2D6" stroke-width="3"/>
+<circle cx="149" cy="109" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="228" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="347" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="466" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="585" r="10" fill="#0A6B63" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="735" r="10" fill="#0A6B63" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="854" r="10" fill="#0A6B63" stroke="#fff" stroke-width="3"/>
+<text x="35" y="56" font-size="40" font-weight="700" fill="#211933">Evolução dos projetos</text>
+<text x="666" y="54" font-size="30" font-weight="700" fill="#562380">2014 – 2026</text>
+<text x="35" y="119" font-size="31" font-weight="700" fill="#54217E">2014</text>
+<text x="194" y="117" font-size="28" font-weight="700" fill="#211933">Gestão de energia</text>
+<text x="194" y="148" font-size="24" font-weight="400" fill="#3B4653">Modelos em Excel para conciliar contratos e consumo e</text>
+<text x="194" y="179" font-size="24" font-weight="400" fill="#3B4653">comparar alternativas de contratação.</text>
+<path d="M194 199 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="238" font-size="31" font-weight="700" fill="#54217E">2017</text>
+<text x="194" y="236" font-size="28" font-weight="700" fill="#211933">SMART / SIGEnergy</text>
+<text x="194" y="267" font-size="24" font-weight="400" fill="#3B4653">Registro em coautoria do programa SIG ENERGY / SMART</text>
+<text x="194" y="298" font-size="24" font-weight="400" fill="#3B4653">DATA no INPI.</text>
+<path d="M194 318 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="357" font-size="31" font-weight="700" fill="#54217E">2018</text>
+<text x="194" y="355" font-size="28" font-weight="700" fill="#211933">Pesquisa sobre curvas de carga</text>
+<text x="194" y="386" font-size="24" font-weight="400" fill="#3B4653">Estudo da relação entre o horário de consumo e a tarifa</text>
+<text x="194" y="417" font-size="24" font-weight="400" fill="#3B4653">mais adequada para cada unidade.</text>
+<path d="M194 437 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="476" font-size="31" font-weight="700" fill="#54217E">2020</text>
+<text x="194" y="474" font-size="28" font-weight="700" fill="#211933">Tarifas e organização dos dados</text>
+<text x="194" y="505" font-size="24" font-weight="400" fill="#3B4653">TCC sobre 12 unidades comerciais. As bases para os</text>
+<text x="194" y="536" font-size="24" font-weight="400" fill="#3B4653">painéis em Power BI deram origem ao Vetor.</text>
+<path d="M194 556 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="595" font-size="31" font-weight="700" fill="#0A6B63">2022</text>
+<text x="194" y="593" font-size="28" font-weight="700" fill="#211933">Flexibilidade do consumo</text>
+<text x="194" y="624" font-size="24" font-weight="400" fill="#3B4653">Redução simulada de 10% no consumo das três horas</text>
+<text x="194" y="655" font-size="24" font-weight="400" fill="#3B4653">consecutivas de maior carga de cada uma das dez unidades</text>
+<text x="194" y="686" font-size="24" font-weight="400" fill="#3B4653">industriais.</text>
+<path d="M194 706 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="745" font-size="31" font-weight="700" fill="#0A6B63">2025</text>
+<text x="194" y="743" font-size="28" font-weight="700" fill="#211933">IPC-Varejista</text>
+<text x="194" y="774" font-size="24" font-weight="400" fill="#3B4653">O índice nasceu das métricas de cargas e energia e passou</text>
+<text x="194" y="805" font-size="24" font-weight="400" fill="#3B4653">a apoiar análises de concorrência.</text>
+<path d="M194 825 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="864" font-size="31" font-weight="700" fill="#0A6B63">2026</text>
+<text x="194" y="862" font-size="28" font-weight="700" fill="#211933">Pesquisa aplicada</text>
+<text x="194" y="893" font-size="24" font-weight="400" fill="#3B4653">Estudos sobre a abertura da baixa tensão, a flexibilidade da</text>
+<text x="194" y="924" font-size="24" font-weight="400" fill="#3B4653">demanda e a operação do sistema elétrico.</text>
 </g></svg>

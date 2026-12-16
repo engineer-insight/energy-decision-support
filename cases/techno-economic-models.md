@@ -1,16 +1,20 @@
 # Battery storage and investment feasibility
 
-**Felipe Figueiró** · [Portfolio](../README.md) · [Português](./techno-economic-models.pt-BR.md) · [Sources and methods](../sources.md)
+**Felipe Figueiró** • [Portfolio](../README.md) • [Português](./techno-economic-models.pt-BR.md) • [Sources and methods](../sources.md)
+
+A business that can move some of its electricity use outside peak hours may already be able to lower its bill before buying a battery. Crediting those savings to the battery would overstate the return on investment.
+
+In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I first estimated how much the business could save by rescheduling demand. I then calculated **how much more it could save by adding a battery**.
+
+## How tariff choice changes the baseline
+
+I modelled 12 commercial load profiles in the B3 tariff group in Energisa Minas Rio’s distribution area. Each profile used 12 MWh of electricity and generated 6 MWh of on-site solar power per year. For each one, I moved 15% of peak-period energy use to other hours.
+
+With only time-of-use pricing available, median annual savings from rescheduling were **BRL 207.45**. When eligible customers could also choose a hypothetical flat rate, median annual savings were **BRL 25.63**. The value of the same change in schedule depended on the tariff options available before and after the shift.
 
 ## How sensitive are returns to battery costs?
 
-In **independent research**, I simulated tariff arbitrage for 12 B3 commercial profiles in the Energisa Minas Rio distribution area. Each consumed 12 MWh per year and generated 6 MWh of local solar energy. After shifting 15% of peak-period energy, I evaluated a 2 kW battery with 8 kWh of nominal capacity.
-
-I separated the savings from rescheduling demand from the incremental benefit of storage. Holding battery capacity and load profiles constant, I varied the initial investment to identify which profiles still produced a positive net present value.
-
-[![Technical Note II, page 12, showing load shifting savings and the effect of battery cost on net present value](../figures/bess-2026-12-p12.png)](../figures/bess-2026-12-p12.png)
-
-[Technical Note II, revision 3, p. 12 · Independent research in Portuguese](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+Using the revised schedules, I modelled tariff arbitrage with a 2 kW battery rated at 8 kWh of storage. I varied the upfront cost while holding the load profiles and battery specifications constant.
 
 | Upfront investment | Profiles with positive net present value (NPV) |
 | ---: | ---: |
@@ -18,15 +22,21 @@ I separated the savings from rescheduling demand from the incremental benefit of
 | BRL 12,600 | 1 of 12 |
 | BRL 13,200 | 0 of 12 |
 
-At BRL 12,000, the two positive NPVs were **BRL 360.49 and BRL 787.35**. A 10% increase in upfront cost left no profile with positive NPV. A useful starting point is to estimate the savings achievable through load shifting alone.
+At BRL 12,000, the two positive NPVs over 15 years were **BRL 360.49 and BRL 787.35**. A 10% increase in upfront cost left none of the 12 profiles with a positive NPV.
+
+The first step in assessing a storage proposal is to compare the available tariffs against the operating schedules a business can accommodate. That baseline makes it possible to assess whether the additional savings from storage justify the quoted price at a particular site.
+
+[![Technical Note II, page 12, showing savings from rescheduling under each tariff scenario and the sensitivity of battery NPV to upfront cost](../figures/bess-2026-12-p12.png)](../figures/bess-2026-12-p12.png)
+
+[Technical Note II, revision 3, p. 12, in Portuguese](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
 
 ### Model assumptions
 
-The 15-year horizon included two years of tariff choice followed by 13 years on time-of-use pricing. I used a 6% annual real discount rate, annual operating costs of 0.5% of investment and cycle degradation. The battery charged from the grid between midnight and 4 a.m. I held prices and Brazil’s GD II distributed generation parameters at 2026 levels.
+The model allowed customers to choose their tariff for two years, followed by 13 years on time-of-use pricing. I used a 6% annual real discount rate, annual operating costs of 0.5% of upfront investment and degradation from battery cycling. The battery charged from the grid between midnight and 4 a.m. I held prices and Brazil’s GD II distributed generation parameters at 2026 levels.
 
-Only tariff arbitrage was included. Additional revenues, charging from surplus solar output and changes in network charges would require separate scenarios.
+The model covered tariff arbitrage alone. Charging from surplus solar output, earning additional revenue and accounting for future changes to the Fio B distribution charge would each require separate scenarios.
 
-[Technical Note II, p. 12](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) · [Tariff methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Other publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
+[Tariff methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) • [Other publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
 
 ## Consulting experience
 
@@ -34,4 +44,4 @@ I also conducted a market study on energy storage applications in Brazil. All nu
 
 ---
 
-[Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md)

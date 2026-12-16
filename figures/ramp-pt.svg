@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="848" viewBox="0 0 840 848" xml:lang="pt-BR" role="img" aria-labelledby="title description">
+  <title id="title">Vetor — Alta de 600 MW em três horas</title>
+  <desc id="description">Dois cenários hipotéticos, sem dados observados. No cenário A, a variação acumulada da carga residual é de 0, 600, 600 e 600 MW nas horas 0, 1, 2 e 3. No cenário B, é de 0, 200, 400 e 600 MW, respectivamente. A maior rampa em uma hora é de +600 MW/h em A e de +200 MW/h em B.</desc>
+  <rect width="840" height="848" rx="12" fill="white"/>
+  <rect width="8" height="848" rx="4" fill="#845BA5"/>
+  <g font-family="Arial, Liberation Sans, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round" fill="#17132C">
+    <text x="39" y="61" font-weight="700" font-size="44" letter-spacing="-0.9">Alta de 600 MW em três horas</text>
+    <text x="40" y="105" fill="#465263" font-size="29" letter-spacing="-0.3">Dois cenários hipotéticos, sem dados observados.</text>
+    <path d="M40 133H805" stroke="#E3DFE9" stroke-width="2"/>
+    <text x="40" y="180" font-size="29" font-weight="700" letter-spacing="-0.4">Variação acumulada da carga residual (MW)</text>
+    <path d="M118 230H766 M118 332H766 M118 434H766" stroke="#E3DFE9" stroke-width="2"/>
+    <path d="M118 230V536 M334 230V536 M550 230V536 M766 230V536" stroke="#E3DFE9" stroke-width="2" stroke-dasharray="5 7"/>
+    <path d="M118 536H766" stroke="#99A1AE" stroke-width="2"/>
+    <g fill="#465263" font-size="29" text-anchor="end">
+      <text x="88" y="240">600</text>
+      <text x="88" y="342">400</text>
+      <text x="88" y="444">200</text>
+      <text x="88" y="546">0</text>
+    </g>
+    <g fill="#465263" font-size="29" text-anchor="middle">
+      <text x="118" y="585">0</text>
+      <text x="334" y="585">1</text>
+      <text x="550" y="585">2</text>
+      <text x="766" y="585">3</text>
+      <text x="442" y="627">Horas desde o início</text>
+    </g>
+    <g fill="none" stroke-width="7">
+      <polyline id="scenario-a" points="118,536 334,230 550,230 766,230" stroke="#54217E"/>
+      <polyline id="scenario-b" points="118,536 334,434 550,332 766,230" stroke="#12675F" stroke-dasharray="17 14"/>
+    </g>
+    <g fill="#54217E">
+      <circle cx="118" cy="536" r="16"/>
+      <circle cx="334" cy="230" r="12"/>
+      <circle cx="550" cy="230" r="12"/>
+      <circle cx="766" cy="230" r="16"/>
+    </g>
+    <g fill="#12675F" stroke="white" stroke-width="3">
+      <rect x="110" y="528" width="16" height="16"/>
+      <rect x="322" y="422" width="24" height="24"/>
+      <rect x="538" y="320" width="24" height="24"/>
+      <rect x="758" y="222" width="16" height="16"/>
+    </g>
+    <g font-size="31" font-weight="700" letter-spacing="-0.35">
+      <text x="368" y="281" fill="#54217E">Cenário A</text>
+      <text x="579" y="409" fill="#12675F">Cenário B</text>
+    </g>
+    <path d="M40 656H805" stroke="#E3DFE9" stroke-width="2"/>
+    <text x="40" y="705" font-size="33" font-weight="700" letter-spacing="-0.45">Maior rampa em uma hora</text>
+    <rect x="39" y="730" width="373" height="90" rx="12" fill="#F3EDF8"/>
+    <rect x="432" y="730" width="373" height="90" rx="12" fill="#E5F3F1"/>
+    <path d="M64 775H126" stroke="#54217E" stroke-width="7"/>
+    <circle cx="95" cy="775" r="12" fill="#54217E"/>
+    <path d="M457 775H519" stroke="#12675F" stroke-width="7" stroke-dasharray="11 14"/>
+    <rect x="476" y="763" width="24" height="24" fill="#12675F" stroke="white" stroke-width="3"/>
+    <g font-size="35" font-weight="700" letter-spacing="-0.55">
+      <text x="148" y="787" fill="#54217E">A</text>
+      <text x="540" y="787" fill="#12675F">B</text>
+      <text x="195" y="787" fill="#54217E">+600 MW/h</text>
+      <text x="588" y="787" fill="#12675F">+200 MW/h</text>
+    </g>
+  </g>
+</svg>

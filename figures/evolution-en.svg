@@ -1,12 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc" xml:lang="en">
-<title id="title">From applied research to business</title><desc id="desc">Engineering, consulting and methodological development in electricity. Business application · Methodological development · Knowledge transfer.</desc>
-<rect width="900" height="320" rx="9" fill="#FFFFFF"/><rect width="8" height="320" rx="3" fill="#845BA5"/>
-<g font-family="Arial, Helvetica, sans-serif">
-<text x="32" y="39" font-size="28" fill="#17132C" font-weight="700">From applied research to business</text>
-<text x="32" y="66" font-size="17" fill="#56616E">Engineering, consulting and methodological development in electricity</text>
-<path d="M166 91 H734" stroke="#B5ADBF" stroke-width="2" fill="none"/>
-<circle cx="166" cy="91" r="5" fill="#54217E"/><rect x="32" y="104" width="268" height="166" rx="9" fill="#F1EBF6"/><text x="48" y="129" font-size="15" font-weight="700" fill="#54217E">2014–2025</text><text x="48" y="156" font-size="20" fill="#17132C" font-weight="700">GV Energy / ENGIE</text><line x1="48" y1="166" x2="284" y2="166" stroke="#54217E" stroke-opacity=".28"/><text x="48" y="188" font-size="16" fill="#394552">Modeling and optimization</text><text x="48" y="213" font-size="16" fill="#394552">Excel → SMART / SIGEnergy</text><text x="48" y="238" font-size="16" fill="#394552">Client-facing applications</text>
-<circle cx="450" cy="91" r="5" fill="#465263"/><rect x="316" y="104" width="268" height="166" rx="9" fill="#F3F4F6"/><text x="332" y="129" font-size="15" font-weight="700" fill="#465263">Since 2020</text><text x="332" y="156" font-size="20" fill="#17132C" font-weight="700">Academic collaboration</text><line x1="332" y1="166" x2="568" y2="166" stroke="#465263" stroke-opacity=".28"/><text x="332" y="188" font-size="16" fill="#394552">Load profiles · 2020</text><text x="332" y="213" font-size="16" fill="#394552">Gamification · 2022</text><text x="332" y="238" font-size="16" fill="#394552">AI and optimization · 2025</text>
-<circle cx="734" cy="91" r="5" fill="#12675F"/><rect x="600" y="104" width="268" height="166" rx="9" fill="#E5F3F1"/><text x="616" y="129" font-size="15" font-weight="700" fill="#12675F">Since 2025</text><text x="616" y="156" font-size="20" fill="#17132C" font-weight="700">Independent work</text><line x1="616" y1="166" x2="852" y2="166" stroke="#12675F" stroke-opacity=".28"/><text x="616" y="188" font-size="16" fill="#394552">IPC-Varejista and Vetor</text><text x="616" y="213" font-size="16" fill="#394552">Feasibility studies</text><text x="616" y="238" font-size="16" fill="#394552">Research and regulation</text>
-<text x="450" y="299" text-anchor="middle" font-size="16" fill="#56616E">Business application · Methodological development · Knowledge transfer</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="934" viewBox="0 0 900 934" role="img" aria-labelledby="t d" xml:lang="en"><title id="t">How the projects evolved</title><desc id="d">2014 Energy management Excel models to reconcile energy contracts with actual use and compare procurement options. 2017 SMART / SIGEnergy INPI registered the SIG ENERGY / SMART DATA software, listing me as a co-author. 2018 Load profile research Research on how the timing of demand affects the choice of tariff at each site. 2020 Tariffs and data management Thesis on 12 commercial sites. The datasets I built for Power BI dashboards grew into Vetor. 2022 Demand flexibility A simulated 10% reduction in consumption over the three consecutive peak hours at each of ten industrial sites. 2025 IPC-Varejista The index grew out of tracking sites and energy volumes. Retailers use it to assess competition. 2026 Applied research Studies on retail choice for low-voltage customers, demand flexibility and power system operations.</desc>
+<rect width="900" height="934" rx="10" fill="white"/><rect width="8" height="934" rx="3" fill="#845BA5"/>
+<g font-family="Arial, Liberation Sans, Helvetica, sans-serif"><path d="M149 109 V823" fill="none" stroke="#C7C2D6" stroke-width="3"/>
+<circle cx="149" cy="109" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="228" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="347" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="466" r="10" fill="#54217E" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="585" r="10" fill="#0A6B63" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="704" r="10" fill="#0A6B63" stroke="#fff" stroke-width="3"/>
+<circle cx="149" cy="823" r="10" fill="#0A6B63" stroke="#fff" stroke-width="3"/>
+<text x="35" y="56" font-size="40" font-weight="700" fill="#211933">How the projects evolved</text>
+<text x="666" y="54" font-size="30" font-weight="700" fill="#562380">2014 – 2026</text>
+<text x="35" y="119" font-size="31" font-weight="700" fill="#54217E">2014</text>
+<text x="194" y="117" font-size="28" font-weight="700" fill="#211933">Energy management</text>
+<text x="194" y="148" font-size="24" font-weight="400" fill="#3B4653">Excel models to reconcile energy contracts with actual use</text>
+<text x="194" y="179" font-size="24" font-weight="400" fill="#3B4653">and compare procurement options.</text>
+<path d="M194 199 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="238" font-size="31" font-weight="700" fill="#54217E">2017</text>
+<text x="194" y="236" font-size="28" font-weight="700" fill="#211933">SMART / SIGEnergy</text>
+<text x="194" y="267" font-size="24" font-weight="400" fill="#3B4653">INPI registered the SIG ENERGY / SMART DATA software,</text>
+<text x="194" y="298" font-size="24" font-weight="400" fill="#3B4653">listing me as a co-author.</text>
+<path d="M194 318 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="357" font-size="31" font-weight="700" fill="#54217E">2018</text>
+<text x="194" y="355" font-size="28" font-weight="700" fill="#211933">Load profile research</text>
+<text x="194" y="386" font-size="24" font-weight="400" fill="#3B4653">Research on how the timing of demand affects the choice of</text>
+<text x="194" y="417" font-size="24" font-weight="400" fill="#3B4653">tariff at each site.</text>
+<path d="M194 437 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="476" font-size="31" font-weight="700" fill="#54217E">2020</text>
+<text x="194" y="474" font-size="28" font-weight="700" fill="#211933">Tariffs and data management</text>
+<text x="194" y="505" font-size="24" font-weight="400" fill="#3B4653">Thesis on 12 commercial sites. The datasets I built for</text>
+<text x="194" y="536" font-size="24" font-weight="400" fill="#3B4653">Power BI dashboards grew into Vetor.</text>
+<path d="M194 556 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="595" font-size="31" font-weight="700" fill="#0A6B63">2022</text>
+<text x="194" y="593" font-size="28" font-weight="700" fill="#211933">Demand flexibility</text>
+<text x="194" y="624" font-size="24" font-weight="400" fill="#3B4653">A simulated 10% reduction in consumption over the three</text>
+<text x="194" y="655" font-size="24" font-weight="400" fill="#3B4653">consecutive peak hours at each of ten industrial sites.</text>
+<path d="M194 675 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="714" font-size="31" font-weight="700" fill="#0A6B63">2025</text>
+<text x="194" y="712" font-size="28" font-weight="700" fill="#211933">IPC-Varejista</text>
+<text x="194" y="743" font-size="24" font-weight="400" fill="#3B4653">The index grew out of tracking sites and energy volumes.</text>
+<text x="194" y="774" font-size="24" font-weight="400" fill="#3B4653">Retailers use it to assess competition.</text>
+<path d="M194 794 H862" stroke="#E2DCE8" stroke-width="1.5"/>
+<text x="35" y="833" font-size="31" font-weight="700" fill="#0A6B63">2026</text>
+<text x="194" y="831" font-size="28" font-weight="700" fill="#211933">Applied research</text>
+<text x="194" y="862" font-size="24" font-weight="400" fill="#3B4653">Studies on retail choice for low-voltage customers, demand</text>
+<text x="194" y="893" font-size="24" font-weight="400" fill="#3B4653">flexibility and power system operations.</text>
 </g></svg>

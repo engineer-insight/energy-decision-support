@@ -1,43 +1,49 @@
-# Inteligência de preços: PLD e previsão de bandeiras tarifárias
+# Análise do PLD e previsão de bandeiras tarifárias
 
-**Felipe Figueiró** · Estudos de preços desde 2018, aproximadamente
+**Felipe Figueiró** • [Portfólio](../README.pt-BR.md) • [English](./pld-and-tariff-flags.md) • [Fontes e métodos](../sources.md)
 
-[Portfólio](../README.pt-BR.md) · [English](./pld-and-tariff-flags.md) · [Fontes e métodos](../sources.md)
+Nos primeiros 26 dias de novembro de 2026, o Preço de Liquidação das Diferenças (PLD) médio no Sudeste/Centro-Oeste subiu **R$ 0,77/MWh** em relação aos mesmos dias de outubro. Às 20h, a alta média foi de **R$ 113,47/MWh**.
 
-## Problema de engenharia e negócio
+Na [edição de 26 de novembro da minha newsletter](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md), comparei os preços hora a hora para estimar o que essa diferença representaria para uma comercializadora varejista.
 
-Antecipar a evolução dos custos de energia envolve compreender tanto o Preço de Liquidação das Diferenças (PLD), relevante à exposição e ao planejamento no ACL, quanto o acionamento de bandeiras tarifárias, relevante ao custo de energia dos consumidores regulados. Embora relacionados às condições de operação do SIN, são objetos de previsão distintos.
+## O custo de ficar descoberto às 20h
 
-O PLD é uma variável de preço, com granularidade temporal e submercado definidos pela CCEE. A bandeira é uma decisão regulatória mensal da ANEEL, baseada nos critérios de acionamento aplicáveis a cada período. A avaliação de risco precisa considerar essas diferenças.
+| PLD médio no SE/CO (R$/MWh) | 1 a 26 de outubro | 1 a 26 de novembro | Variação |
+| :--- | ---: | ---: | ---: |
+| Todas as horas | 88,92 | 89,69 | +0,77 |
+| Às 18h | 299,51 | 212,64 | −86,87 |
+| Às 20h | 163,53 | 277,00 | +113,47 |
 
-## Pesquisa, desenvolvimento e melhorias
+Se uma varejista tivesse **1 MWh descoberto às 20h de cada dia** nos dois períodos, a diferença de preço teria acrescentado cerca de **R$ 2.950** ao custo de novembro. Para esse exemplo, multipliquei os 26 MWh de exposição pela alta média das 20h. O efeito na fatura do consumidor depende do contrato.
 
-Comecei a acompanhar as bandeiras tarifárias e o PLD na GV Energy e na ENGIE Soluções. Organizei séries de preços e operação com o Vetor para estudar como as condições do sistema afetam a leitura de custos de cada consumidor.
+Às 18h, o preço caiu. Para avaliar se vale ajustar a compra de energia, é preciso identificar em quais horas o consumo da carteira supera o volume contratado. O [balanço horário de energia](./energy-optimization.pt-BR.md) permite localizar essas diferenças.
 
-A linha relaciona o acompanhamento do preço às condições hidrológicas, à evolução da operação, às informações do Programa Mensal da Operação (PMO) e à interpretação das regras vigentes de acionamento das bandeiras. Sua evolução acompanha mudanças na formação de preços e na regulamentação. O histórico da CCEE distingue os preços semanais até 2020 dos preços horários a partir de 2021; comparações e modelos devem respeitar essa mudança de granularidade.
+## Do acompanhamento de preços à previsão de bandeiras
 
-A previsão de bandeiras deve ser tratada como classificação de cenários regulatórios, não como simples extrapolação do histórico das cores. Boletins InfoBandeira apresentam memórias de cálculo e critérios relacionados ao PLD e ao risco hidrológico. As versões aplicáveis a cada período são essenciais para interpretar previsões retrospectivas.
+Comecei a acompanhar o PLD e as bandeiras tarifárias por volta de 2018, durante minha trajetória na GV Energy e na ENGIE Soluções. Em 2021, passei a fazer uma análise semanal do PLD. Em 2025, o trabalho ganhou o formato de newsletter.
 
-## Aplicação empresarial e contribuição ao setor
+Usei o [Vetor](./sector-intelligence.pt-BR.md) para organizar as séries de preços e de operação do Sistema Interligado Nacional. Relacionei a evolução dos preços às condições hidrológicas e às informações do Programa Mensal da Operação (PMO). A aplicação depende de como o consumidor compra energia.
 
-As duas frentes são complementares: no mercado livre, a análise de PLD informa estudos de risco, exposição contratual e cenários de contratação; no mercado regulado, a antecipação de bandeiras contribui para avaliar impactos na fatura e no planejamento de custos dos consumidores. Ambas apoiam a comunicação de cenários energéticos em consultoria e inteligência de mercado.
+**No mercado livre**, analiso a exposição por horário e submercado para comparar cenários de contratação. Ao trabalhar com séries longas da Câmara de Comercialização de Energia Elétrica (CCEE), considero a mudança de periodicidade do PLD, semanal até 2020 e horário a partir de 2021.
+
+**No mercado regulado**, o consumidor precisa prever quanto reservar para um possível adicional na próxima fatura. Para estimá-lo, avalio quais bandeiras são compatíveis com os cenários de PLD e risco hidrológico, conforme os critérios de acionamento de cada período. Os boletins InfoBandeira documentam os cálculos. A Agência Nacional de Energia Elétrica (ANEEL) define a bandeira de cada mês.
 
 ## Análises de mercado publicadas
 
-| Registro | Evidência |
+| Publicação | O que a análise mostra |
 | :--- | :--- |
-| [Jornal Pequeno, 22/09/2025](https://jornalpequeno.com.br/2025/09/22/ons-garante-energia-ate-2026/) | Menção nominal a análises de PLD e risco de bandeira vermelha patamar 2 no contexto das condições de operação. |
-| [TAGD — Preço da energia sobe e desafia operação do sistema elétrico, 2026](https://tagdlaw.com.br/preco-da-energia-sobe-e-desafia-operacao-do-sistema-eletrico/) | Reprodução de cálculo e análise do PLD de janeiro de 2026 no SE/CO. Trata-se de análise de preços observados, não de previsão validada. |
-| [Inteligência do Setor Elétrico, 26/11/2026](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf) | Newsletter autoral. Compara o PLD horário no SE/CO nos primeiros 26 dias de outubro e novembro e registra a projeção de dezembro na data da edição. [Exemplo de exposição varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md). |
+| [Jornal Pequeno, 22/09/2025](https://jornalpequeno.com.br/2025/09/22/ons-garante-energia-ate-2026/) | A reportagem cita minha análise do PLD e do risco de acionamento da bandeira vermelha, patamar 2, diante das condições de operação do sistema. |
+| [TAGD, Preço da energia sobe e desafia operação do sistema elétrico, 2026](https://tagdlaw.com.br/preco-da-energia-sobe-e-desafia-operacao-do-sistema-eletrico/) | O texto reproduz meu cálculo e minha análise do PLD observado em janeiro de 2026 no SE/CO. |
+| [Inteligência do Setor Elétrico, 26/11/2026](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf) | Na mesma edição em que comparei outubro e novembro, registrei minha projeção de PLD para dezembro de 2026. |
 
-A avaliação da precisão de uma previsão exige comparar a projeção original com o valor realizado para o mesmo horizonte.
+A comparação entre outubro e novembro usa os preços observados até 26 de novembro. Para medir a precisão de uma previsão, é preciso comparar a projeção original com o resultado observado para o mesmo período e, no caso das bandeiras, considerar as regras vigentes à época.
 
 ## Fontes institucionais e conexões
 
-[CCEE — PLD horário e histórico semanal](https://dadosabertos.ccee.org.br/dataset/pld_horario) · [CCEE — PLD médio mensal](https://dadosabertos.ccee.org.br/dataset/pld_media_mensal) · [InfoPLD e histórico de boletins](https://www.ccee.org.br/pt/dados-e-analises/dados-pld) · [ANEEL — adicionais e acionamentos das bandeiras](https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias) · [Dados abertos ONS](https://dados.ons.org.br/).
+[PLD horário e histórico semanal da CCEE](https://dadosabertos.ccee.org.br/dataset/pld_horario) • [PLD médio mensal da CCEE](https://dadosabertos.ccee.org.br/dataset/pld_media_mensal) • [InfoPLD e histórico de boletins](https://www.ccee.org.br/pt/dados-e-analises/dados-pld) • [Adicionais e acionamentos das bandeiras pela ANEEL](https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias) • [Dados abertos do ONS](https://dados.ons.org.br/)
 
-[Previsão de consumo](./forecasting.pt-BR.md) · [Vetor](./sector-intelligence.pt-BR.md) · [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Sistemas e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Mercado livre e varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md).
+[Previsão de consumo](./forecasting.pt-BR.md) • [Vetor](./sector-intelligence.pt-BR.md) • [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) • [Sistemas e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) • [Mercado livre e varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
 
 ---
 
-[Direitos e condições de uso](../COPYRIGHT.md).
+[Direitos e condições de uso](../COPYRIGHT.md)

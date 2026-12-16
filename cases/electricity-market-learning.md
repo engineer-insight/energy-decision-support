@@ -1,33 +1,42 @@
 # A Jornada do Mercado Livre de Energia
 
-**Felipe Figueiró** · Open digital learning resource · [Português](./electricity-market-learning.pt-BR.md) · [Portfolio](../README.md)
+**Felipe Figueiró** | An open, interactive guide to Brazil's electricity market  
+[Português](./electricity-market-learning.pt-BR.md) • [Portfolio](../README.md)
 
-[**Project overview**](https://axionnenergia.com/leituras/mercado-livre) · [**Read the nine sections**](https://axionnenergia.com/leituras/mercado-livre/ler) · [**Try the guided experience**](https://axionnenergia.com/leituras/mercado-livre/jornada) · All three resources are in Portuguese.
+[**Project overview**](https://axionnenergia.com/leituras/mercado-livre) • [**Read the nine sections**](https://axionnenergia.com/leituras/mercado-livre/ler) • [**Try the guided experience**](https://axionnenergia.com/leituras/mercado-livre/jornada)
 
-## What does a customer need to know before comparing offers?
+All three resources are in Portuguese.
 
-An advertised discount means little until customers know which part of their bill it applies to. I wrote and edited this guide to connect the history of Brazil’s electricity market opening with decisions facing households and small businesses.
+## How much does a 20% discount cut the bill?
 
-The [full guide](https://axionnenergia.com/leituras/mercado-livre/ler) traces the opening of the market since 1995 using official sources. First published in March 2026, it was revised on 13 August 2026. The regulatory timeline reflects that revision date.
+A household receives an offer for a 20% discount. With a current bill of R$1,000, the family might expect to pay R$800. The first thing to check is which charges qualify for the discount.
 
-## From applied research to learning design
+In this hypothetical example, the discount applies to R$600 of the bill. The remaining R$400 stays the same. The household saves R$120. **A 20% discount on the eligible charges cuts the total bill by 12%.**
 
-| Perspective | Question explored |
+![Illustrative example. Eligible charges fall from R$600 to R$480. The other R$400 stays the same and the total falls from R$1,000 to R$880.](../figures/bill-discount-en.svg)
+
+I wrote and edited this guide to help households and small businesses assess offers using their own bills. The [nine sections](https://axionnenergia.com/leituras/mercado-livre/ler) trace the opening of Brazil's electricity market since 1995, drawing on official sources. In the interactive version, readers make the decisions a prospective customer faces.
+
+## What readers learn from each choice
+
+I designed **12 scenarios** for the [guided experience](https://axionnenergia.com/leituras/mercado-livre/jornada). Readers choose a setting, such as a household or a small business, and receive an explanation after each choice.
+
+| Step | What the reader needs to work out |
 | :--- | :--- |
-| Customer | What information is missing when comparing a new offer with the current bill? |
-| Commercial relationship | How does the contract handle price changes and cancellation? Who provides support after a switch? |
-| Regulation | Which responsibilities belong to the supplier and which remain with the distribution utility? |
-| Retail economics | Does the customer stay long enough for the retailer to recover acquisition and service costs? |
-| Technology | How do metering, billing and digital support affect the cost of serving many small accounts? |
+| Read the bill | Which charges should I compare and which will remain after I switch? |
+| Compare offers | Which charges qualify for the discount? How could the price change and what would it cost to leave? |
+| Get support | After I sign, which issues go to the supplier and which stay with the distribution utility? |
 
-## How the guided experience works
+Readers can revisit a review notebook and answer six final questions. Five correct answers qualify them for a symbolic certificate of completion. It carries no professional qualification. The browser stores progress locally and no registration is required.
 
-In the [interactive version](https://axionnenergia.com/leituras/mercado-livre/jornada), readers can select a household or small business setting. They receive feedback on each choice across **12 scenarios** in three topics covering bills, offer comparison and customer support after signing a contract.
+## The same bill from the retailer's perspective
 
-Readers can revisit a summary notebook and take a six-question review. At least five correct answers qualify them for a **symbolic certificate of completion** for this informal course. It carries no professional qualification. Progress is stored in the browser and no registration is required.
+For a supplier serving many small accounts, the question is whether the margin over the life of each account covers the cost of acquiring and serving that customer. Metering, billing and digital support all affect that cost. I also explore this issue in [IPC-Varejista](./retail-intelligence.md) and encountered it when our team automated bill processing in [SMART](./corporate-energy-management.md).
 
-[Portfolio](../README.md) · [Electricity market and retail research](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md) · [Sources](../sources.md)
+The first edition appeared in March 2026. The regulatory timeline reflects the revision of 13 August 2026.
+
+[Portfolio](../README.md) • [Electricity market and retail research](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md) • [Sources](../sources.md)
 
 ---
 
-[Copyright and permitted use](../COPYRIGHT.md).
+[Copyright and permitted use](../COPYRIGHT.md)

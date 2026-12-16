@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="576" viewBox="0 0 840 576" xml:lang="pt-BR" role="img" aria-labelledby="title description">
+<title id="title">Desconto de 20% em parte da conta</title>
+<desc id="description">Neste exemplo fictício, o desconto de 20% reduz uma parcela de R$ 600 para R$ 480. Os outros R$ 400 permanecem iguais. A conta cai de R$ 1.000 para R$ 880, uma economia de R$ 120 ou 12% do total original.</desc>
+<defs>
+  <linearGradient id="offer" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop stop-color="#341956"/>
+    <stop offset="1" stop-color="#572385"/>
+  </linearGradient>
+  <clipPath id="original"><rect x="40" y="185" width="760" height="106" rx="10"/></clipPath>
+  <clipPath id="discount"><rect x="40" y="369" width="668.8" height="106" rx="10"/></clipPath>
+</defs>
+<rect width="840" height="576" rx="12" fill="white"/>
+<rect width="8" height="576" rx="4" fill="#845BA5"/>
+<g font-family="Arial, Liberation Sans, Helvetica, sans-serif" fill="#17132C" font-weight="700">
+  <text x="40" y="56" font-size="42" letter-spacing="-0.75">Desconto de 20% em parte da conta</text>
+  <text x="40" y="98" font-size="29" font-weight="400" fill="#465263">Exemplo fictício de uma oferta de energia</text>
+  <path d="M40 122H800" stroke="#E3DFE9" stroke-width="2"/>
+  <text x="40" y="167" font-size="33">Conta original</text>
+  <text x="800" y="167" text-anchor="end" font-size="36">R$ 1.000</text>
+  <g clip-path="url(#original)">
+    <rect x="40" y="185" width="304" height="106" fill="#E7DBF2"/>
+    <rect x="344" y="185" width="456" height="106" fill="url(#offer)"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="192" y="225" font-size="29" font-weight="400">Outros itens</text>
+    <text x="192" y="272" font-size="39">R$ 400</text>
+    <text x="572" y="225" font-size="29" font-weight="400" fill="white">Parcela elegível</text>
+    <text x="572" y="272" font-size="39" fill="white">R$ 600</text>
+  </g>
+  <text x="40" y="351" font-size="33">Conta com a oferta</text>
+  <text x="708.8" y="351" text-anchor="end" font-size="36">R$ 880</text>
+  <g clip-path="url(#discount)">
+    <rect x="40" y="369" width="304" height="106" fill="#E7DBF2"/>
+    <rect x="344" y="369" width="364.8" height="106" fill="url(#offer)"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="192" y="409" font-size="29" font-weight="400">Outros itens</text>
+    <text x="192" y="456" font-size="39">R$ 400</text>
+    <text x="526.4" y="409" font-size="29" font-weight="400" fill="white">Com 20% de desconto</text>
+    <text x="526.4" y="456" font-size="39" fill="white">R$ 480</text>
+  </g>
+  <path d="M800 293V474" stroke="#9CBFB9" stroke-dasharray="6 6" stroke-width="2.5" fill="none"/>
+  <path d="M719 422H790M731 410L719 422L731 434M778 410L790 422L778 434" stroke="#12675F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="40" y="499" width="760" height="61" rx="10" fill="#E5F3F1"/>
+  <text x="420" y="542" font-size="36" fill="#12675F" text-anchor="middle" letter-spacing="-0.45">Economia de R$ 120, ou 12% da conta</text>
+</g>
+</svg>
