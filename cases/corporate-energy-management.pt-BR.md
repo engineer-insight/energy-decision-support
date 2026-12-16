@@ -1,6 +1,6 @@
 # SMART / SIGEnergy
 
-**Transformação digital e desenvolvimento de produtos na gestão de energia**
+**Gestão de energia para clientes com várias unidades consumidoras**
 
 Felipe Figueiró | GV Energy e ENGIE Soluções
 
@@ -10,7 +10,7 @@ Felipe Figueiró | GV Energy e ENGIE Soluções
 
 Quando uma grande rede varejista entrou na carteira da GV Energy, cada nova unidade trouxe mais uma fatura para ler, conferir e consolidar nos relatórios mensais. A equipe digitava os dados em planilhas. Para atender uma carteira maior, precisávamos reduzir o trabalho que se repetia a cada fechamento.
 
-Participei da concepção do SMART, liderei a frente técnica e atuei como Product Owner e gestor do projeto. Para a primeira versão do produto (MVP), priorizamos a captura automática dos dados das faturas e sua organização por unidade consumidora e período.
+Participei da concepção do SMART, liderei a frente técnica e atuei como Product Owner e gestor do projeto. Na primeira versão, automatizamos a captura dos dados das faturas e organizamos o banco de dados por unidade consumidora e período.
 
 ![Faturas, medições horárias da CCEE e contratos alimentavam o SMART. A equipe consultava históricos e calculava balanços de energia. Os clientes acompanhavam o consumo por unidade.](../figures/smart-pt.svg)
 
@@ -18,7 +18,7 @@ Participei da concepção do SMART, liderei a frente técnica e atuei como Produ
 
 ## Da captura de faturas aos painéis dos clientes
 
-Conduzi os testes e a contratação de uma solução externa de coleta de faturas e extração de dados por reconhecimento óptico de caracteres (OCR). Apoiei a implantação dessa solução no SMART. Com os dados estruturados, a equipe podia usar o mesmo histórico para conferir o faturamento, analisar a sazonalidade do consumo e preparar os painéis dos clientes.
+Conduzi os testes e a contratação de uma solução externa de coleta de faturas e extração de dados por reconhecimento óptico de caracteres (OCR). Ajudei a integrar essa solução ao SMART. A equipe passou a usar o mesmo histórico para conferir o faturamento, analisar a sazonalidade do consumo e preparar os painéis dos clientes.
 
 ## A engenharia que antecedeu o sistema
 
@@ -52,11 +52,12 @@ O trabalho iniciado na GV Energy continuou na ENGIE Soluções. Acompanhei a tra
 
 ## Registro e autoria
 
-Sou um dos seis coautores do programa de computador **SIG ENERGY / SMART DATA**, registrado no Instituto Nacional da Propriedade Industrial (INPI).
+O Instituto Nacional da Propriedade Industrial (INPI) me identifica como um dos seis criadores do **SIG ENERGY / SMART DATA**, registro **BR 51 2017 000285-1**. A titular é a GV Energia Comércio e Serviços Ltda.
 
-| Registro | Depósito | Concessão |
+| Publicação do INPI | Data | Revista da Propriedade Industrial |
 | :--- | :--- | :--- |
-| BR 51 2017 000285-1 | 23/03/2017 | 30/05/2017 |
+| Pedido de registro | 11/04/2017 | [Nº 2.414, p. 7](https://revistas.inpi.gov.br/pdf/Programa_de_computador2414.pdf#page=7) |
+| Concessão do registro | 30/05/2017 | [Nº 2.421, pp. 308–309](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) |
 
 [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Registro e fontes do caso](../sources.md#smart)
 

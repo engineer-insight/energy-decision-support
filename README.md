@@ -1,14 +1,12 @@
 # ![Methods and applications in energy | Felipe Figueiró](./assets/header-en.svg)
 
-Methods and economic feasibility
+[Português](./README.pt-BR.md) | **English** | [Professional profile](https://github.com/engineer-insight) | [Lattes CV](https://lattes.cnpq.br/5377588541788563) | [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-[Português](./README.pt-BR.md) • **English** • [Professional profile](https://github.com/engineer-insight) • [Lattes CV](https://lattes.cnpq.br/5377588541788563) • [ORCID](https://orcid.org/0009-0004-5838-2555)
+When a retail chain became a GV Energy customer, each store added another electricity bill to our monthly workload. I led the technical work on [SMART / SIGEnergy](./cases/corporate-energy-management.md). We automated data capture from bills and used the same records to reconcile electricity use against contracts and build customer dashboards. Brazil’s National Institute of Industrial Property (INPI) lists me as one of the six creators of [SIG ENERGY / SMART DATA, registered in 2017](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308).
 
-In 2014, I started building Excel models to reconcile customers’ electricity use with their contracts. Some of those calculations became part of [SMART / SIGEnergy](./cases/corporate-energy-management.md). Load forecasting and optimisation have remained central to my consulting work and [applied research](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md).
+Years later, I returned to the question of scale from an electricity supplier’s perspective. In [IPC-Varejista](./cases/retail-intelligence.md), I compared consumption per site across the two registration procedures used by Brazil’s electricity trading chamber (CCEE). Sites registered via the simplified API procedure used less electricity on average. At [June 2026 consumption levels](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md), a retailer would have to serve about **44.5% more sites** in the API group to sell the same volume as in the conventional group. The comparison helps retailers plan for billing and customer service workloads.
 
-In 2018, I began looking at how the timing of electricity use affects tariff choice. That research led me to study what happens on the grid when many customers shift demand to the same hours.
-
-[Academic and professional milestones](./academic-foundations.md) • [How Vetor supports my research](./cases/sector-intelligence.md)
+[Academic and professional milestones](./academic-foundations.md) • [Applied research](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md) • [How I use Vetor](./cases/sector-intelligence.md)
 
 ## Selected cases
 
@@ -16,9 +14,9 @@ In 2018, I began looking at how the timing of electricity use affects tariff cho
 
 | Project | Decision | My contribution |
 | :--- | :--- | :--- |
-| **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | How can we serve more sites when checking bills already takes up so much staff time? | I led the technical work, managed the project and set up the Data Management team. [Diagram](./figures/smart-en.svg) |
+| **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | How could we process more bills each month? | As product owner and project manager, I set priorities with users. I also started the Data Management team, which grew to four people. [Diagram](./figures/smart-en.svg) |
 | **[Commercial strategy](./cases/commercial-intelligence.md)** | Which services should we offer a retail chain and how should we price them? | I helped design service packages and automated calculations in our pricing spreadsheet. |
-| **[IPC-Varejista](./cases/retail-intelligence.md)** | Where should a retailer expand its portfolio? | I built indicators to assess competition and screen acquisitions. I use retail portfolios as a benchmark to study market access for low-voltage customers. |
+| **[IPC-Varejista](./cases/retail-intelligence.md)** | Where should a retailer expand and which competitors should it assess? | I compared retailers’ market shares across distribution service areas. Companies used the analysis to screen potential acquisitions. |
 | **[Electricity market guide](./cases/electricity-market-learning.md)** | How much of the advertised discount reaches the customer’s bill? | I created 12 interactive scenarios to help readers compare offers and understand contracts. |
 
 ### Procurement and electricity costs
@@ -33,46 +31,48 @@ In 2018, I began looking at how the timing of electricity use affects tariff cho
 
 | Project | Decision | My contribution |
 | :--- | :--- | :--- |
-| **[Vetor](./cases/sector-intelligence.md)** | Which hours and regions warrant closer attention when demand changes quickly? | I expanded the Power BI datasets I began building in 2020 and refined the connectors I use in power system research. |
+| **[Vetor](./cases/sector-intelligence.md)** | Which hours and regions warrant closer attention when demand changes quickly? | I brought together data on demand, generation by source and power flows between regions to study ramp rates. |
 | **[Renewable curtailment](./cases/curtailment-and-distribution.md)** | When should a generator revise a plant's delivery forecast? | I compared recurring restrictions by plant and assessed how their timing affects contract exposure. |
-| **[Battery economics](./cases/techno-economic-models.md)** | Does a battery pay for itself once demand has been shifted? | I isolated the battery's additional savings and tested the investment across 12 commercial load profiles. |
+| **[Battery economics](./cases/techno-economic-models.md)** | Does a battery pay for itself once demand has been shifted? | I studied the Brazilian storage market for a consulting client. In separate research, I modelled battery returns for 12 commercial load profiles. |
 
-## From energy management to market research
+## From energy management to applied research
 
-When a retail chain joined GV Energy's customer base, each new store added another bill to the monthly workload. I helped create [**SMART / SIGEnergy**](./cases/corporate-energy-management.md) to automate this work. Years later, I developed [**IPC-Varejista**](./cases/retail-intelligence.md) to study retail competition, including how the number of sites served affects a supplier's expansion plans.
+In 2014, I began building Excel models to reconcile meter readings with electricity contracts. We later incorporated some of those calculations into [SMART / SIGEnergy](./cases/corporate-energy-management.md). In 2018, I began studying how the timing of electricity use affects tariff choice. More recently, I have examined what happens on the grid when many customers shift demand to the same hours.
+
+The datasets I built for Power BI dashboards in 2020 grew into [Vetor](./cases/sector-intelligence.md). I refined the data connectors over time and added power system operating data. I now use these records to investigate how other generators and interregional power flows respond as solar output falls in the late afternoon.
 
 ![Projects from 2014 to 2026. Energy management models, the 2017 SMART registration, load profiles since 2018, the first Vetor datasets in 2020, industrial demand in 2022, IPC-Varejista in 2025 and current research.](./figures/evolution-en.svg)
 
 ## Selected research in figures
 
-The IPC-Varejista and Curtailment Index dashboards present selected indicators used in research and consulting.
+The March dashboard covers conventional CCEE registrations. In June, I added sites registered through the simplified API procedure. The difference between the two totals reflects both the change in coverage and changes in the underlying portfolios.
 
 | [IPC-Varejista](./cases/retail-intelligence.md) | [API registrations](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md) | [Renewable curtailment](./cases/curtailment-and-distribution.md) |
 | :---: | :---: | :---: |
 | <a href="https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/ipc-2026-03-p1.png"><img src="https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/ipc-2026-03-p1.png" width="240" alt="March 2026 IPC dashboard with rankings, scatter plot, map and a series covering 38,963 load units"></a> | <a href="https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/varejo-2026-06-p2.png"><img src="https://raw.githubusercontent.com/engineer-insight/brazil-electricity-market/main/ipc-varejista/figures/varejo-2026-06-p2.png" width="240" alt="Consumption per load unit of 43.07 MWh for conventional registrations and 29.80 MWh for API registrations"></a> | <a href="https://raw.githubusercontent.com/engineer-insight/brazil-power-system-flexibility/main/curtailment/figures/curtailment-2026-09-p3.png"><img src="https://raw.githubusercontent.com/engineer-insight/brazil-power-system-flexibility/main/curtailment/figures/curtailment-2026-09-p3.png" width="240" alt="Wind curtailment fell to 3.46 TWh in September while solar rose to 1.65 TWh"></a> |
-| I compared portfolio size and growth across 120 retailers. | I grouped registrations by procedure and compared consumption per load unit. | I compared the rise in solar curtailment with the decline in wind curtailment. |
+| The dashboard covers 120 retailers and 38,963 sites. | Average consumption per site was 43.07 MWh for conventional registrations and 29.80 MWh for API registrations. | Combined wind and solar curtailment fell 9.0%. Solar curtailment rose from 1.60 to 1.65 TWh. |
 | [March 2026 • PDF](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) | [June 2026 • PDF](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06_Evolucao_Varejo_API_Felipe_Figueiro.pdf) | [September 2026 • PDF](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) |
 
 [PUCRS thesis](https://hdl.handle.net/10923/27902) • [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) • [Interactive guide](https://axionnenergia.com/leituras/mercado-livre/jornada)
 
-## Scientific foundations
+## Academic projects
 
-| Year | Academic work | Connection to practice |
-| :--- | :--- | :--- |
-| 2020 | [Electrical Engineering, PUCRS](https://hdl.handle.net/10923/27902) | Load profiles and tariff optimization for multisite commercial consumers. |
-| 2022 | MBA in Leadership, Innovation and Management 4.0, PUCRS | Gamification in energy management. Simulated peak reductions at ten industrial sites. [Brief in Portuguese (PDF)](./research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) |
-| 2025 | MBA in Competitive Intelligence and Marketing Innovation, Uniamérica/Descomplica | Genetic algorithms and generative AI in research on commercial prospecting in electricity markets. |
+| Programme | Research topic |
+| :--- | :--- |
+| [Electrical Engineering, PUCRS (2020)](https://hdl.handle.net/10923/27902) | I compared the load profiles of 12 commercial sites to assess the choice between Brazil’s time-of-use and conventional tariffs. |
+| MBA in Leadership, Innovation and Management 4.0, PUCRS (2022) | I proposed a competition among ten industrial sites and simulated a 10% reduction in consumption over three consecutive hours at each site. [Brief in Portuguese (PDF)](./research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) |
+| MBA in Competitive Intelligence and Marketing Innovation, Uniamérica/Descomplica | I studied how genetic algorithms and generative AI could help identify prospective customers in the electricity market. |
 
 [Academic foundations and chronology](./academic-foundations.md).
 
-## Studies and publications
+## Research and regulatory contributions
 
-- **Tariffs and networks:** [PUCRS engineering thesis](https://hdl.handle.net/10923/27902), [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) and [research findings](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md#independent-research-findings). The studies document the progression from load-profile analysis to joint assessment of tariff suitability and load-restoration effects on networks.
-- **Regulatory participation:** [documentary record of CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md), including Joint Technical Note 14/2026 and the contribution assessment report (RAC, IDs 546–555). The tariff research area documents the individual contribution and ANEEL's consideration of it.
-- **System operation and flexibility:** [curtailment, Type III plants and network findings](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md#curtailment-type-iii-plants-and-distribution-coordination), including references to analyses reported in the press.
-- **Electricity markets:** [market evidence and IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md#ipc-varejista), contextualizing the competitive-intelligence indicators.
+- In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I compared tariffs across 499 load profiles. In a [simulation covering 99 representative distribution networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md#independent-research-findings), I examined how the timing of demand recovery affects peak load.
+- In [Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md), I proposed using metered consumption to show each customer whether switching tariffs would lower their bill, raise it or leave it unchanged. Brazil’s electricity regulator, ANEEL, cited this proposal in paragraph 203 of Joint Technical Note 14/2026.
+- My [power system research](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md#curtailment-type-iii-plants-and-distribution-coordination) covers curtailment by generation source and an exploratory study of Type III plants.
+- In my [retail market research](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md#ipc-varejista), I use IPC data to study how lower consumption per site affects the cost of serving a portfolio and what this could mean for retail choice at low voltage.
 
-## Connection to the research agenda
+## Research repositories
 
 [Tariffs and low voltage](https://github.com/engineer-insight/brazil-time-of-use-tariffs) • [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility) • [Electricity and retail markets](https://github.com/engineer-insight/brazil-electricity-market)
 

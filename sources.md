@@ -1,6 +1,6 @@
 # Fontes e métodos | Sources and methods
 
-[Português](./README.pt-BR.md) · [English](./README.md)
+[Português](./README.pt-BR.md) | [English](./README.md)
 
 **Atualização / Updated** · 16/12/2026
 
@@ -9,8 +9,8 @@
 | Fonte / Source | Escopo / Scope |
 | :--- | :--- |
 | [Currículo Lattes, Felipe Alves Figueiró](https://lattes.cnpq.br/5377588541788563) | Versão consultada atualizada em 12/12/2026: formação, trajetória, projeto SMART, registro de programa de computador, IPC-Varejista e coorientação. / Version updated on 12 Dec 2026: education, career, SMART project, software registration, IPC-Varejista and co-supervision. |
-| INPI · SIG ENERGY / SMART DATA · BR 51 2017 000285-1 | Registro de programa de computador em coautoria. / Jointly authored software registration. |
-| [TCC PUCRS, 2020](https://hdl.handle.net/10923/27902) | Publicação institucional sobre curvas de carga e otimização tarifária. / Institutional publication on load profiles and tariff optimization. |
+| [INPI · SIG ENERGY / SMART DATA · BR 51 2017 000285-1](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) | Coautoria do software e titularidade do registro. / Software authorship and registration holder. |
+| [TCC PUCRS, 2020](https://hdl.handle.net/10923/27902) | [Texto integral](https://repositorio.pucrs.br/dspace/bitstream/10923/27902/1/2020_2_FELIPE_ALVES_FIGUEIRO_TCC.pdf). Curvas de carga de 12 unidades comerciais entre junho de 2019 e maio de 2020. / Load profiles for 12 commercial sites from June 2019 to May 2020. |
 | [TCC do MBA, PUCRS, 2022 · Síntese em PDF](./research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) | *Gamificação na Gestão de Energia e Melhoria do Controle de Consumo*. Síntese de dezembro de 2026 com nova leitura agregada da Tabela 3 do original (pp. 20–21). / December 2026 brief with a new aggregate analysis of Table 3 in the original project (pp. 20–21). |
 | [AXIONN](https://axionnenergia.com/intelligence) | Contexto público da consultoria e dos estudos independentes. / Public context of consulting and independent studies. |
 | [Pesquisa tarifária e participação regulatória](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md) | Contribuição à CP 46/2025 e documentação de sua análise pela ANEEL. / Submission to CP 46/2025 and its assessment by ANEEL. |
@@ -23,13 +23,13 @@ Bases de dados / Data sources · [ONS](https://dados.ons.org.br/), [CCEE](https:
 
 [SMART / SIGEnergy em português](./cases/corporate-energy-management.pt-BR.md) · [SMART / SIGEnergy in English](./cases/corporate-energy-management.md)
 
-O [Currículo Lattes de Felipe Figueiró](https://lattes.cnpq.br/5377588541788563) identifica seis criadores do programa **SIG ENERGY / SMART DATA** e informa o depósito em 23/03/2017 e a concessão em 30/05/2017 do registro INPI **BR 51 2017 000285-1**. O período de 2016 a 2023 indicado na seção de projetos de desenvolvimento tecnológico refere-se à evolução do SMART.
+O INPI publicou o [pedido de registro em 11/04/2017](https://revistas.inpi.gov.br/pdf/Programa_de_computador2414.pdf#page=7) e a [concessão em 30/05/2017](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308). As publicações identificam a GV Energia Comércio e Serviços Ltda. como titular e Felipe Alves Figueiró entre os seis criadores de **SIG ENERGY / SMART DATA** (BR 51 2017 000285-1).
 
-A descrição das responsabilidades, do funcionamento e dos efeitos na operação é um relato de experiência profissional do autor. O fluxograma resume o uso dos dados. Os resultados operacionais são qualitativos.
+A data de criação que consta no INPI (01/03/2014) se refere ao programa. O [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) informa o depósito em 23/03/2017 e descreve a evolução do SMART entre 2016 e 2023. O relato sobre a equipe e as mudanças na operação é de Felipe Figueiró, com resultados qualitativos.
 
-[Felipe Figueiró’s Lattes CV](https://lattes.cnpq.br/5377588541788563) lists six creators of **SIG ENERGY / SMART DATA** and gives the filing and grant dates for INPI registration **BR 51 2017 000285-1** as 23 March and 30 May 2017, respectively. The 2016–2023 period in the technology projects section covers the development of SMART after its initial creation.
+INPI published the [application on 11 April 2017](https://revistas.inpi.gov.br/pdf/Programa_de_computador2414.pdf#page=7) and the [grant on 30 May 2017](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308). Both notices name GV Energia Comércio e Serviços Ltda. as the registration holder and Felipe Alves Figueiró as one of the six creators of **SIG ENERGY / SMART DATA** (BR 51 2017 000285-1).
 
-The author describes his responsibilities, how the system worked and its operational effects from his own experience. The diagram summarises how the team used the data. The reported outcomes are qualitative.
+The date of creation in the INPI record (1 March 2014) refers to the software. The [Lattes CV](https://lattes.cnpq.br/5377588541788563) gives 23 March 2017 as the filing date and describes the development of SMART from 2016 to 2023. Felipe Figueiró’s account of the team and changes in operations draws on his professional experience. The reported outcomes are qualitative.
 
 ## Preços e bandeiras / Price and tariff-flag research
 

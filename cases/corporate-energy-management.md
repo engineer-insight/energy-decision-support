@@ -10,7 +10,7 @@ Felipe Figueiró | GV Energy and ENGIE Soluções
 
 When a large retail chain became a GV Energy customer, each new site meant another electricity bill to read, check and include in the monthly report. Our team entered the data in spreadsheets. To serve more sites, we needed to cut down on repetitive work at the end of each month.
 
-I helped design SMART, led the technical team and served as Product Owner and project manager. For our minimum viable product (MVP), we focused on capturing data from bills automatically and organising the records by site and billing period.
+I helped design SMART, led the technical team and served as Product Owner and project manager. In the first release, we automated data capture from electricity bills and stored the records in a database by site and billing period.
 
 ![SMART combined bills, hourly meter readings from CCEE and contract terms. Staff could retrieve past bills and calculate hourly energy balances. Customers could track consumption by site.](../figures/smart-en.svg)
 
@@ -52,11 +52,12 @@ The work began at GV Energy and continued at ENGIE Soluções. I helped transfer
 
 ## Software registration and authorship
 
-I am one of six co-authors of **SIG ENERGY / SMART DATA**, registered with Brazil’s National Institute of Industrial Property (INPI).
+Brazil’s National Institute of Industrial Property (INPI) lists me as one of six creators of **SIG ENERGY / SMART DATA**, software registration **BR 51 2017 000285-1**. GV Energia Comércio e Serviços Ltda. holds the registration.
 
-| Registration | Filed | Granted |
+| INPI notice | Publication date | Industrial Property Journal |
 | :--- | :--- | :--- |
-| BR 51 2017 000285-1 | 23 March 2017 | 30 May 2017 |
+| Application for registration | 11 April 2017 | [No. 2,414, p. 7](https://revistas.inpi.gov.br/pdf/Programa_de_computador2414.pdf#page=7) |
+| Grant of registration | 30 May 2017 | [No. 2,421, pp. 308–309](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) |
 
 [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [Registration and sources](../sources.md#smart)
 
