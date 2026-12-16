@@ -10,7 +10,7 @@ Felipe Figueiró | GV Energy and ENGIE Soluções
 
 When a large retail chain became a GV Energy customer, each new site meant another electricity bill to read, check and include in the monthly report. Our team entered the data in spreadsheets. To serve more sites, we needed to cut down on repetitive work at the end of each month.
 
-I helped design SMART, led the technical team and served as Product Owner and project manager. In the first release, we automated data capture from electricity bills and stored the records in a database by site and billing period.
+I helped design SMART and led the technical work. As product owner and project manager, I worked with users to decide what the first release needed to do. We started by automating data capture from electricity bills and building a billing history for each site.
 
 ![SMART combined bills, hourly meter readings from CCEE and contract terms. Staff could retrieve past bills and calculate hourly energy balances. Customers could track consumption by site.](../figures/smart-en.svg)
 
@@ -48,7 +48,7 @@ We also evaluated third-party software for back-office operations. Some of the n
 
 I set up the Data Management team, which grew to **four people**. We brought together telemetry, billing and other operational data. The team became responsible for data quality and for making those records available to energy managers and customer service staff.
 
-The work began at GV Energy and continued at ENGIE Soluções. I helped transfer responsibility for the system and day-to-day processes to other teams. When I moved into market intelligence and commercial strategy, those teams continued to maintain and improve SMART and the analytical tools.
+The work began at GV Energy and continued at ENGIE Soluções. After moving into market intelligence, I continued to lead development of SMART with the IT team. I later helped hand over operations and maintenance to the teams that took the system forward.
 
 ## Software registration and authorship
 

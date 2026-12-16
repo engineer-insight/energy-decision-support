@@ -14,7 +14,7 @@ Anos depois, voltei ao problema da escala pelo lado de quem vende energia. No [I
 
 | Projeto | Decisão | Minha contribuição |
 | :--- | :--- | :--- |
-| **[SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md)** | Como processar mais faturas a cada fechamento? | Como Product Owner e gestor do projeto, defini prioridades com os usuários. Estruturei a área de Gestão de Dados, que chegou a quatro profissionais. [Fluxograma](./figures/smart-pt.svg) |
+| **[SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md)** | Como processar mais faturas a cada fechamento? | Como Product Owner e gestor do projeto, defini prioridades com os usuários. Criei a área de Gestão de Dados, que chegou a quatro profissionais. [Fluxograma](./figures/smart-pt.svg) |
 | **[Estratégia comercial](./cases/commercial-intelligence.pt-BR.md)** | Que serviços oferecer a uma rede de lojas e como precificá-los? | Participei do desenho das ofertas e automatizei cálculos da planilha de preços. |
 | **[IPC-Varejista](./cases/retail-intelligence.pt-BR.md)** | Onde expandir a carteira e quais concorrentes avaliar? | Comparei a presença das varejistas por área de concessão. As análises apoiaram avaliações preliminares de aquisições. |
 | **[Jornada do Mercado Livre](./cases/electricity-market-learning.pt-BR.md)** | Quanto do desconto anunciado chega à conta do consumidor? | Criei 12 situações interativas para o leitor comparar propostas e entender o contrato. |
@@ -31,15 +31,17 @@ Anos depois, voltei ao problema da escala pelo lado de quem vende energia. No [I
 
 | Projeto | Decisão | Minha contribuição |
 | :--- | :--- | :--- |
-| **[Vetor](./cases/sector-intelligence.pt-BR.md)** | Quais horas e regiões merecem investigação quando a carga muda rapidamente? | Integrei séries de carga, geração por fonte e intercâmbio entre regiões para investigar as rampas de potência. |
+| **[Vetor](./cases/sector-intelligence.pt-BR.md)** | Quando a geração solar cai, de onde vem a energia que atende à carga? | Reuni dados de carga, geração por fonte e intercâmbio entre regiões em uma base integrada do setor elétrico. |
 | **[Cortes de geração](./cases/curtailment-and-distribution.pt-BR.md)** | Quando rever a projeção de entrega de uma usina? | Comparei a recorrência dos cortes por ativo e os efeitos do horário da restrição na exposição contratual. |
-| **[Baterias e viabilidade](./cases/techno-economic-models.pt-BR.md)** | A bateria se paga depois de ajustar os horários de consumo? | Estudei o mercado de armazenamento no Brasil em um projeto de consultoria. Em pesquisa independente, simulei o retorno da bateria em 12 perfis comerciais. |
+| **[Armazenamento em baterias](./cases/techno-economic-models.pt-BR.md)** | Em quais mercados vale prospectar clientes comerciais e industriais? | Dimensionei o mercado brasileiro e indiquei áreas de concessão prioritárias. Em estudo independente, simulei a viabilidade da bateria em 12 perfis comerciais. |
 
 ## Da gestão de energia à pesquisa aplicada
 
-Em 2014, comecei a desenvolver modelos em Excel para conciliar medições e contratos de energia. Incorporamos parte desses cálculos ao [SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md). Desde 2018, estudo como o horário de consumo afeta a escolha da tarifa e, mais recentemente, o que acontece na rede quando vários consumidores deslocam a carga para o mesmo horário.
+De junho de 2014 a fevereiro de 2025, trabalhei na GV Energy e na ENGIE Soluções. Comecei a conciliar medições e contratos de energia em planilhas que desenvolvi no Excel. Mais tarde, incorporamos parte desses cálculos ao [SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md).
 
-As bases que organizei em 2020 para alimentar painéis no Power BI deram origem ao [Vetor](./cases/sector-intelligence.pt-BR.md). Aprimorei os conectores e incorporei séries de operação do sistema elétrico. Hoje, uso esses dados para investigar, por exemplo, como a geração de outras fontes e os intercâmbios entre regiões variam quando a produção solar cai no fim da tarde.
+Quando passei para inteligência de mercado, continuei a coordenar a evolução do sistema com a equipe de TI. Em 2018, comecei a estudar como o horário do consumo afeta a escolha da tarifa. Essa foi a questão que investiguei no TCC de Engenharia Elétrica.
+
+Em 2020, já na ENGIE Soluções, organizei as bases que deram origem ao [Vetor](./cases/sector-intelligence.pt-BR.md). A princípio, elas alimentavam painéis no Power BI. Com o tempo, aprimorei os conectores e passei a usar as séries para estudar como as usinas e os intercâmbios entre regiões respondem à queda da geração solar no fim da tarde.
 
 ![Trajetória de 2014 a 2026. Modelos de gestão de energia, registro do SMART em 2017, curvas de carga desde 2018, bases do Vetor desde 2020, estudo industrial em 2022, IPC-Varejista em 2025 e pesquisas atuais.](./figures/evolution-pt.svg)
 

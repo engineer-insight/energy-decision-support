@@ -1,17 +1,17 @@
 # Vetor and power system operations
 
-**Felipe Figueiró** | Building electricity datasets since 2020  
+**Felipe Figueiró** | Integrated database for Brazil’s electricity sector  
 [Portfolio](../README.md) • [Português](./sector-intelligence.pt-BR.md) • [Sources and methods](../sources.md)
 
 ## The datasets behind Vetor
 
-In 2020, I started organising the electricity data I used in my Power BI dashboards. Updating a consumption or price analysis meant bringing together series from different institutions and checking whether the periods and units were comparable.
+In 2020, I began collecting electricity sector data for my Power BI dashboards. Each update required checking that dates, measurement intervals and units were comparable across sources.
 
-Over the years, I refined the data connectors and the way I organised the datasets. As I began investigating power system operations, I needed to relate changes in demand to generation by source and exchanges between regions. The data work behind those dashboards grew into **Vetor**.
+Over time, I refined the connectors and brought those records together in a single database, **Vetor**. I could then compare each region’s demand with generation by source and power flows between regions over the same interval.
 
 ## How I use the data in research
 
-I now use Vetor to organise series from ONS, CCEE, ANEEL and EPE. These data support the models I develop to study the physical behaviour of the power system and the analyses I present in research papers and technical studies.
+Today, Vetor brings together time series from ONS, CCEE, ANEEL and EPE. I use these data in my power system models and in the analyses I publish in research papers and technical studies.
 
 One question I investigate is how much other generators need to adjust their output as solar production falls in the late afternoon. The answer also depends on how demand and power flows between regions change over that interval.
 

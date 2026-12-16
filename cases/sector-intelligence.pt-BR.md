@@ -1,17 +1,17 @@
 # Vetor e a análise da operação do sistema elétrico
 
-**Felipe Figueiró** | Bases de dados em desenvolvimento desde 2020  
+**Felipe Figueiró** | Base integrada de dados do setor elétrico  
 [Portfólio](../README.pt-BR.md) • [English](./sector-intelligence.md) • [Fontes e métodos](../sources.md)
 
 ## As bases que deram origem ao Vetor
 
-Em 2020, comecei a organizar dados do setor elétrico para alimentar meus painéis no Power BI. Para atualizar uma análise de consumo ou de preços, precisava reunir séries de diferentes instituições e conferir se os períodos e as unidades de medida eram comparáveis.
+Em 2020, comecei a reunir dados do setor elétrico para os meus painéis no Power BI. A cada atualização, precisava conferir se datas, intervalos de medição e unidades eram comparáveis entre as fontes.
 
-Ao longo dos anos, aprimorei os conectores e a estrutura das bases. Quando passei a investigar a operação do sistema elétrico, precisei relacionar a variação da carga com a geração de cada fonte e os intercâmbios entre regiões. Foi assim que o trabalho iniciado com os painéis deu origem ao **Vetor**.
+Com o tempo, aprimorei os conectores e organizei as séries em uma base comum, o **Vetor**. Passei a cruzar a carga de cada região com a geração por fonte e os intercâmbios de energia no mesmo intervalo.
 
 ## Como uso a base na pesquisa
 
-Hoje, uso o Vetor para organizar séries do ONS, da CCEE, da ANEEL e da EPE. Os dados dão suporte aos modelos que desenvolvo para estudar o comportamento físico do sistema e às análises que apresento em artigos e estudos técnicos.
+Hoje, o Vetor reúne séries do ONS, da CCEE, da ANEEL e da EPE. Uso esses dados para modelar a operação do sistema elétrico e fundamentar as análises que publico em artigos e estudos técnicos.
 
 Quando a produção solar diminui no fim da tarde, quanto as outras fontes precisam gerar para atender à demanda? O resultado depende também do comportamento do consumo e dos intercâmbios naquele intervalo.
 

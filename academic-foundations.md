@@ -2,15 +2,18 @@
 
 [Portfolio](./README.md) | [Português](./academic-foundations.pt-BR.md) | [Sources](./sources.md)
 
-## Development alongside professional consulting
+## Professional experience and research
+
+I worked at GV Energy and ENGIE Soluções from June 2014 to February 2025. While managing energy use for large customers, I began investigating why sites with similar monthly consumption could have such different electricity costs.
 
 | Period | Development and application |
 | :--- | :--- |
-| Since 2014 | As a consultant, I developed [Excel models](./cases/energy-optimization.md) to reconcile contracts and consumption, model transfers between sites and compare tariffs and contracted demand. |
-| GV Energy and ENGIE Soluções, through 2025 | I helped design and develop [SMART / SIGEnergy](./cases/corporate-energy-management.md) and set up the Data Management team. INPI published the [registration listing me as a co-author](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) in 2017. I also worked on [load forecasting](./cases/forecasting.md), market intelligence and commercial strategy. |
-| Since 2018 | I began researching load profiles and tariff suitability. Around this time I started following [settlement prices and tariff flags](./cases/pld-and-tariff-flags.md), with a particular interest in forecasting tariff surcharges. |
-| Since 2020 | I organised the datasets behind my Power BI dashboards. They became the foundation for [Vetor](./cases/sector-intelligence.md). I refined the connectors and began using the data in power system models and research papers. I also began collaborating with faculty and researchers on technical and methodological questions. |
-| 2022 | For my MBA at PUCRS, I studied how to choose the hours in which ten industrial sites could reduce demand. I returned to that question in later work on demand flexibility. |
+| 2014 to 2015 | In energy management, I developed [Excel models](./cases/energy-optimization.md) to reconcile contracts with consumption, simulate transfers between sites and compare tariffs and contracted demand. |
+| 2015 to 2017 | In product development, I helped design [SMART / SIGEnergy](./cases/corporate-energy-management.md), led the technical work and set up the Data Management team. In 2017, Brazil’s INPI published the [software registration](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) listing me as a co-creator. |
+| 2018 to 2020 | In market intelligence, I continued to lead work on SMART with the IT team. I studied tariff choice and tracked [settlement prices and tariff flags](./cases/pld-and-tariff-flags.md), with a focus on forecasting surcharges. I also held roles in data management and energy management. |
+| 2020 to 2023 | As an energy specialist at ENGIE Soluções, I integrated industry data and developed [load forecasting models](./cases/forecasting.md). I started assembling the data behind [Vetor](./cases/sector-intelligence.md) for Power BI dashboards and began collaborating with researchers on technical and methodological questions. |
+| 2022 | For my MBA at PUCRS, I studied when ten industrial sites could reduce demand. I returned to that question in later research on demand flexibility. |
+| 2023 to 2025 | In commercial intelligence at ENGIE Soluções, I worked with marketing and sales on [portfolio analysis and market selection](./cases/commercial-intelligence.md). |
 | Since 2025 | In independent consulting, I expanded my forecasting and optimisation methods. I developed [IPC-Varejista](./cases/retail-intelligence.md) to track retail electricity portfolios and study regional competition. |
 | 2026 | In my tariff research, I examined when shifting demand reduces electricity bills and how the timing of demand recovery affects distribution network peaks. [Research and technical notes](https://github.com/engineer-insight/brazil-time-of-use-tariffs) |
 

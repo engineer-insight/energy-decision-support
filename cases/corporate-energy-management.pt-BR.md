@@ -10,7 +10,7 @@ Felipe Figueiró | GV Energy e ENGIE Soluções
 
 Quando uma grande rede varejista entrou na carteira da GV Energy, cada nova unidade trouxe mais uma fatura para ler, conferir e consolidar nos relatórios mensais. A equipe digitava os dados em planilhas. Para atender uma carteira maior, precisávamos reduzir o trabalho que se repetia a cada fechamento.
 
-Participei da concepção do SMART, liderei a frente técnica e atuei como Product Owner e gestor do projeto. Na primeira versão, automatizamos a captura dos dados das faturas e organizamos o banco de dados por unidade consumidora e período.
+Participei da concepção do SMART e liderei a frente técnica. Como Product Owner e gestor do projeto, defini com os usuários o que precisava entrar na primeira versão. Começamos pela captura automática dos dados das faturas e pela organização do histórico de cada unidade consumidora.
 
 ![Faturas, medições horárias da CCEE e contratos alimentavam o SMART. A equipe consultava históricos e calculava balanços de energia. Os clientes acompanhavam o consumo por unidade.](../figures/smart-pt.svg)
 
@@ -48,7 +48,7 @@ Também avaliamos soluções de mercado para as rotinas de backoffice. Parte das
 
 Criei e estruturei a área de Gestão de Dados, que chegou a contar com **quatro profissionais**. Integramos informações de telemetria, faturas e outras bases operacionais. A equipe passou a cuidar da qualidade dos dados e a mantê-los disponíveis para as áreas de gestão de energia e atendimento.
 
-O trabalho iniciado na GV Energy continuou na ENGIE Soluções. Acompanhei a transferência das rotinas e das responsabilidades para outras equipes. Quando passei a atuar em inteligência de mercado e estratégia comercial, essas equipes seguiram mantendo e aperfeiçoando o SMART e as ferramentas de análise.
+O trabalho começou na GV Energy e continuou na ENGIE Soluções. Mesmo depois de assumir a função de inteligência de mercado, coordenei com a equipe de TI a evolução do SMART. Mais tarde, acompanhei a transferência das rotinas e da manutenção para outras equipes, que deram continuidade ao desenvolvimento do sistema.
 
 ## Registro e autoria
 

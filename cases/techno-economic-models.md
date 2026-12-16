@@ -2,17 +2,23 @@
 
 **Felipe Figueiró** • [Portfolio](../README.md) • [Português](./techno-economic-models.pt-BR.md) • [Sources and methods](../sources.md)
 
+## Consulting experience
+
+I estimated the size of Brazil’s market for commercial and industrial battery energy storage systems (BESS). I assessed how much electricity customers could shift within a day and whether storage made economic sense for those applications. I used the findings to recommend which distribution areas to prioritise for business development.
+
+## Independent research on battery investment
+
 A business that can move some of its electricity use outside peak hours may already be able to lower its bill before buying a battery. Crediting those savings to the battery would overstate the return on investment.
 
-In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I first estimated how much the business could save by rescheduling demand. I then calculated **how much more it could save by adding a battery**.
+In the simulation I published in [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I first estimated how much the business could save by rescheduling demand. I then calculated **how much more it could save by adding a battery**.
 
-## How tariff choice changes the baseline
+### How tariff choice changes the baseline
 
 I modelled 12 commercial load profiles in the B3 tariff group in Energisa Minas Rio’s distribution area. Each profile used 12 MWh of electricity and generated 6 MWh of on-site solar power per year. For each one, I moved 15% of peak-period energy use to other hours.
 
 With only time-of-use pricing available, median annual savings from rescheduling were **BRL 207.45**. When eligible customers could also choose a hypothetical flat rate, median annual savings were **BRL 25.63**. The value of the same change in schedule depended on the tariff options available before and after the shift.
 
-## How sensitive are returns to battery costs?
+### How sensitive are returns to battery costs?
 
 Using the revised schedules, I modelled tariff arbitrage with a 2 kW battery rated at 8 kWh of storage. I varied the upfront cost while holding the load profiles and battery specifications constant.
 
@@ -37,10 +43,6 @@ The model allowed customers to choose their tariff for two years, followed by 13
 The model covered tariff arbitrage alone. Charging from surplus solar output, earning additional revenue and accounting for future changes to the Fio B distribution charge would each require separate scenarios.
 
 [Tariff methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) • [Other publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
-
-## Consulting experience
-
-I also conducted a market study on energy storage applications in Brazil. All numerical results on this page come from the independent research published in Technical Note II.
 
 ---
 

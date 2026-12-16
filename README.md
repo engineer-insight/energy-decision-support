@@ -14,7 +14,7 @@ Years later, I returned to the question of scale from an electricity supplier’
 
 | Project | Decision | My contribution |
 | :--- | :--- | :--- |
-| **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | How could we process more bills each month? | As product owner and project manager, I set priorities with users. I also started the Data Management team, which grew to four people. [Diagram](./figures/smart-en.svg) |
+| **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | How could we process more bills each month? | As product owner and project manager, I set priorities with users and set up the Data Management team, which grew to four people. [Diagram](./figures/smart-en.svg) |
 | **[Commercial strategy](./cases/commercial-intelligence.md)** | Which services should we offer a retail chain and how should we price them? | I helped design service packages and automated calculations in our pricing spreadsheet. |
 | **[IPC-Varejista](./cases/retail-intelligence.md)** | Where should a retailer expand and which competitors should it assess? | I compared retailers’ market shares across distribution service areas. Companies used the analysis to screen potential acquisitions. |
 | **[Electricity market guide](./cases/electricity-market-learning.md)** | How much of the advertised discount reaches the customer’s bill? | I created 12 interactive scenarios to help readers compare offers and understand contracts. |
@@ -31,15 +31,17 @@ Years later, I returned to the question of scale from an electricity supplier’
 
 | Project | Decision | My contribution |
 | :--- | :--- | :--- |
-| **[Vetor](./cases/sector-intelligence.md)** | Which hours and regions warrant closer attention when demand changes quickly? | I brought together data on demand, generation by source and power flows between regions to study ramp rates. |
+| **[Vetor](./cases/sector-intelligence.md)** | Where does the power come from as solar output falls? | I built an integrated database of electricity demand, generation by source and power flows between regions. |
 | **[Renewable curtailment](./cases/curtailment-and-distribution.md)** | When should a generator revise a plant's delivery forecast? | I compared recurring restrictions by plant and assessed how their timing affects contract exposure. |
-| **[Battery economics](./cases/techno-economic-models.md)** | Does a battery pay for itself once demand has been shifted? | I studied the Brazilian storage market for a consulting client. In separate research, I modelled battery returns for 12 commercial load profiles. |
+| **[Battery storage](./cases/techno-economic-models.md)** | Where should suppliers focus their search for commercial and industrial customers? | I estimated the Brazilian market size and identified priority distribution areas. In a separate study, I assessed investment returns for 12 commercial load profiles. |
 
 ## From energy management to applied research
 
-In 2014, I began building Excel models to reconcile meter readings with electricity contracts. We later incorporated some of those calculations into [SMART / SIGEnergy](./cases/corporate-energy-management.md). In 2018, I began studying how the timing of electricity use affects tariff choice. More recently, I have examined what happens on the grid when many customers shift demand to the same hours.
+I worked at GV Energy and ENGIE Soluções from June 2014 to February 2025. Early on, I built Excel models to reconcile meter readings with electricity contracts. We later incorporated some of those calculations into [SMART / SIGEnergy](./cases/corporate-energy-management.md).
 
-The datasets I built for Power BI dashboards in 2020 grew into [Vetor](./cases/sector-intelligence.md). I refined the data connectors over time and added power system operating data. I now use these records to investigate how other generators and interregional power flows respond as solar output falls in the late afternoon.
+After moving into market intelligence, I continued to lead development of the system with the IT team. In 2018, I started studying how the timing of electricity use affects tariff choice. That question became the subject of my electrical engineering thesis.
+
+In 2020, while working at ENGIE Soluções, I began assembling the datasets that would become [Vetor](./cases/sector-intelligence.md). I first used them for Power BI dashboards. As I refined the connectors, I began using the data to study how other generators and interregional power flows respond as solar output falls in the late afternoon.
 
 ![Projects from 2014 to 2026. Energy management models, the 2017 SMART registration, load profiles since 2018, the first Vetor datasets in 2020, industrial demand in 2022, IPC-Varejista in 2025 and current research.](./figures/evolution-en.svg)
 

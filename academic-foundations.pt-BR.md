@@ -2,15 +2,18 @@
 
 [Portfólio](./README.pt-BR.md) | [English](./academic-foundations.md) | [Fontes](./sources.md)
 
-## Trajetória em paralelo à consultoria
+## Experiência profissional e pesquisa
+
+De junho de 2014 a fevereiro de 2025, trabalhei na GV Energy e na ENGIE Soluções. Na gestão de energia de grandes consumidores, comecei a investigar por que unidades com consumos mensais parecidos podiam ter custos tão diferentes.
 
 | Período | Evolução e aplicação |
 | :--- | :--- |
-| Desde 2014 | Na consultoria, desenvolvi [modelos em Excel](./cases/energy-optimization.pt-BR.md) para conciliar contratos e consumo, simular repasses e comparar tarifas e demanda contratada. |
-| GV Energy e ENGIE Soluções, até 2025 | Participei da criação e da evolução do [SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md) e estruturei a área de Gestão de Dados. O INPI publicou o [registro do programa em coautoria](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) em 2017. Trabalhei também com [previsão de consumo](./cases/forecasting.pt-BR.md), inteligência de mercado e estratégia comercial. |
-| Desde 2018 | Comecei a pesquisar curvas de carga e adequação das tarifas ao perfil de consumo. Por volta desse período, iniciei o acompanhamento do [PLD e das bandeiras tarifárias](./cases/pld-and-tariff-flags.pt-BR.md), com ênfase na previsão de bandeiras. |
-| Desde 2020 | Organizei as bases para painéis em Power BI que deram origem ao [Vetor](./cases/sector-intelligence.pt-BR.md). Aprimorei os conectores e passei a usar os dados em modelos de operação do sistema e em estudos científicos. Também iniciei colaborações técnicas e metodológicas com professores e pesquisadores. |
-| 2022 | No MBA da PUCRS, estudei a escolha dos horários de redução de consumo em dez unidades industriais. Essa questão voltou a aparecer na pesquisa sobre flexibilidade da demanda. |
+| 2014 a 2015 | Na gestão de energia, desenvolvi [modelos em Excel](./cases/energy-optimization.pt-BR.md) para conciliar contratos e consumo, simular repasses entre unidades e comparar tarifas e demanda contratada. |
+| 2015 a 2017 | Na área de produtos, participei da concepção do [SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md), liderei a frente técnica e estruturei a área de Gestão de Dados. Em 2017, o INPI publicou o [registro que me identifica entre os criadores do programa](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308). |
+| 2018 a 2020 | Na área de inteligência de mercado, continuei a coordenar a evolução do SMART com a equipe de TI. Nesse período, estudei a escolha tarifária e acompanhei o [PLD e as bandeiras tarifárias](./cases/pld-and-tariff-flags.pt-BR.md), com ênfase na previsão das bandeiras. Também atuei na gestão de dados e de energia. |
+| 2020 a 2023 | Como especialista em energia na ENGIE Soluções, integrei bases do setor e desenvolvi modelos de [previsão de consumo](./cases/forecasting.pt-BR.md). Comecei a organizar os dados do [Vetor](./cases/sector-intelligence.pt-BR.md) para o Power BI. Passei também a colaborar com pesquisadores em análises técnicas e metodológicas. |
+| 2022 | No MBA da PUCRS, estudei em quais horários dez unidades industriais poderiam reduzir o consumo. Retomei essa questão na pesquisa sobre flexibilidade da demanda. |
+| 2023 a 2025 | Na inteligência comercial da ENGIE Soluções, trabalhei com marketing e vendas na [análise de carteiras e na escolha de mercados](./cases/commercial-intelligence.pt-BR.md). |
 | Desde 2025 | Na consultoria independente, ampliei os métodos de previsão e otimização. Desenvolvi o [IPC-Varejista](./cases/retail-intelligence.pt-BR.md) para acompanhar as carteiras e estudar a concorrência em cada região. |
 | 2026 | Nos estudos tarifários, investiguei em que condições deslocar o consumo reduz a conta e como a reposição da carga afeta os horários de maior demanda nas redes de distribuição. [Pesquisa e notas técnicas](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) |
 
