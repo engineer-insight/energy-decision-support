@@ -33,7 +33,7 @@ Anos depois, voltei ao problema da escala pelo lado de quem vende energia. No [I
 | :--- | :--- | :--- |
 | **[Vetor](./cases/sector-intelligence.pt-BR.md)** | Quando a geração solar cai, de onde vem a energia que atende à carga? | Reuni dados de carga, geração por fonte e intercâmbio entre regiões em uma base integrada do setor elétrico. |
 | **[Cortes de geração](./cases/curtailment-and-distribution.pt-BR.md)** | Quando rever a projeção de entrega de uma usina? | Comparei a recorrência dos cortes por ativo e os efeitos do horário da restrição na exposição contratual. |
-| **[Armazenamento em baterias](./cases/techno-economic-models.pt-BR.md)** | Em quais mercados vale prospectar clientes comerciais e industriais? | Dimensionei o mercado brasileiro e indiquei áreas de concessão prioritárias. Em estudo independente, simulei a viabilidade da bateria em 12 perfis comerciais. |
+| **[Armazenamento em baterias (BESS)](./cases/techno-economic-models.pt-BR.md)** | Onde a rotina de operação justifica avaliar uma bateria estacionária? | Desenvolvo modelos para avaliar a viabilidade de baterias no comércio e na indústria e oriento a entrada de fornecedores no mercado brasileiro. |
 
 ## Da gestão de energia à pesquisa aplicada
 

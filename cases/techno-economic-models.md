@@ -1,48 +1,56 @@
-# Battery storage and investment feasibility
+# Commercial and industrial battery storage
 
 **Felipe Figueiró** • [Portfolio](../README.md) • [Português](./techno-economic-models.pt-BR.md) • [Sources and methods](../sources.md)
 
-## Consulting experience
+**Market intelligence and go-to-market strategy**
 
-I estimated the size of Brazil’s market for commercial and industrial battery energy storage systems (BESS). I assessed how much electricity customers could shift within a day and whether storage made economic sense for those applications. I used the findings to recommend which distribution areas to prioritise for business development.
+A delivery company is electrifying its fleet. Which depots would benefit from a stationary battery?
 
-## Independent research on battery investment
+From 2014 to 2025, I worked with large electricity customers at GV Energy and ENGIE Soluções. Today I draw on that experience and public data to study Brazil’s battery storage market.
 
-A business that can move some of its electricity use outside peak hours may already be able to lower its bill before buying a battery. Crediting those savings to the battery would overstate the return on investment.
+## How much time is there between trips?
 
-In the simulation I published in [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I first estimated how much the business could save by rescheduling demand. I then calculated **how much more it could save by adding a battery**.
+Two depots with medium-voltage connections have the same number of vehicles. At each site, the grid can supply up to 150 kW for charging, and the chargers need 600 kWh before departure.
 
-### How tariff choice changes the baseline
+### Fleet charging · Illustrative example
 
-I modelled 12 commercial load profiles in the B3 tariff group in Energisa Minas Rio’s distribution area. Each profile used 12 MWh of electricity and generated 6 MWh of on-site solar power per year. For each one, I moved 15% of peak-period energy use to other hours.
+| Depot 1 · Overnight charging | Depot 2 · Between trips |
+| :--- | :--- |
+| **8 hours / 75 kW on average** | **2 hours / 300 kW on average** |
+| The operator can spread charging across the night and stay within the connection limit. | The grid can supply at most 300 kWh in two hours, leaving a shortfall of 300 kWh. |
 
-With only time-of-use pricing available, median annual savings from rescheduling were **BRL 207.45**. When eligible customers could also choose a hypothetical flat rate, median annual savings were **BRL 25.63**. The value of the same change in schedule depended on the tariff options available before and after the shift.
+[Technical reference · U.S. DOE](https://afdc.energy.gov/vehicles/electric-fleets)
 
-### How sensitive are returns to battery costs?
+Charging from the grid alone would take at least four hours. At the second depot, I would first check whether the vehicles could return earlier or leave later.
 
-Using the revised schedules, I modelled tariff arbitrage with a 2 kW battery rated at 8 kWh of storage. I varied the upfront cost while holding the load profiles and battery specifications constant.
+If the two-hour window is fixed, I would compare costs and lead times for a grid upgrade and a stationary battery, checking that the site has enough time and power to recharge it.
 
-| Upfront investment | Profiles with positive net present value (NPV) |
-| ---: | ---: |
-| BRL 12,000 | 2 of 12 |
-| BRL 12,600 | 1 of 12 |
-| BRL 13,200 | 0 of 12 |
+I would prioritize the second depot for a feasibility study if waiting for a grid upgrade could delay the fleet rollout. I compare these constraints across regions and industries to help suppliers decide where to look for customers and what to offer each segment.
 
-At BRL 12,000, the two positive NPVs over 15 years were **BRL 360.49 and BRL 787.35**. A 10% increase in upfront cost left none of the 12 profiles with a positive NPV.
+> [ICCT · São Paulo, 2026 · p. 11](https://theicct.org/wp-content/uploads/2026/04/ID-563-%E2%80%93-SP-bus-charging-PT_ZEBRA_final-1.pdf#page=13) · In ICCT simulations, two depots had a peak demand of about 2.3 MW. One served 132 electric buses and the other served 50.
 
-The first step in assessing a storage proposal is to compare the available tariffs against the operating schedules a business can accommodate. That baseline makes it possible to assess whether the additional savings from storage justify the quoted price at a particular site.
+## Independent research · Low voltage
 
-[![Technical Note II, page 12, showing savings from rescheduling under each tariff scenario and the sensitivity of battery NPV to upfront cost](../figures/bess-2026-12-p12.png)](../figures/bess-2026-12-p12.png)
+### How sensitive is the investment to battery cost?
 
-[Technical Note II, revision 3, p. 12, in Portuguese](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+[Technical Note II: Hora Certa e participação da baixa tensão (in Portuguese)](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf#page=12)
 
-### Model assumptions
+I modeled 12 B3 commercial profiles in Energisa Minas Rio’s area, each with 12 MWh of annual use and 6 MWh of solar generation per year. After shifting 15% of peak usage off-peak, I tested a 2 kW, 8 kWh battery charged from the grid from midnight to 4 a.m.
 
-The model allowed customers to choose their tariff for two years, followed by 13 years on time-of-use pricing. I used a 6% annual real discount rate, annual operating costs of 0.5% of upfront investment and degradation from battery cycling. The battery charged from the grid between midnight and 4 a.m. I held prices and Brazil’s GD II distributed generation parameters at 2026 levels.
+| Upfront cost | BRL 12,000 | BRL 12,600 | BRL 13,200 |
+| :--- | ---: | ---: | ---: |
+| **Profiles with positive NPV** | 2 of 12 | 1 of 12 | 0 of 12 |
 
-The model covered tariff arbitrage alone. Charging from surplus solar output, earning additional revenue and accounting for future changes to the Fio B distribution charge would each require separate scenarios.
+Tariff arbitrage at a 6% real discount rate. Two years of tariff choice followed by 13 years of time-of-use pricing.
 
-[Tariff methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) • [Other publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
+[Results, p. 12](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf#page=12) · [Assumptions, p. 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf#page=14)
+
+## Publications and regulatory submissions
+
+- **PUCRS · 2020** · [Load profiles and tariff choice at commercial sites](https://repositorio.pucrs.br/dspace/bitstream/10923/27902/1/2020_2_FELIPE_ALVES_FIGUEIRO_TCC.pdf)
+- **EnergyChannel · 2026** · [Capacity auctions and the outlook for battery storage](https://www.energychannel.co/post/lrcap-mar%C3%A7o-2026-o-que-os-leil%C3%B5es-de-capacidade-revelam-sobre-o-pr%C3%B3ximo-passo-do-sistema-el%C3%A9trico-b)
+- **Canal Solar · 2026** · [When customer flexibility also benefits the power system](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/)
+- **ANEEL · CP 33/2026** · [Technical submission on verifying distributed energy resource response](https://github.com/engineer-insight/engineer-insight/blob/main/regulatory/README.md)
 
 ---
 

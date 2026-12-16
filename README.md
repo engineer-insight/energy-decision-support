@@ -33,7 +33,7 @@ Years later, I returned to the question of scale from an electricity supplier’
 | :--- | :--- | :--- |
 | **[Vetor](./cases/sector-intelligence.md)** | Where does the power come from as solar output falls? | I built an integrated database of electricity demand, generation by source and power flows between regions. |
 | **[Renewable curtailment](./cases/curtailment-and-distribution.md)** | When should a generator revise a plant's delivery forecast? | I compared recurring restrictions by plant and assessed how their timing affects contract exposure. |
-| **[Battery storage](./cases/techno-economic-models.md)** | Where should suppliers focus their search for commercial and industrial customers? | I estimated the Brazilian market size and identified priority distribution areas. In a separate study, I assessed investment returns for 12 commercial load profiles. |
+| **[Battery energy storage systems (BESS)](./cases/techno-economic-models.md)** | Where do operating schedules make stationary storage worth considering? | I model the economics of commercial and industrial battery storage and advise suppliers on market entry in Brazil. |
 
 ## From energy management to applied research
 

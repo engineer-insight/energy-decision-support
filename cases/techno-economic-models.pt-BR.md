@@ -1,48 +1,56 @@
-# Armazenamento de energia e viabilidade econômica
+# BESS no comércio e na indústria
 
 **Felipe Figueiró** • [Portfólio](../README.pt-BR.md) • [English](./techno-economic-models.md) • [Fontes e métodos](../sources.md)
 
-## Experiência em consultoria
+**Inteligência de mercado e estratégia comercial**
 
-Em um projeto de consultoria, dimensionei o mercado brasileiro de sistemas de armazenamento em baterias (BESS) para consumidores comerciais e industriais. Estimei quanta energia esses consumidores poderiam deslocar ao longo do dia e avaliei a viabilidade econômica das aplicações. Com base nessa análise, indiquei áreas de concessão prioritárias para a prospecção.
+Uma transportadora vai eletrificar a frota. Em quais garagens faria sentido instalar uma bateria estacionária?
 
-## Pesquisa independente sobre o investimento em baterias
+De 2014 a 2025, trabalhei com grandes consumidores na GV Energy e na ENGIE Soluções. Hoje, combino essa experiência com dados públicos para estudar o mercado de baterias no Brasil.
 
-Uma empresa que consegue transferir parte do consumo para fora da ponta já pode reduzir a fatura antes de comprar uma bateria. Se a análise atribuir toda essa economia ao equipamento, o retorno do investimento ficará superestimado.
+## Quanto tempo há entre uma viagem e outra?
 
-Na simulação que publiquei na [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), calculei primeiro quanto a empresa poderia economizar ao mudar os horários de consumo. Depois, avaliei **quanto a bateria acrescentaria à economia já obtida com o reagendamento**.
+Duas garagens atendidas em média tensão têm o mesmo número de veículos. Em cada uma, a rede oferece até 150 kW para recarga e os carregadores precisam receber 600 kWh antes da saída.
 
-### A escolha da tarifa muda o ponto de partida
+### Recarga de frotas · Exemplo hipotético
 
-Simulei 12 perfis comerciais do subgrupo B3 da Energisa Minas Rio, todos com consumo de 12 MWh e geração solar local de 6 MWh por ano. Em cada perfil, desloquei 15% da energia consumida na ponta para outros horários.
+| Garagem 1 · Recarga durante a noite | Garagem 2 · Intervalo entre viagens |
+| :--- | :--- |
+| **8 horas / 75 kW em média** | **2 horas / 300 kW em média** |
+| A equipe pode distribuir a recarga ao longo da noite e respeitar o limite da conexão. | Em duas horas, a rede fornece no máximo 300 kWh. Ainda faltam 300 kWh. |
 
-Sob tarifa exclusivamente horária, a economia mediana com o reagendamento foi de **R$ 207,45 por ano**. No cenário em que os consumidores elegíveis podiam optar por uma tarifa plana hipotética, a mediana ficou em **R$ 25,63 por ano**. A diferença depende das opções de tarifa disponíveis antes e depois da mudança de horário.
+[Referência técnica · U.S. DOE](https://afdc.energy.gov/vehicles/electric-fleets)
 
-### Quanto o custo da bateria altera a decisão?
+Só com a rede, a recarga levaria pelo menos quatro horas. Na segunda garagem, eu verificaria se a transportadora consegue antecipar o retorno dos veículos ou adiar a próxima saída.
 
-Com as cargas já reagendadas, simulei a arbitragem tarifária com uma bateria de 2 kW de potência e 8 kWh de capacidade nominal. Mantive os perfis e o equipamento constantes e variei o investimento inicial.
+Se o intervalo de duas horas for fixo, compararia o custo e o prazo de ampliar a conexão com os de instalar uma bateria estacionária. Verificaria também se há tempo e potência para recarregá-la.
 
-| Investimento inicial | Perfis com valor presente líquido (VPL) positivo |
-| ---: | ---: |
-| R$ 12.000 | 2 de 12 |
-| R$ 12.600 | 1 de 12 |
-| R$ 13.200 | 0 de 12 |
+Eu priorizaria a segunda garagem para um estudo de viabilidade se a ampliação da conexão pudesse atrasar a entrada da frota em operação. Comparo essas restrições entre regiões e setores para orientar os fornecedores sobre onde prospectar e o que oferecer a cada segmento.
 
-A R$ 12 mil, os dois VPLs positivos foram de **R$ 360,49 e R$ 787,35** em 15 anos. Com um investimento inicial 10% maior, nenhum dos 12 perfis apresentou VPL positivo.
+> [ICCT · São Paulo, 2026 · p. 11](https://theicct.org/wp-content/uploads/2026/04/ID-563-%E2%80%93-SP-bus-charging-PT_ZEBRA_final-1.pdf#page=13) · Nas simulações do ICCT, duas garagens atingiram cerca de 2,3 MW de potência máxima. Uma operava com 132 ônibus elétricos e a outra, com 50.
 
-Para avaliar uma proposta de armazenamento, a primeira comparação é entre as tarifas disponíveis e os horários em que a empresa consegue operar. Com essa referência, é possível verificar se a economia adicional da bateria justifica o preço cotado para aquela unidade.
+## Pesquisa independente · Baixa tensão
 
-[![Página 12 da Nota Técnica II com a economia do reagendamento por cenário tarifário e a sensibilidade do VPL da bateria ao investimento inicial](../figures/bess-2026-12-p12.png)](../figures/bess-2026-12-p12.png)
+### Quanto o retorno da bateria depende do investimento inicial?
 
-[Nota Técnica II, revisão 3, p. 12](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+[Nota Técnica II · Hora Certa e participação da baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf#page=12)
 
-### Premissas do ensaio
+Na Nota Técnica II, simulei 12 perfis comerciais B3 da Energisa Minas Rio, cada um com 12 MWh de consumo e 6 MWh de geração solar por ano. Depois de deslocar 15% do consumo da ponta para outros horários, avaliei uma bateria de 2 kW e 8 kWh nominais, com recarga pela rede entre 0h e 4h.
 
-Simulei dois anos com opção de escolha da tarifa e os 13 anos seguintes sob tarifa horária. Adotei taxa real de desconto de 6% ao ano, custo operacional anual de 0,5% do investimento e degradação por ciclos. Simulei a recarga pela rede entre 0h e 4h. Mantive os preços e os parâmetros de geração distribuída (GD II) nos níveis de 2026.
+| Investimento inicial | R$ 12.000 | R$ 12.600 | R$ 13.200 |
+| :--- | ---: | ---: | ---: |
+| **Perfis com VPL positivo** | 2 de 12 | 1 de 12 | 0 de 12 |
 
-O ensaio considera apenas arbitragem tarifária. A recarga com excedente solar, outras receitas e mudanças futuras na cobrança do Fio B exigiriam cenários próprios.
+Arbitragem tarifária. Taxa de desconto real de 6% a.a. Dois anos de escolha e 13 de tarifa horária.
 
-[Metodologia tarifária](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) • [Outras publicações](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
+[Resultados, p. 12](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf#page=12) · [Premissas, p. 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf#page=14)
+
+## Publicações e contribuições
+
+- **PUCRS · 2020** · [Curvas de carga e escolha tarifária no comércio](https://repositorio.pucrs.br/dspace/bitstream/10923/27902/1/2020_2_FELIPE_ALVES_FIGUEIRO_TCC.pdf)
+- **EnergyChannel · 2026** · [Leilões de capacidade e perspectivas para o armazenamento](https://www.energychannel.co/post/lrcap-mar%C3%A7o-2026-o-que-os-leil%C3%B5es-de-capacidade-revelam-sobre-o-pr%C3%B3ximo-passo-do-sistema-el%C3%A9trico-b)
+- **Canal Solar · 2026** · [Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/)
+- **ANEEL · CP 33/2026** · [Contribuição técnica sobre verificação da resposta de recursos energéticos distribuídos](https://github.com/engineer-insight/engineer-insight/blob/main/regulatory/README.pt-BR.md)
 
 ---
 
