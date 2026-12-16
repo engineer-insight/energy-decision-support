@@ -7,7 +7,7 @@
 | Period | Development and application |
 | :--- | :--- |
 | Since 2014 | Mathematical spreadsheet models, energy balances, seasonalization, hourly profiling, contracted demand and tariffs in consumer consulting. |
-| 2010s–2025 | Improvement and digitization of processes at GV Energy / ENGIE Soluções; data management, SMART/SIGEnergy, demand forecasting, commercial intelligence and strategy. |
+| 2010s–2025 | At GV Energy and ENGIE Soluções, I helped design and develop [SMART / SIGEnergy](./cases/corporate-energy-management.md) and set up the Data Management team. I also worked on demand forecasting, commercial intelligence and strategy. |
 | Since 2018 | Research on load profiles and tariff suitability, developed alongside professional work. |
 | Around 2018 | Approximate beginning of the PLD and especially tariff-flag monitoring and forecasting area, with methodological development throughout corporate and independent practice. [Research record](./cases/pld-and-tariff-flags.md). |
 | Since 2020 | Engagement with faculty and researchers, technical and methodological collaboration in academic work, and further education. |

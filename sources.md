@@ -2,7 +2,7 @@
 
 [Português](./README.pt-BR.md) · [English](./README.md)
 
-**Atualização / Updated** · 15/12/2026
+**Atualização / Updated** · 16/12/2026
 
 ## Referências / References
 
@@ -18,6 +18,18 @@
 | [Sistemas e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Mercado de energia](https://github.com/engineer-insight/brazil-electricity-market) | Agendas de pesquisa, referências e estudos públicos relacionados. / Related research agendas, references and public studies. |
 
 Bases de dados / Data sources · [ONS](https://dados.ons.org.br/), [CCEE](https://www.ccee.org.br/), [ANEEL](https://dadosabertos.aneel.gov.br/), [EPE](https://www.epe.gov.br/pt).
+
+## SMART
+
+[SMART / SIGEnergy em português](./cases/corporate-energy-management.pt-BR.md) · [SMART / SIGEnergy in English](./cases/corporate-energy-management.md)
+
+O [Currículo Lattes de Felipe Figueiró](https://lattes.cnpq.br/5377588541788563) identifica seis criadores do programa **SIG ENERGY / SMART DATA** e informa o depósito em 23/03/2017 e a concessão em 30/05/2017 do registro INPI **BR 51 2017 000285-1**. O período de 2016 a 2023 indicado na seção de projetos de desenvolvimento tecnológico refere-se à evolução do SMART.
+
+A descrição das responsabilidades, do funcionamento e dos efeitos na operação é um relato de experiência profissional do autor. O fluxograma resume o uso dos dados. Os resultados operacionais são qualitativos.
+
+[Felipe Figueiró’s Lattes CV](https://lattes.cnpq.br/5377588541788563) lists six creators of **SIG ENERGY / SMART DATA** and gives the filing and grant dates for INPI registration **BR 51 2017 000285-1** as 23 March and 30 May 2017, respectively. The 2016–2023 period in the technology projects section covers the development of SMART after its initial creation.
+
+The author describes his responsibilities, how the system worked and its operational effects from his own experience. The diagram summarises how the team used the data. The reported outcomes are qualitative.
 
 ## Preços e bandeiras / Price and tariff-flag research
 

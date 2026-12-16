@@ -6,6 +6,8 @@
 
 I worked on market analysis and energy management proposals for customers with multiple sites. I examined how differences in usage between sites affect service costs and potential savings for customers.
 
+[SMART / SIGEnergy](./corporate-energy-management.md) illustrates how the number of sites affects service delivery. Each additional site meant another bill to process and check. Automation reduced manual work per bill so the team could serve larger portfolios.
+
 The [interactive electricity market guide](./electricity-market-learning.md) explores a related question. To compare offers, readers identify which part of a bill qualifies for a discount and which charges remain after switching suppliers.
 
 ## Academic work

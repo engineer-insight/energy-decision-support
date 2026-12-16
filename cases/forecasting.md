@@ -18,7 +18,7 @@ In independent research, I expanded the datasets with [Vetor](./sector-intellige
 
 Portfolios with the same monthly consumption can require different hedges. A small forecast error during high-price hours can have a larger impact on settlement costs than a bigger error at lower prices.
 
-[Lattes CV](https://lattes.cnpq.br/5377588541788563) · [Vetor and analytical infrastructure](./sector-intelligence.md) · [Power-system research](https://github.com/engineer-insight/brazil-power-system-flexibility)
+[Lattes CV](https://lattes.cnpq.br/5377588541788563) · [Energy balances in SMART](./corporate-energy-management.md) · [Vetor and analytical infrastructure](./sector-intelligence.md) · [Power-system research](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
 ---
 

@@ -10,17 +10,17 @@ Managing free-market electricity consumers with multiple contracts requires reco
 
 ## Energy allocation models
 
-The initial models were built in Excel to organize energy balances and evaluate contract combinations and scenarios. The work involved reviewing and refining algorithms, mathematical strategies and simulation routines to extend the analysis of monthly contracted-energy allocation, hourly profiling and associated costs. A related area addressed contracted-demand optimization, tariff comparisons, excess demand and unused capacity.
+I built and refined Excel models to reconcile consumption across sites with volumes from multiple contracts. I revised the allocation algorithms to simulate transfers between sites, monthly allocations and hourly profiles, then compared the costs of each scenario. I also assessed contracted demand, tariff options, demand overruns and unused capacity.
 
 ## Portfolio management
 
-These models were used in corporate-client energy management and consulting to assess contractual positions, optimize costs and formulate recommendations. Some routines and business logic were subsequently improved and digitized in SMART/SIGEnergy, becoming part of corporate energy-management processes. My independent consulting work also covers contracting scenarios and seasonal energy allocation.
+We used the energy balances to assess customers’ contract positions and guide purchasing decisions. I worked with the technology and operations teams to incorporate some of these calculations into [SMART / SIGEnergy](./corporate-energy-management.md). Other teams took over the tools that remained in Excel. My independent consulting work also covers procurement scenarios and monthly energy allocation.
 
 ## Tariff analysis
 
 My PUCRS engineering thesis assessed tariff options for 12 commercial sites. A site-level comparison can show when the least expensive tariff for one store raises costs at another.
 
-[PUCRS engineering thesis, 2020](https://hdl.handle.net/10923/27902) · [Tariff research](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [SMART/SIGEnergy](./corporate-energy-management.md)
+[PUCRS engineering thesis, 2020](https://hdl.handle.net/10923/27902) · [Tariff research](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
 
 ---
 

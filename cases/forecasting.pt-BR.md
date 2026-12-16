@@ -18,7 +18,7 @@ Em estudos independentes, ampliei as bases com o [Vetor](./sector-intelligence.p
 
 Duas carteiras com o mesmo consumo mensal podem exigir coberturas diferentes. Se a demanda se concentra em horas de preço elevado, um pequeno desvio na previsão horária pode pesar mais no custo de liquidação do que um erro maior em horas de preço baixo.
 
-[Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Vetor e infraestrutura analítica](./sector-intelligence.pt-BR.md) · [Pesquisa em sistemas e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md)
+[Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Balanço de energia no SMART](./corporate-energy-management.pt-BR.md) · [Vetor e infraestrutura analítica](./sector-intelligence.pt-BR.md) · [Pesquisa em sistemas e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md)
 
 ---
 

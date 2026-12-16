@@ -10,17 +10,17 @@ Consumidores livres com múltiplos contratos exigem conciliar consumo medido, po
 
 ## Modelos de alocação de energia
 
-Os primeiros modelos foram construídos em Excel para organizar balanços energéticos e avaliar combinações de contratos e cenários. O trabalho envolveu a revisão e o aperfeiçoamento de algoritmos, estratégias matemáticas e rotinas de simulação para ampliar a capacidade de analisar a alocação mensal de energia, a modulação e os custos associados. Outra frente tratou da otimização da demanda contratada, da comparação de cenários tarifários e da avaliação de ultrapassagens e ociosidade.
+Desenvolvi e aperfeiçoei modelos em Excel para conciliar o consumo de várias unidades com os volumes de diferentes contratos. Revisei os algoritmos de alocação para simular repasses internos, sazonalização e modulação horária e comparar os custos de cada cenário. Outra frente envolveu a otimização da demanda contratada, a comparação de modalidades tarifárias e a avaliação de ultrapassagens e ociosidade.
 
 ## Gestão de carteiras
 
-Os modelos integraram a prática de consultoria e gestão de energia de carteiras de clientes corporativos. Serviram de suporte à avaliação de posições contratuais, à otimização de custos e à formulação de recomendações. Parte das rotinas e da lógica de negócio foi posteriormente aprimorada e digitalizada no SMART/SIGEnergy, passando a compor processos corporativos de gestão de energia. Na consultoria independente, também analiso cenários de contratação e sazonalização.
+Usávamos os balanços para avaliar a posição contratual dos clientes e orientar decisões de compra de energia. Com as equipes de tecnologia e operação, incorporei parte desses cálculos ao [SMART / SIGEnergy](./corporate-energy-management.pt-BR.md). Outras áreas assumiram a manutenção das planilhas que continuaram em uso. Na consultoria independente, também analiso cenários de contratação e sazonalização.
 
 ## Aplicação tarifária
 
 No TCC de Engenharia Elétrica da PUCRS, comparei a adequação das tarifas ao perfil de consumo de 12 unidades comerciais. A comparação por unidade permite identificar situações em que a tarifa mais econômica para uma loja eleva o custo em outra.
 
-[TCC PUCRS, 2020](https://hdl.handle.net/10923/27902) · [Pesquisa em tarifas](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [SMART/SIGEnergy](./corporate-energy-management.pt-BR.md)
+[TCC PUCRS, 2020](https://hdl.handle.net/10923/27902) · [Pesquisa em tarifas](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
 
 ---
 

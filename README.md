@@ -4,9 +4,11 @@ Methods and economic feasibility
 
 [Português](./README.pt-BR.md) · **English** · [Professional profile](https://github.com/engineer-insight) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-What makes an energy offering viable? These ten cases connect [applied research](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md) with procurement, investment and portfolio management decisions. The IPC-Varejista and Curtailment Index dashboards present selected indicators used in research and consulting.
+These ten cases draw on [applied research](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md) and my experience in energy management to explore procurement, investment and product decisions. [**SMART / SIGEnergy**](./cases/corporate-energy-management.md) began as a way to process more bills and grew into an energy management system for customers with multiple sites.
 
 ## Selected research in figures
+
+The IPC-Varejista and Curtailment Index dashboards present selected indicators used in research and consulting.
 
 | [IPC-Varejista](./cases/retail-intelligence.md) | [API registrations](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md) | [Renewable curtailment](./cases/curtailment-and-distribution.md) |
 | :---: | :---: | :---: |
@@ -20,12 +22,12 @@ What makes an energy offering viable? These ten cases connect [applied research]
 
 | Project | My contribution | Application |
 | :--- | :--- | :--- |
+| **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | I led the technical team, managed the project and set up the Data Management team. | Automated bill processing and energy balances. [Diagram](./figures/smart-en.svg) |
 | **[IPC-Varejista](./cases/retail-intelligence.md)** | I developed the IPC and tracked retail groups’ market shares within distribution service areas. | Local competition and expansion |
 | **[Renewable curtailment](./cases/curtailment-and-distribution.md)** | I compared the timing of curtailment across regions and tracked restrictions at the same plants over time. | Delivery forecasts and plant exposure |
 | **[Battery economics](./cases/techno-economic-models.md)** | I simulated the impact of battery costs on net present value for 12 commercial profiles. | Technical Note II, p. 12 |
 | **[Prices and tariff flags](./cases/pld-and-tariff-flags.md)** | I studied hourly price exposure and tariff flag impacts in the free and regulated markets. | Recurring analysis |
 | **[Electricity market guide](./cases/electricity-market-learning.md)** | I created 12 interactive scenarios to help customers evaluate contracts, compare offers and read bills. | Learning product |
-| **[SMART / SIGEnergy](./cases/corporate-energy-management.md)** | I helped integrate energy balance models into the corporate system. | Co-author of software registered with INPI |
 | **[Energy optimization](./cases/energy-optimization.md)** | I modelled multi-contract balances, monthly and hourly allocations, demand and tariff options. | Energy management |
 | **[Load forecasting](./cases/forecasting.md)** | I used time series to support procurement planning and portfolio management. | Corporate application |
 | **[Commercial strategy](./cases/commercial-intelligence.md)** | I analysed load profiles and costs to support energy service design. | Professional experience |

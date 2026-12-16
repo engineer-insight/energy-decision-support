@@ -4,9 +4,11 @@ Métodos de análise e viabilidade econômica
 
 **Português** · [English](./README.md) · [Perfil profissional](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-Como avaliar se uma oferta de energia se sustenta na prática? Os dez estudos a seguir relacionam [pesquisa aplicada](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md) a decisões sobre contratação, investimento e gestão de carteiras. Os painéis do IPC-Varejista e do Curtailment Index apresentam uma seleção dos indicadores usados em pesquisa e consultoria.
+Estes dez casos mostram como uso a [pesquisa aplicada](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md) e a experiência em gestão de energia para orientar decisões de contratação, investimento e desenvolvimento de produtos. No [**SMART / SIGEnergy**](./cases/corporate-energy-management.pt-BR.md), a necessidade de processar mais faturas deu origem a um sistema de gestão para clientes com várias unidades.
 
 ## Estudos em imagens
+
+Os painéis do IPC-Varejista e do Curtailment Index apresentam uma seleção dos indicadores usados em pesquisa e consultoria.
 
 | [IPC-Varejista](./cases/retail-intelligence.pt-BR.md) | [Migração via API](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.pt-BR.md) | [Cortes de geração](./cases/curtailment-and-distribution.pt-BR.md) |
 | :---: | :---: | :---: |
@@ -20,12 +22,12 @@ Como avaliar se uma oferta de energia se sustenta na prática? Os dez estudos a 
 
 | Projeto | Minha contribuição | Aplicação |
 | :--- | :--- | :--- |
+| **[SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md)** | Liderei a frente técnica, gerenciei o projeto e estruturei a área de Gestão de Dados. | Leitura automática de faturas e balanços de energia. [Fluxograma](./figures/smart-pt.svg) |
 | **[IPC-Varejista](./cases/retail-intelligence.pt-BR.md)** | Desenvolvi o IPC e acompanhei a participação dos grupos varejistas dentro das áreas de concessão. | Concorrência local e expansão comercial |
 | **[Cortes de geração](./cases/curtailment-and-distribution.pt-BR.md)** | Comparei os horários dos cortes entre regiões e acompanhei a evolução das restrições nos mesmos ativos. | Projeção de entrega e risco por usina |
 | **[Baterias e viabilidade](./cases/techno-economic-models.pt-BR.md)** | Simulei o efeito do custo inicial da bateria no valor presente líquido em 12 perfis comerciais. | Nota Técnica II, p. 12 |
 | **[PLD e bandeiras](./cases/pld-and-tariff-flags.pt-BR.md)** | Analisei como a exposição horária e as bandeiras afetam custos no mercado livre e no regulado. | Análises recorrentes |
 | **[Jornada do Mercado Livre](./cases/electricity-market-learning.pt-BR.md)** | Estruturei 12 situações interativas para o consumidor avaliar contratos, comparar ofertas e interpretar faturas. | Produto educacional |
-| **[SMART / SIGEnergy](./cases/corporate-energy-management.pt-BR.md)** | Participei da integração de modelos de balanço energético ao sistema corporativo. | Coautoria do software registrado no INPI |
 | **[Otimização energética](./cases/energy-optimization.pt-BR.md)** | Modelei balanços de vários contratos, alocação mensal e horária, demanda e alternativas tarifárias. | Gestão de energia |
 | **[Previsão de consumo](./cases/forecasting.pt-BR.md)** | Usei séries temporais para apoiar o planejamento de compras e a gestão de carteiras. | Aplicação empresarial |
 | **[Estratégia comercial](./cases/commercial-intelligence.pt-BR.md)** | Analisei perfis de consumo e custos para apoiar o desenho de serviços de energia. | Experiência profissional |

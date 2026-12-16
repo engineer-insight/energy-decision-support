@@ -6,7 +6,9 @@
 
 Trabalhei com análise de mercado e desenvolvimento de propostas de gestão de energia para consumidores com várias unidades. Avaliei como as diferenças de consumo entre unidades afetam o custo do serviço e a economia potencial para o consumidor.
 
-Uma aplicação pública dessa questão aparece na [Jornada do Mercado Livre](./electricity-market-learning.pt-BR.md). Ao comparar propostas, o leitor precisa identificar a parcela da fatura a que o desconto se aplica e quais custos permanecem após a migração.
+O [SMART / SIGEnergy](./corporate-energy-management.pt-BR.md) ilustra o efeito do número de unidades sobre a prestação do serviço. Cada unidade adicional gerava outra fatura para processar e conferir. A automação reduziu o trabalho manual por fatura e permitiu atender carteiras maiores.
+
+Na [Jornada do Mercado Livre](./electricity-market-learning.pt-BR.md), o leitor compara propostas e identifica a parcela da fatura a que o desconto se aplica e quais custos permanecem após a migração.
 
 ## Pesquisa acadêmica
 
