@@ -1,4 +1,4 @@
-# Vetor e a análise da operação do sistema elétrico
+# ![Vetor e a análise da operação do sistema elétrico](../assets/cases/sector-intelligence-pt.png)
 
 **Felipe Figueiró** | Base integrada de dados do setor elétrico  
 [Portfólio](../README.pt-BR.md) • [English](./sector-intelligence.md) • [Fontes e métodos](../sources.md)

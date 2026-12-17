@@ -1,4 +1,4 @@
-# Load forecasting and electricity procurement
+# ![Load forecasting and electricity procurement](../assets/cases/forecasting-en.png)
 
 **Felipe Figueiró** • Forecasting at ENGIE Soluções and independent research
 

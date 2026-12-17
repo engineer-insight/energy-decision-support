@@ -1,4 +1,4 @@
-# IPC-Varejista
+# ![IPC-Varejista](../assets/cases/retail-intelligence-en.png)
 
 **Competitive intelligence and research on electricity market liberalisation in Brazil**
 

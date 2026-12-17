@@ -1,4 +1,4 @@
-# Previsão de consumo e contratação de energia
+# ![Previsão de consumo e contratação de energia](../assets/cases/forecasting-pt.png)
 
 **Felipe Figueiró** • Previsão na ENGIE Soluções e pesquisa independente
 

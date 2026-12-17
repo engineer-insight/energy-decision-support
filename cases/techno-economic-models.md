@@ -1,4 +1,4 @@
-# Commercial and industrial battery storage
+# ![Commercial and industrial battery storage](../assets/cases/techno-economic-models-en.png)
 
 **Felipe Figueiró** • [Portfolio](../README.md) • [Português](./techno-economic-models.pt-BR.md) • [Sources and methods](../sources.md)
 

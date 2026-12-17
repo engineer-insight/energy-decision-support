@@ -1,4 +1,4 @@
-# SMART / SIGEnergy
+# ![SMART / SIGEnergy](../assets/cases/corporate-energy-management-pt.png)
 
 **Gestão de energia para clientes com várias unidades consumidoras**
 

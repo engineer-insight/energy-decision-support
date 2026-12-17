@@ -1,4 +1,4 @@
-# Commercial intelligence and offer design
+# ![Commercial intelligence and offer design](../assets/cases/commercial-intelligence-en.png)
 
 **Felipe Figueiró** | GV Energy and ENGIE Soluções  
 [Portfolio](../README.md) • [Português](./commercial-intelligence.pt-BR.md) • [Sources and methods](../sources.md)

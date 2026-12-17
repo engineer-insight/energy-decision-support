@@ -1,4 +1,4 @@
-# IPC-Varejista
+# ![IPC-Varejista](../assets/cases/retail-intelligence-pt.png)
 
 **Inteligência competitiva e pesquisa sobre a abertura do mercado de energia**
 

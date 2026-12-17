@@ -1,4 +1,4 @@
-# A Jornada do Mercado Livre de Energia
+# ![A Jornada do Mercado Livre de Energia](../assets/cases/electricity-market-learning-pt.png)
 
 **Felipe Figueiró** | Produto educacional digital de acesso aberto  
 [English](./electricity-market-learning.md) • [Portfólio](../README.pt-BR.md)

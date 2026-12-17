@@ -1,4 +1,4 @@
-# Curtailment e exposição de receita por usina e carteira
+# ![Curtailment e exposição de receita por usina e carteira](../assets/cases/curtailment-and-distribution-pt.png)
 
 **Cortes de geração, projeções de entrega e decisões de investimento**
 

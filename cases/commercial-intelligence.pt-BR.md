@@ -1,4 +1,4 @@
-# Inteligência comercial e desenho de ofertas
+# ![Inteligência comercial e desenho de ofertas](../assets/cases/commercial-intelligence-pt.png)
 
 **Felipe Figueiró** | GV Energy e ENGIE Soluções  
 [Portfólio](../README.pt-BR.md) • [English](./commercial-intelligence.md) • [Fontes e métodos](../sources.md)

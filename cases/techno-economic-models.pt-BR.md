@@ -1,4 +1,4 @@
-# BESS no comércio e na indústria
+# ![BESS no comércio e na indústria](../assets/cases/techno-economic-models-pt.png)
 
 **Felipe Figueiró** • [Portfólio](../README.pt-BR.md) • [English](./techno-economic-models.md) • [Fontes e métodos](../sources.md)
 

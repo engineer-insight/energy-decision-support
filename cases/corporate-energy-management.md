@@ -1,4 +1,4 @@
-# SMART / SIGEnergy
+# ![SMART / SIGEnergy](../assets/cases/corporate-energy-management-en.png)
 
 **Building an energy management system for customers with multiple sites**
 

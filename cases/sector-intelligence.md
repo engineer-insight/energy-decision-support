@@ -1,4 +1,4 @@
-# Vetor and power system operations
+# ![Vetor and power system operations](../assets/cases/sector-intelligence-en.png)
 
 **Felipe Figueiró** | Integrated database for Brazil’s electricity sector  
 [Portfolio](../README.md) • [Português](./sector-intelligence.pt-BR.md) • [Sources and methods](../sources.md)

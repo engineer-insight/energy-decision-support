@@ -1,4 +1,4 @@
-# Energy optimisation for customers with multiple sites
+# ![Energy optimisation for customers with multiple sites](../assets/cases/energy-optimization-en.png)
 
 **Felipe Figueiró** • Energy management and consulting since 2014
 

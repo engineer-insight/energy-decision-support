@@ -1,4 +1,4 @@
-# Electricity settlement prices and tariff-flag forecasting in Brazil
+# ![Electricity settlement prices and tariff-flag forecasting in Brazil](../assets/cases/pld-and-tariff-flags-en.png)
 
 **Felipe Figueiró** • [Portfolio](../README.md) • [Português](./pld-and-tariff-flags.pt-BR.md) • [Sources and methods](../sources.md)
 

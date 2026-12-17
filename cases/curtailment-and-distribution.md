@@ -1,4 +1,4 @@
-# Curtailment and revenue exposure by plant and portfolio
+# ![Curtailment and revenue exposure by plant and portfolio](../assets/cases/curtailment-and-distribution-en.png)
 
 **How generation restrictions affect delivery forecasts and investment decisions**
 

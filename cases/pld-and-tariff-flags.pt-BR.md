@@ -1,4 +1,4 @@
-# Análise do PLD e previsão de bandeiras tarifárias
+# ![Análise do PLD e previsão de bandeiras tarifárias](../assets/cases/pld-and-tariff-flags-pt.png)
 
 **Felipe Figueiró** • [Portfólio](../README.pt-BR.md) • [English](./pld-and-tariff-flags.md) • [Fontes e métodos](../sources.md)
 

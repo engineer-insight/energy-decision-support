@@ -1,4 +1,4 @@
-# Otimização energética em carteiras com várias unidades
+# ![Otimização energética em carteiras com várias unidades](../assets/cases/energy-optimization-pt.png)
 
 **Felipe Figueiró** • Gestão de energia e consultoria desde 2014
 
